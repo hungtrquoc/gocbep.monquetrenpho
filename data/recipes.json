@@ -4016,5 +4016,57 @@
     ],
     "published": true,
     "updatedAt": "2026-12-01"
+  },
+  {
+    "slug": "nem-ran-noi-chien-khong-dau-gion-rum",
+    "videoId": "_ZcsEgL-nyc",
+    "title": "Nem Rán Nồi Chiên Không Dầu Giòn Rụm",
+    "excerpt": "Nem rán nướng bằng nồi chiên không dầu giòn rụm lớp vỏ bên ngoài, nhân thịt rau củ ngọt mềm bên trong. Món ăn thanh nhẹ, ít dầu mỡ mà vẫn chuẩn vị thơm ngon cho cả nhà.",
+    "coverImage": "https://i.ytimg.com/vi/_ZcsEgL-nyc/hqdefault.jpg",
+    "category": "Món chính",
+    "keywords": [
+      "cách làm nem rán",
+      "nem rán nồi chiên không dầu",
+      "chả giò chiên giòn",
+      "món ngon healthy"
+    ],
+    "servings": "3-4 người ăn",
+    "prepTime": "20 phút",
+    "cookTime": "25 phút",
+    "ingredients": [
+      "300g thịt nạc heo băm",
+      "2 quả trứng gà",
+      "50g miến dong ngâm mềm cắt nhỏ",
+      "30g mộc nhĩ ngâm nở thái sợi",
+      "1 củ cà rốt nhỏ bào sợi",
+      "1/2 củ đậu bào sợi vắt ráo nước",
+      "Hành lá cắt nhỏ",
+      "1 gói bánh đa nem (vỏ ram)",
+      "Gia vị: hạt nêm, nước mắm, tiêu xay"
+    ],
+    "steps": [
+      {
+        "title": "Chuẩn bị nhân nem",
+        "description": "Cho mộc nhĩ, miến, củ đậu, cà rốt, thịt băm, hành lá vào tô lớn. Thêm trứng gà, nêm tiêu xay, hạt nêm, nước mắm rồi trộn đều hỗn hợp nhân."
+      },
+      {
+        "title": "Cuốn nem",
+        "description": "Trải bánh đa nem ra mặt phẳng sạch, múc lượng nhân vừa phải vào giữa, gấp hai mép lại và cuộn tròn vừa tay."
+      },
+      {
+        "title": "Nướng nem",
+        "description": "Lót giấy bạc hoặc khay nhôm vào nồi chiên không dầu, xếp nem vào và nướng ở 180 độ C trong khoảng 15-20 phút, lật mặt giữa chừng cho vàng giòn đều."
+      },
+      {
+        "title": "Hoàn thiện và thưởng thức",
+        "description": "Cắt nem thành từng khúc vừa ăn, dọn kèm rau sống tươi mát và bát nước mắm chua ngọt tỏi ớt."
+      }
+    ],
+    "tips": [
+      "Củ đậu sau khi bào sợi nên vắt bớt nước để nhân nem không bị ướt, vỏ nem khi nướng sẽ giòn lâu hơn.",
+      "Quét một lớp dầu ăn mỏng quanh cuốn nem trước khi nướng sẽ giúp vỏ nem có màu vàng đẹp mắt và giòn rụm hơn."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-01"
   }
 ]
