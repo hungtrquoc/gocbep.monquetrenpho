@@ -2580,5 +2580,60 @@
     ],
     "published": true,
     "updatedAt": "2026-12-01"
+  },
+  {
+    "slug": "kho-quet-tom-thit-cham-rau-cu",
+    "videoId": "lT-FsAD1x_4",
+    "title": "Kho Quẹt Tôm Thịt Chấm Rau Củ",
+    "excerpt": "Kho Quẹt Tôm Thịt là món chấm dân dã cực kỳ đưa cơm với vị mặn ngọt cay nồng hòa quyện. Cách làm nhanh gọn, kết hợp tóp mỡ giòn rụm và tôm khô dai ngọt ăn kèm rau củ luộc thanh mát.",
+    "coverImage": "https://i.ytimg.com/vi/lT-FsAD1x_4/hqdefault.jpg",
+    "category": "Món chính",
+    "keywords": [
+      "cách làm kho quẹt",
+      "kho quẹt tôm thịt",
+      "rau củ chấm kho quẹt"
+    ],
+    "servings": "3-4 người ăn",
+    "prepTime": "15 phút",
+    "cookTime": "15 phút",
+    "ingredients": [
+      "400g thịt ba chỉ, bỏ bì cắt hạt lựu",
+      "50g tôm khô ngâm nở mềm",
+      "2 củ hành khô và vài tép tỏi băm nhỏ",
+      "2 nhánh hành lá, ớt sừng, tiêu xanh",
+      "2 thìa canh nước mắm ngon",
+      "1 thìa canh đường",
+      "1 thìa canh tương ớt",
+      "1 thìa cà phê hạt nêm, tiêu xay",
+      "Các loại rau củ luộc ăn kèm (bầu, khổ qua, súp lơ, bắp cải)"
+    ],
+    "steps": [
+      {
+        "title": "Sơ chế nguyên liệu",
+        "description": "Thịt ba chỉ rửa sạch, lạng bỏ bì rồi cắt hạt lựu. Tôm khô ngâm nước ấm 10 phút cho mềm, vớt ra để ráo. Hành, tỏi băm nhỏ; ớt và hành lá cắt nhỏ."
+      },
+      {
+        "title": "Rán tóp mỡ",
+        "description": "Cho thịt ba chỉ vào nồi hoặc chảo đảo đều trên lửa vừa cho ra bớt mỡ, đến khi tóp mỡ vàng giòn thì vớt ra để riêng."
+      },
+      {
+        "title": "Xào tôm và nấu sốt",
+        "description": "Dùng 1-2 thìa mỡ vừa rán phi thơm hành tỏi băm, cho tôm khô vào xào thơm. Cho chén gia vị gồm nước mắm, đường, tương ớt, hạt nêm vào đun sôi sền sệt."
+      },
+      {
+        "title": "Hoàn thành kho quẹt",
+        "description": "Trút tóp mỡ, tiêu xanh, ớt trái và đầu hành vào nồi sốt, đun nhỏ lửa liu riu cho kho quẹt sánh kẹo lại thì tắt bếp."
+      },
+      {
+        "title": "Chuẩn bị rau củ",
+        "description": "Cắt các loại rau củ vừa ăn, đem luộc chín tới rồi bày ra mẹt thưởng thức cùng niêu kho quẹt nóng hổi."
+      }
+    ],
+    "tips": [
+      "Bỏ phần bì trước khi rán tóp mỡ để khi ăn không bị dai cứng và tránh bị bắn dầu khi rán.",
+      "Thêm tương ớt giúp nước kho quẹt sánh đặc tự nhiên và có màu đỏ nâu rất hấp dẫn."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-01"
   }
 ]
