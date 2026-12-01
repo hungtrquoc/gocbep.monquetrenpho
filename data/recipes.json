@@ -3150,5 +3150,55 @@
     ],
     "published": true,
     "updatedAt": "2026-12-01"
+  },
+  {
+    "slug": "trung-cut-ngam-tuong-dam-vi-doi-gio",
+    "videoId": "4Hr2t8qpc_k",
+    "title": "Trứng Cút Ngâm Tương Đậm Vị Đổi Gió",
+    "excerpt": "Trứng cút ngâm tương với lớp ngoài nâu bóng đẹp mắt, lòng đỏ bùi béo hòa quyện sốt tương ngòn ngọt cay nhẹ. Món ăn thanh mát, lạ miệng và cực kỳ hao cơm cho cả nhà.",
+    "coverImage": "https://i.ytimg.com/vi/4Hr2t8qpc_k/hqdefault.jpg",
+    "category": "Món chính",
+    "keywords": [
+      "trứng cút ngâm tương",
+      "cách làm trứng ngâm tương",
+      "món ngon từ trứng cút"
+    ],
+    "servings": "3-4 người ăn",
+    "prepTime": "15 phút",
+    "cookTime": "10 phút",
+    "ingredients": [
+      "30-40 quả trứng cút",
+      "1/2 củ hành tây cắt mỏng",
+      "3 nhánh hành lá cắt nhỏ",
+      "2-3 quả ớt hiểm cắt lát",
+      "1 bát nước tương (xì dầu)",
+      "1 bát nước lọc",
+      "1/2 bát đường",
+      "2 thìa canh mè rang"
+    ],
+    "steps": [
+      {
+        "title": "Luộc và bóc vỏ trứng",
+        "description": "Rửa sạch trứng cút rồi luộc trong khoảng 3-4 phút tùy sở thích ăn lòng đào hay chín hẳn. Vớt ra ngâm ngay vào thau nước lạnh để dễ bóc vỏ."
+      },
+      {
+        "title": "Chuẩn bị rau củ",
+        "description": "Hành tây bóc vỏ thái mỏng. Hành lá và ớt tươi rửa sạch, cắt nhỏ."
+      },
+      {
+        "title": "Pha nước tương ngâm",
+        "description": "Cho nước tương, nước lọc và đường vào tô khuấy cho tan hoàn toàn. Cho hành tây, hành lá, ớt và mè rang vào trộn đều."
+      },
+      {
+        "title": "Ngâm trứng",
+        "description": "Cho trứng cút đã bóc vỏ vào hộp kín, đổ hỗn hợp nước tương ngập trứng. Đậy nắp và ngâm khoảng 4-6 tiếng hoặc để qua đêm trong ngăn mát tủ lạnh là dùng được."
+      }
+    ],
+    "tips": [
+      "Trứng cút kích thước nhỏ nên thấm vị nhanh hơn trứng gà, ngâm vài tiếng là có thể thưởng thức.",
+      "Bảo quản trong ngăn mát tủ lạnh dùng dần trong 3-5 ngày vẫn giữ được độ ngon."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-01"
   }
 ]
