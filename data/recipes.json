@@ -5600,5 +5600,54 @@
     ],
     "published": true,
     "updatedAt": "2026-12-01"
+  },
+  {
+    "slug": "suon-xao-chua-ngot-rac-toi-phi-gion-thom",
+    "videoId": "SAzidVGqWzA",
+    "title": "Sườn Xào Chua Ngọt Rắc Tỏi Phi Giòn Thơm",
+    "excerpt": "Món sườn xào chua ngọt với lớp sốt óng ánh đậm đà kết hợp cùng tỏi phi giòn rụm lạ miệng. Một cách chế biến độc đáo khiến bữa cơm gia đình thêm phần hấp dẫn.",
+    "coverImage": "https://i.ytimg.com/vi/SAzidVGqWzA/hqdefault.jpg",
+    "category": "Món chính",
+    "keywords": [
+      "sườn xào chua ngọt",
+      "cách làm sườn xào",
+      "sườn sốt chua ngọt",
+      "món ngon từ sườn"
+    ],
+    "servings": "3-4 người ăn",
+    "prepTime": "15 phút",
+    "cookTime": "20 phút",
+    "ingredients": [
+      "500g sườn non heo, chặt khúc vừa ăn",
+      "1 củ gừng nhỏ cắt lát",
+      "4 củ tỏi băm nhuyễn",
+      "2 quả ớt tươi cắt lát",
+      "Gia vị ướp: 1 muỗng cà phê hạt nêm, 1/2 muỗng cà phê tiêu xay, 1 muỗng canh dầu ăn",
+      "Gia vị nước sốt: 2 muỗng canh giấm, 2 muỗng canh đường, 1.5 muỗng canh nước mắm, 1 muỗng canh tương ớt, 1 muỗng canh dầu hào, hạt nêm, bột ngọt"
+    ],
+    "steps": [
+      {
+        "title": "Sơ chế và ướp sườn",
+        "description": "Chần sườn non qua nồi nước sôi có vài lát gừng để khử mùi hôi, vớt ra rửa sạch để ráo. Ướp sườn với hạt nêm, tiêu xay và một chút dầu ăn trong 10 phút."
+      },
+      {
+        "title": "Chiên sườn",
+        "description": "Bắc chảo dầu lên bếp, cho sườn vào chiên ở lửa vừa đến khi vàng đều hai mặt thì vớt ra để ráo dầu."
+      },
+      {
+        "title": "Làm sốt chua ngọt và rim sườn",
+        "description": "Phi thơm tỏi băm, đổ hỗn hợp sốt gồm giấm, đường, nước mắm, tương ớt, dầu hào vào đun sôi sệt. Cho sườn đã chiên vào đảo đều cho thấm đẫm sốt rồi thêm ớt tươi."
+      },
+      {
+        "title": "Hoàn thiện món ăn",
+        "description": "Gắp sườn ra đĩa có lót xà lách, rưới phần sốt còn lại lên rồi rắc thật nhiều tỏi phi vàng giòn lên trên bề mặt."
+      }
+    ],
+    "tips": [
+      "Chần sườn với gừng giúp loại bỏ bọt bẩn và làm thịt thơm hơn khi chế biến.",
+      "Chiên sườn vừa tới để thịt giữ được độ mềm ngọt bên trong mà không bị khô xác."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-01"
   }
 ]
