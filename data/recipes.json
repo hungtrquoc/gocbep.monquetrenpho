@@ -3680,5 +3680,40 @@
     ],
     "published": true,
     "updatedAt": "2026-12-01"
+  },
+  {
+    "slug": "banh-phong-tom-gion-rum-bang-noi-chien-khong-dau",
+    "videoId": "RgDbJcaq-Rk",
+    "title": "Bánh Phồng Tôm Giòn Rụm Bằng Nồi Chiên Không Dầu",
+    "excerpt": "Bánh phồng tôm nướng bằng nồi chiên không dầu nở phồng đều, giòn tan mà không ngấm dầu mỡ. Món ăn vặt nhanh gọn, gợi nhớ hương vị tuổi thơ quen thuộc.",
+    "coverImage": "https://i.ytimg.com/vi/RgDbJcaq-Rk/hqdefault.jpg",
+    "category": "Bánh & Ăn vặt",
+    "keywords": [
+      "cách chiên bánh phồng tôm bằng nồi chiên không dầu",
+      "bánh phồng tôm không dầu mỡ",
+      "món ăn vặt dễ làm"
+    ],
+    "servings": "2-3 người ăn",
+    "prepTime": "5 phút",
+    "cookTime": "2 phút",
+    "ingredients": [
+      "50g bánh phồng tôm khô (loại tùy thích)"
+    ],
+    "steps": [
+      {
+        "title": "Làm nóng nồi chiên",
+        "description": "Bật nồi chiên không dầu ở nhiệt độ 200 độ C trong vòng 5 phút để nhiệt độ trong lò ổn định."
+      },
+      {
+        "title": "Nướng bánh phồng tôm",
+        "description": "Xếp đều các miếng bánh phồng tôm vào khay nướng (tránh xếp chồng quá dày). Nướng ở 200 độ C trong đúng 2 phút cho bánh nở phồng đều rồi lấy ra thưởng thức."
+      }
+    ],
+    "tips": [
+      "Canh đúng thời gian 2 phút và kiểm tra qua mặt kính để bánh không bị quá lửa hay cháy cạnh.",
+      "Không xếp chồng bánh lên nhau quá nhiều để bánh có diện tích nở xốp đều."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-01"
   }
 ]
