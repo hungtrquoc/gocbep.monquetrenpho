@@ -2241,5 +2241,58 @@
     ],
     "published": true,
     "updatedAt": "2026-12-01"
+  },
+  {
+    "slug": "canh-moc-nau-chua-thanh-mat-dua-com",
+    "videoId": "hmcYp8a6lto",
+    "title": "Canh Mọc Nấu Chua Thanh Mát Đưa Cơm",
+    "excerpt": "Canh mọc nấu chua là món canh thanh mát giải nhiệt hoàn hảo cho bữa cơm gia đình. Vị chua dịu từ dứa và sấu hòa quyện cùng viên mọc thơm giòn dai sần sật tạo nên sức hấp dẫn khó cưỡng.",
+    "coverImage": "https://i.ytimg.com/vi/hmcYp8a6lto/hqdefault.jpg",
+    "category": "Món nước",
+    "keywords": [
+      "canh mọc nấu chua",
+      "cách làm canh chua mọc",
+      "món canh ngon mùa hè"
+    ],
+    "servings": "3-4 người ăn",
+    "prepTime": "15 phút",
+    "cookTime": "20 phút",
+    "ingredients": [
+      "300g giò sống",
+      "3 cái mộc nhĩ",
+      "5 cái nấm hương khô",
+      "2 quả cà chua",
+      "1/4 quả dứa",
+      "4-5 quả đậu bắp",
+      "100g giá đỗ",
+      "3 quả sấu tươi",
+      "2 củ hành tím",
+      "Hành lá, mùi tàu",
+      "Gia vị: Nước mắm, bột nêm, hạt tiêu, dầu ăn"
+    ],
+    "steps": [
+      {
+        "title": "Sơ chế và làm mọc",
+        "description": "Ngâm nở nấm hương, mộc nhĩ rồi băm nhỏ. Trộn đều với giò sống, 1 thìa nước mắm, 1/2 thìa tiêu và 1 thìa dầu ăn cho dẻo quánh."
+      },
+      {
+        "title": "Sơ chế rau củ",
+        "description": "Cà chua bổ múi cau, dứa thái lát tam giác, đậu bắp cắt xéo, giá đỗ rửa sạch để ráo, hành mùi cắt nhỏ."
+      },
+      {
+        "title": "Nấu nước canh",
+        "description": "Phi thơm hành tím băm, cho cà chua và dứa vào xào mềm, thêm nước cùng sấu vào đun sôi."
+      },
+      {
+        "title": "Thả mọc và hoàn thành",
+        "description": "Múc từng viên mọc thả vào nồi nước sôi đun chín nổi lên, cho đậu bắp và giá đỗ vào nấu sôi lại, nêm gia vị vừa ăn rồi rắc hành mùi tắt bếp."
+      }
+    ],
+    "tips": [
+      "Dùng thìa thoa chút dầu ăn khi múc viên mọc sẽ giúp mọc tròn đẹp và không bị dính thìa.",
+      "Không nên nấu đậu bắp và giá đỗ quá lâu để giữ được độ giòn ngọt tự nhiên."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-01"
   }
 ]
