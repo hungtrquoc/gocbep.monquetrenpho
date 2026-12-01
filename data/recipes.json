@@ -3963,5 +3963,58 @@
     ],
     "published": true,
     "updatedAt": "2026-12-01"
+  },
+  {
+    "slug": "ca-mom-rang-dau-phong-gion-rum-dua-com",
+    "videoId": "6ufAeyqtnZo",
+    "title": "Cá Mờm Rang Đậu Phộng Giòn Rụm Đưa Cơm",
+    "excerpt": "Cá mờm rang đậu phộng với cách làm cực kỳ nhanh gọn, giòn rụm quyện sốt mắm đường chua cay mặn ngọt bắt vị. Món ngon dễ làm thích hợp cho bữa cơm ngày bận rộn.",
+    "coverImage": "https://i.ytimg.com/vi/6ufAeyqtnZo/hqdefault.jpg",
+    "category": "Món chính",
+    "keywords": [
+      "cá mờm rang đậu phộng",
+      "cá cơm mờm chiên giòn",
+      "món ngon đưa cơm"
+    ],
+    "servings": "3-4 người ăn",
+    "prepTime": "10 phút",
+    "cookTime": "15 phút",
+    "ingredients": [
+      "200g cá mờm tươi (hoặc khô)",
+      "100g đậu phộng",
+      "3 thìa canh bột chiên giòn",
+      "5-6 lá chanh",
+      "1 củ tỏi (thái lát và băm nhỏ)",
+      "1 quả ớt băm",
+      "2 thìa canh nước mắm",
+      "2 thìa canh đường",
+      "1 thìa canh tương ớt",
+      "1 thìa cà phê nước cốt chanh",
+      "Dầu ăn"
+    ],
+    "steps": [
+      {
+        "title": "Áo bột cho cá",
+        "description": "Rửa sạch cá mờm rồi để ráo nước. Rắc bột chiên giòn vào trộn nhẹ tay cho bột bám đều một lớp mỏng quanh từng con cá."
+      },
+      {
+        "title": "Chiên đậu phộng và cá",
+        "description": "Cho ít dầu vào chảo rang đậu phộng chín vàng giòn rồi trút ra đĩa. Thêm dầu đun nóng, cho cá mờm vào chiên cùng tỏi lát và vài lá chanh cho vàng giòn thơm phức rồi vớt ra để ráo dầu."
+      },
+      {
+        "title": "Nấu sốt mắm đường",
+        "description": "Pha hỗn hợp nước mắm, đường, nước cốt chanh và tương ớt khuấy tan. Phi thơm tỏi ớt băm trên chảo rồi đổ chén nước sốt vào đun sôi cho sệt lại."
+      },
+      {
+        "title": "Đảo đều và hoàn thành",
+        "description": "Trút toàn bộ cá mờm chiên và đậu phộng vào chảo sốt, đảo đều tay trên lửa nhỏ cho ngấm sốt. Tắt bếp, rắc lá chanh thái sợi lên trên và thưởng thức."
+      }
+    ],
+    "tips": [
+      "Để cá thật ráo trước khi áo bột để cá không bị vón cục khi chiên.",
+      "Chiên cùng lá chanh và tỏi lát giúp khử mùi tanh và tăng hương thơm đặc trưng cho món ăn."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-01"
   }
 ]
