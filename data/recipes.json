@@ -6951,5 +6951,51 @@
     ],
     "published": true,
     "updatedAt": "2026-12-01"
+  },
+  {
+    "slug": "nam-bao-ngu-nuong-sa-te-bang-noi-chien-khong-dau",
+    "videoId": "d9NkD5Vu-GQ",
+    "title": "Nấm Bào Ngư Nướng Sa Tế Bằng Nồi Chiên Không Dầu",
+    "excerpt": "Nấm bào ngư nướng sa tế dai giòn sần sật, đượm vị cay cay ngọt ngọt cực kỳ bắt cơm. Món ăn chay lạ miệng, dễ làm bằng nồi chiên không dầu chỉ trong tích tắc.",
+    "coverImage": "https://i.ytimg.com/vi/d9NkD5Vu-GQ/hqdefault.jpg",
+    "category": "Món chay",
+    "keywords": [
+      "nấm bào ngư nướng sa tế",
+      "món chay ngon dễ làm",
+      "nấm nướng nồi chiên không dầu"
+    ],
+    "servings": "2-3 người ăn",
+    "prepTime": "10 phút",
+    "cookTime": "15 phút",
+    "ingredients": [
+      "300g nấm bào ngư xám",
+      "1 muỗng canh sốt ướp đồ nướng (xá xíu)",
+      "1 muỗng canh sa tế tôm (hoặc sa tế chay)",
+      "Nước tương, ớt tươi ăn kèm"
+    ],
+    "steps": [
+      {
+        "title": "Sơ chế nấm",
+        "description": "Nấm bào ngư rửa sạch, xé thành các sợi vừa ăn, sau đó dùng tay vắt thật khô và kiệt nước."
+      },
+      {
+        "title": "Nướng lần 1",
+        "description": "Lót giấy bạc vào khay nồi chiên không dầu, dàn đều nấm và nướng ở 180 độ C trong khoảng 10 phút để nấm khô ráo, săn lại."
+      },
+      {
+        "title": "Trộn sốt và nướng lần 2",
+        "description": "Trộn đều sốt ướp đồ nướng cùng sa tế, rưới lên phần nấm đã nướng sơ và đảo đều. Tiếp tục nướng ở 180 độ C thêm 5-7 phút đến khi nấm xém cạnh thơm lừng."
+      },
+      {
+        "title": "Hoàn thiện",
+        "description": "Gắp nấm ra đĩa, ăn kèm cơm nóng, rau củ luộc và chấm nước tương tỏi ớt."
+      }
+    ],
+    "tips": [
+      "Vắt nấm thật ráo nước trước khi nướng là bí quyết giúp nấm có độ dai giòn tự nhiên.",
+      "Chia làm 2 lần nướng giúp sốt không bị cháy khét mà bám đều quanh từng sợi nấm."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-01"
   }
 ]
