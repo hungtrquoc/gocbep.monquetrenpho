@@ -5400,5 +5400,53 @@
     ],
     "published": true,
     "updatedAt": "2026-12-01"
+  },
+  {
+    "slug": "mi-udon-xao-uc-ga-kim-chi-la-mieng",
+    "videoId": "rZmEtiGOjWU",
+    "title": "Mì Udon Xào Ức Gà Kim Chi Lạ Miệng",
+    "excerpt": "Món mì udon ức gà kim chi với cách xào mới lạ, sợi mì dai mềm thấm đẫm vị chua cay đậm đà từ kim chi cùng ức gà mềm ngọt. Bữa ăn vừa nhanh gọn vừa ít calo cho những ngày bận rộn.",
+    "coverImage": "https://i.ytimg.com/vi/rZmEtiGOjWU/hqdefault.jpg",
+    "category": "Món chính",
+    "keywords": [
+      "mì udon xào kim chi",
+      "ức gà xào kim chi",
+      "cách làm mì udon xào"
+    ],
+    "servings": "1 người ăn",
+    "prepTime": "10 phút",
+    "cookTime": "10 phút",
+    "ingredients": [
+      "100g mì udon tươi",
+      "100g ức gà cắt lát mỏng",
+      "1 gói kim chi cải thảo (khoảng 80g-100g)",
+      "1/2 củ hành tây cắt múi cau",
+      "1 thìa cà phê tỏi băm",
+      "Gia vị: hạt nêm, đường, dầu ăn, hành lá cắt nhỏ"
+    ],
+    "steps": [
+      {
+        "title": "Trần mì udon",
+        "description": "Đun sôi nước, cho mì udon vào trần sơ khoảng 1-2 phút cho sợi mì tơi ra rồi vớt ra để ráo nước."
+      },
+      {
+        "title": "Xào ức gà và hành tây",
+        "description": "Làm nóng chảo với chút dầu ăn, phi thơm tỏi băm rồi cho hành tây và ức gà vào xào. Nêm xíu hạt nêm và đường cho thịt ngấm vị."
+      },
+      {
+        "title": "Xào kim chi và mì udon",
+        "description": "Khi gà vừa chín tới, cho phần cái kim chi vào xào cùng cho dậy mùi thơm. Tiếp tục trút mì udon vào đảo đều tay khoảng 1-2 phút cho mì ngấm đều sốt kim chi."
+      },
+      {
+        "title": "Hoàn thiện món ăn",
+        "description": "Cho mì xào ra đĩa, rắc thêm chút hành lá cắt nhỏ lên trên và thưởng thức khi còn nóng."
+      }
+    ],
+    "tips": [
+      "Không nên trần mì udon quá lâu tránh làm sợi mì bị nhũn mất độ dai ngon đặc trưng.",
+      "Kim chi đã có vị mặn sẵn nên gia giảm hạt nêm thật nhẹ tay để món ăn vừa miệng."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-01"
   }
 ]
