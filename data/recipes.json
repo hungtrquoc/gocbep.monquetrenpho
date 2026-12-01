@@ -4981,5 +4981,55 @@
     ],
     "published": true,
     "updatedAt": "2026-12-01"
+  },
+  {
+    "slug": "tom-xao-xup-lo-xanh-gion-ngot",
+    "videoId": "UbS5_pOQaFg",
+    "title": "Tôm Xào Xúp Lơ Xanh Giòn Ngọt",
+    "excerpt": "Tôm xào xúp lơ xanh tươi giòn, giữ trọn sắc xanh mướt mắt kết hợp cùng thịt tôm ngọt đậm đà. Món xào thanh nhẹ, dễ nấu giúp bữa cơm gia đình thêm phần ngon miệng và đủ chất.",
+    "coverImage": "https://i.ytimg.com/vi/UbS5_pOQaFg/hqdefault.jpg",
+    "category": "Món chính",
+    "keywords": [
+      "tôm xào xúp lơ",
+      "bông cải xào tôm",
+      "món xào ngon"
+    ],
+    "servings": "2-3 người ăn",
+    "prepTime": "15 phút",
+    "cookTime": "10 phút",
+    "ingredients": [
+      "200g tôm tươi (bóc vỏ, rút chỉ lưng)",
+      "1 cây xúp lơ xanh (bông cải xanh)",
+      "1/2 củ cà rốt (cắt sợi)",
+      "1 cây nấm đùi gà (cắt khúc vừa ăn)",
+      "1 quả ớt sừng",
+      "1 củ hành tím và 3 tép tỏi băm nhỏ",
+      "Gia vị ướp tôm: 1 thìa dầu hào, 1 thìa nước mắm, tiêu xay, bột tỏi, hạt nêm, bột ngọt",
+      "Gia vị nước sốt: 1 thìa xì dầu, 1 thìa dầu hào, 1/2 thìa đường, 2 thìa nước lọc"
+    ],
+    "steps": [
+      {
+        "title": "Sơ chế và ướp nguyên liệu",
+        "description": "Tôm bóc vỏ, rút chỉ đen, rửa sạch rồi ướp cùng dầu hào, nước mắm, tiêu, bột tỏi và hạt nêm. Xúp lơ cắt miếng vừa ăn, cà rốt và nấm đùi gà cắt khúc."
+      },
+      {
+        "title": "Chần rau củ",
+        "description": "Đun sôi nồi nước, cho xúp lơ, cà rốt và nấm vào chần nhanh khoảng 15 giây, sau đó vớt ra ngâm ngay vào thau nước lạnh để giữ độ giòn và màu xanh."
+      },
+      {
+        "title": "Xào tôm",
+        "description": "Làm nóng chảo với ít dầu ăn, phi thơm hành tỏi băm rồi cho phần tôm đã ướp vào đảo nhanh tay đến khi tôm vừa săn lại."
+      },
+      {
+        "title": "Xào hoàn thiện",
+        "description": "Trút toàn bộ rau củ vào chảo cùng tôm, rưới hỗn hợp nước sốt pha sẵn gồm xì dầu, dầu hào, đường và nước lọc vào. Đảo đều tay trên lửa lớn, thêm ớt sừng và rắc tiêu xay rồi tắt bếp."
+      }
+    ],
+    "tips": [
+      "Không nên chần xúp lơ quá lâu vì khi xào lại bông cải sẽ dễ bị nhũn và mất đi độ giòn ngọt.",
+      "Ngâm rau củ vào nước đá lạnh ngay sau khi chần giúp rau giữ được màu xanh mướt rất đẹp mắt."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-01"
   }
 ]
