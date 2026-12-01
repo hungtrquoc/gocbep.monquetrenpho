@@ -4645,5 +4645,50 @@
     ],
     "published": true,
     "updatedAt": "2026-12-01"
+  },
+  {
+    "slug": "banh-khoai-lang-tim-yen-mach-nhan-pho-mai-keo-soi",
+    "videoId": "wbo1C0e5RME",
+    "title": "Bánh Khoai Lang Tím Yến Mạch Nhân Phô Mai Kéo Sợi",
+    "excerpt": "Bánh khoai lang tím yến mạch là món bánh ăn vặt lành mạnh, thơm ngon với sắc tím tự nhiên bắt mắt. Vỏ bánh dẻo mềm kết hợp nhân chà bông phô mai béo ngậy làm siêu nhanh bằng nồi chiên không dầu.",
+    "coverImage": "https://i.ytimg.com/vi/wbo1C0e5RME/hqdefault.jpg",
+    "category": "Bánh & Ăn vặt",
+    "keywords": [
+      "bánh khoai lang tím yến mạch",
+      "bánh khoai lang nướng",
+      "bánh eat clean dễ làm",
+      "cách làm bánh khoai lang tím"
+    ],
+    "servings": "2 người ăn",
+    "prepTime": "15 phút",
+    "cookTime": "10 phút",
+    "ingredients": [
+      "200g khoai lang tím hấp chín",
+      "30g yến mạch cán dẹt",
+      "30ml nước ấm",
+      "2 viên phô mai tam giác hoặc phô mai mozzarella",
+      "20g chà bông gà",
+      "1 muỗng cà phê mè trắng"
+    ],
+    "steps": [
+      {
+        "title": "Trộn bột vỏ bánh",
+        "description": "Nghiền nhuyễn khoai lang tím khi còn ấm, cho yến mạch và một ít nước ấm vào trộn đều đến khi hỗn hợp kết dính mềm mịn."
+      },
+      {
+        "title": "Bọc nhân bánh",
+        "description": "Lót màng bọc thực phẩm ra đĩa, dàn mỏng phần bột khoai lang, đặt chà bông và phô mai vào giữa rồi túm các mép lại, vo tròn."
+      },
+      {
+        "title": "Nướng bánh",
+        "description": "Rắc mè trắng lên mặt bánh, xếp vào nồi chiên không dầu nướng ở nhiệt độ 180°C trong khoảng 10 phút đến khi bánh dậy mùi thơm."
+      }
+    ],
+    "tips": [
+      "Sử dụng màng bọc thực phẩm giúp định hình viên bánh tròn đẹp và không bị dính vào tay.",
+      "Có thể bảo quản bánh trong ngăn mát tủ lạnh 2-3 ngày, khi ăn chỉ cần nướng lại vài phút cho phô mai tan chảy."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-01"
   }
 ]
