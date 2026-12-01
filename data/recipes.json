@@ -4596,5 +4596,54 @@
     ],
     "published": true,
     "updatedAt": "2026-12-01"
+  },
+  {
+    "slug": "muc-xao-ot-chuong-gion-ngot-dua-com",
+    "videoId": "ElsBhi8GWFo",
+    "title": "Mực Xào Ớt Chuông Giòn Ngọt Đưa Cơm",
+    "excerpt": "Mực xào ớt chuông giòn sần sật kết hợp cùng sốt sa tế thơm lừng cay nhẹ. Bí quyết chần mực và xào lửa lớn giúp đĩa xào luôn khô ráo, giữ trọn vị ngọt tự nhiên.",
+    "coverImage": "https://i.ytimg.com/vi/ElsBhi8GWFo/hqdefault.jpg",
+    "category": "Món chính",
+    "keywords": [
+      "cách làm mực xào ớt chuông",
+      "món ngon từ mực",
+      "mực xào cần tỏi"
+    ],
+    "servings": "3-4 người ăn",
+    "prepTime": "15 phút",
+    "cookTime": "10 phút",
+    "ingredients": [
+      "400g mực tươi, làm sạch, cắt khoanh vừa ăn",
+      "1/2 quả ớt chuông đỏ, 1/2 quả ớt chuông vàng, 1/2 quả ớt chuông xanh",
+      "1/2 củ hành tây, cắt miếng vuông",
+      "Rau cần tây, hành lá, 1 quả ớt sừng",
+      "Hành tím băm, tỏi băm, vài lát gừng tươi",
+      "Gia vị ướp mực: 1 thìa cà phê bột nêm, 1/2 thìa cà phê tiêu xay, 1 thìa cà phê dầu hào",
+      "Gia vị nước sốt: 1 thìa canh dầu hào, 1 thìa canh xì dầu, 1 thìa cà phê nước mắm, 1 thìa canh tương ớt, 1 thìa cà phê sa tế tôm, đường, bột ngọt, tiêu xay"
+    ],
+    "steps": [
+      {
+        "title": "Sơ chế và ướp mực",
+        "description": "Mực rửa sạch, cắt khoanh rồi chần sơ qua nước sôi. Vớt ra để ráo, ướp cùng bột nêm, tiêu xay và dầu hào trong khoảng 5-10 phút."
+      },
+      {
+        "title": "Chuẩn bị rau củ và sốt",
+        "description": "Ớt chuông và hành tây cắt miếng vuông vừa ăn. Hành lá, cần tây rửa sạch cắt khúc. Hòa tan hỗn hợp nước sốt gồm dầu hào, xì dầu, nước mắm, tương ớt, sa tế, đường, bột ngọt và tiêu."
+      },
+      {
+        "title": "Xào rau củ và mực",
+        "description": "Phi thơm hành băm, tỏi băm và gừng lát trên chảo dầu nóng. Cho ớt chuông và hành tây vào đảo đều, sau đó trút mực đã ướp vào chung."
+      },
+      {
+        "title": "Hoàn thiện món ăn",
+        "description": "Rưới đều chén nước sốt vào chảo, xào trên lửa lớn đảo thật nhanh tay. Thêm cần tây, hành lá và ớt sừng vào đảo thêm 10 giây rồi tắt bếp, múc ra đĩa thưởng thức."
+      }
+    ],
+    "tips": [
+      "Chần sơ mực qua nước sôi trước khi xào giúp mực săn lại và không bị chảy nước khi xào.",
+      "Luôn giữ lửa lớn trong suốt quá trình xào để rau củ và mực giữ được độ giòn ngọt tươi ngon."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-01"
   }
 ]
