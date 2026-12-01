@@ -4456,5 +4456,54 @@
     ],
     "published": true,
     "updatedAt": "2026-12-01"
+  },
+  {
+    "slug": "khoai-tay-dut-lo-uc-ga-nuong-mem-beo",
+    "videoId": "NQRp0AKRhrQ",
+    "title": "Khoai Tây Đút Lò Ức Gà Nướng Mềm Béo",
+    "excerpt": "Khoai tây đút lò kết hợp cùng ức gà và cà rốt tạo nên món bánh mềm mịn, thơm bùi hấp dẫn. Công thức nướng bằng nồi chiên không dầu vừa nhanh gọn vừa tốt cho sức khoẻ.",
+    "coverImage": "https://i.ytimg.com/vi/NQRp0AKRhrQ/hqdefault.jpg",
+    "category": "Bánh & Ăn vặt",
+    "keywords": [
+      "khoai tây đút lò",
+      "bánh khoai tây ức gà",
+      "món ngon nồi chiên không dầu"
+    ],
+    "servings": "1-2 người ăn",
+    "prepTime": "15 phút",
+    "cookTime": "15 phút",
+    "ingredients": [
+      "150g khoai tây",
+      "100g cà rốt",
+      "100g ức gà xay",
+      "2 quả trứng gà",
+      "1/2 muỗng cà phê tiêu xay",
+      "1/2 muỗng cà phê hạt nêm hoặc đường ăn kiêng",
+      "Sốt mayonnaise ít béo và tương cà"
+    ],
+    "steps": [
+      {
+        "title": "Sơ chế và nghiền củ",
+        "description": "Khoai tây và cà rốt gọt vỏ, cắt miếng rồi luộc chín mềm. Vớt ra đĩa hoặc tô sâu lòng, dùng nĩa nghiền nhuyễn mịn."
+      },
+      {
+        "title": "Trộn hỗn hợp bánh",
+        "description": "Cho ức gà xay vào phần khoai nghiền, nêm tiêu và gia vị, sau đó đập 2 quả trứng gà vào trộn đều tay đến khi thành khối đồng nhất."
+      },
+      {
+        "title": "Nướng bánh",
+        "description": "Dàn đều hỗn hợp vào khuôn hoặc đĩa chịu nhiệt, đặt vào nồi chiên không dầu nướng ở 180 độ C trong 15 phút cho mặt bánh vàng đều."
+      },
+      {
+        "title": "Hoàn thiện và thưởng thức",
+        "description": "Lấy bánh ra đĩa, trang trí đường sốt mayonnaise cùng tương cà lên trên, cắt thành từng miếng vừa ăn và dùng nóng."
+      }
+    ],
+    "tips": [
+      "Nên nghiền khoai và cà rốt lúc còn nóng sẽ nhanh mềm và mịn hơn.",
+      "Có thể làm sẵn để tủ lạnh, khi ăn chỉ cần nướng lại vài phút là bánh vẫn thơm ngon."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-01"
   }
 ]
