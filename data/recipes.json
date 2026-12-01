@@ -5787,5 +5787,49 @@
     ],
     "published": true,
     "updatedAt": "2026-12-01"
+  },
+  {
+    "slug": "goi-tom-chua-ngot-gion-ngon-thanh-mat",
+    "videoId": "8g1W4rsAUC4",
+    "title": "Gỏi Tôm Chua Ngọt Giòn Ngon Thanh Mát",
+    "excerpt": "Gỏi tôm chua ngọt kết hợp giữa tôm tươi ngọt thịt và xoài, cà rốt giòn sần sật. Nước sốt chua cay mặn ngọt đậm đà làm món khai vị hay đổi bữa đều tuyệt vời.",
+    "coverImage": "https://i.ytimg.com/vi/8g1W4rsAUC4/hqdefault.jpg",
+    "category": "Gỏi & Nộm",
+    "keywords": [
+      "cách làm gỏi tôm chua ngọt",
+      "gỏi xoài tôm",
+      "món gỏi ngon dễ làm"
+    ],
+    "servings": "3-4 người ăn",
+    "prepTime": "15 phút",
+    "cookTime": "10 phút",
+    "ingredients": [
+      "300g tôm sú tươi",
+      "1 quả xoài xanh bào sợi",
+      "1 củ cà rốt bào sợi",
+      "1/2 củ hành tây thái mỏng",
+      "Rau húng lủi, lạc rang, hành phi",
+      "Nước mắm, nước cốt chanh, đường, tỏi, ớt băm"
+    ],
+    "steps": [
+      {
+        "title": "Sơ chế và luộc tôm",
+        "description": "Luộc tôm chín tới cùng vài nhánh gốc hành cho thơm, vớt ra ngâm nước nguội rồi bóc vỏ, cắt miếng vừa ăn."
+      },
+      {
+        "title": "Chuẩn bị rau củ và nước sốt",
+        "description": "Bào sợi xoài xanh, cà rốt; hành tây thái mỏng ngâm nước đá cho bớt hăng. Pha nước sốt trộn gỏi từ nước mắm, đường, nước cốt chanh, tỏi và ớt băm nhuyễn."
+      },
+      {
+        "title": "Trộn gỏi và hoàn thiện",
+        "description": "Cho tôm, xoài, cà rốt, hành tây và rau húng lủi vào tô lớn, rưới nước sốt trộn đều nhẹ tay. Cuối cùng rắc lạc rang và hành phi lên trên rồi bày ra đĩa."
+      }
+    ],
+    "tips": [
+      "Hành tây sau khi thái mỏng nên ngâm ngay vào bát nước đá lạnh 10 phút để giữ độ giòn và khử mùi hăng.",
+      "Khi trộn gỏi nên đảo nhẹ tay để rau củ không bị dập nát và không ra nhiều nước."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-01"
   }
 ]
