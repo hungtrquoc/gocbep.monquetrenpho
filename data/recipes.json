@@ -4117,5 +4117,53 @@
     ],
     "published": true,
     "updatedAt": "2026-12-01"
+  },
+  {
+    "slug": "tom-rim-cot-dua-beo-ngay-dua-com",
+    "videoId": "ixQOLQEGgx0",
+    "title": "Tôm Rim Cốt Dừa Béo Ngậy Đưa Cơm",
+    "excerpt": "Tôm rim cốt dừa với thịt tôm dai ngọt quyện cùng sốt dừa béo bùi, đậm vị mặn ngọt hài hòa. Món ăn đơn giản nhưng cực kỳ hao cơm cho bữa cơm gia đình.",
+    "coverImage": "https://i.ytimg.com/vi/ixQOLQEGgx0/hqdefault.jpg",
+    "category": "Món chính",
+    "keywords": [
+      "cách làm tôm rim cốt dừa",
+      "tôm rim nước cốt dừa",
+      "món ngon từ tôm"
+    ],
+    "servings": "2-3 người ăn",
+    "prepTime": "15 phút",
+    "cookTime": "15 phút",
+    "ingredients": [
+      "400g tôm tươi (cắt râu, rửa sạch)",
+      "100ml nước cốt dừa đặc",
+      "1 muỗng canh tỏi băm",
+      "Hành lá cắt khúc, ớt sừng thái lát",
+      "Gia vị ướp tôm: 1/2 muỗng cà phê hạt nêm, 1/3 muỗng cà phê tiêu, 1 muỗng cà phê dầu ăn",
+      "Gia vị sốt rim: 1 muỗng canh nước mắm, 1 muỗng canh đường, 1/2 muỗng canh dầu hào, 1 muỗng canh tương ớt, 1/2 muỗng cà phê hạt nêm"
+    ],
+    "steps": [
+      {
+        "title": "Sơ chế và ướp tôm",
+        "description": "Tôm rửa sạch, cắt bỏ bớt râu và chân. Ướp tôm với hạt nêm, tiêu xay, chút bột ngọt và dầu ăn trong khoảng 10 phút."
+      },
+      {
+        "title": "Áp chảo tôm",
+        "description": "Làm nóng chảo với chút dầu, phi thơm tỏi băm rồi xếp tôm vào áp chảo cho vàng đều hai mặt."
+      },
+      {
+        "title": "Rim tôm với sốt và nước cốt dừa",
+        "description": "Trộn đều hỗn hợp nước sốt rồi rưới lên tôm. Đảo đều cho thấm gia vị, sau đó đổ nước cốt dừa vào rim ở lửa nhỏ cho đến khi nước sốt sệt lại."
+      },
+      {
+        "title": "Hoàn thiện",
+        "description": "Cho hành lá cắt khúc và vài lát ớt sừng vào đảo nhẹ tay khoảng 30 giây rồi tắt bếp, gắp ra đĩa dùng nóng."
+      }
+    ],
+    "tips": [
+      "Nên rim ở lửa nhỏ sau khi cho nước cốt dừa để sốt ngấm từ từ và không bị tách dầu quá mức.",
+      "Chọn tôm tươi vỏ bóng, chắc thịt để khi rim thịt tôm giữ được độ giòn ngọt tự nhiên."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-01"
   }
 ]
