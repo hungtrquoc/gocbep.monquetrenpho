@@ -4690,5 +4690,54 @@
     ],
     "published": true,
     "updatedAt": "2026-12-01"
+  },
+  {
+    "slug": "mi-bo-kim-chi-eat-clean-it-calo-thanh-nhe",
+    "videoId": "IA4DXUUVpZI",
+    "title": "Mì Bò Kim Chi Eat Clean Ít Calo Thanh Nhẹ",
+    "excerpt": "Mì bò kim chi phiên bản eat clean sử dụng mì Chũ kết hợp thịt bò tươi, nấm và đậu hũ non. Nước dùng chua cay dịu nhẹ, vừa no lâu lại cực kỳ thích hợp cho thực đơn giữ dáng.",
+    "coverImage": "https://i.ytimg.com/vi/IA4DXUUVpZI/hqdefault.jpg",
+    "category": "Món nước",
+    "keywords": [
+      "cách nấu mì bò kim chi",
+      "mì bò kim chi eat clean",
+      "món ăn giảm cân ngon miệng",
+      "canh kim chi thịt bò"
+    ],
+    "servings": "1-2 người ăn",
+    "prepTime": "10 phút",
+    "cookTime": "10 phút",
+    "ingredients": [
+      "50g mì Chũ (mì gạo lứt/gấc)",
+      "100g thịt bò nạc thái mỏng",
+      "1 gói kim chi cải thảo (khoảng 100g)",
+      "100g đậu hũ non cắt miếng",
+      "50g nấm kim châm",
+      "1 thìa canh tương ớt Hàn Quốc",
+      "1 thìa canh nước tương",
+      "1 thìa cà phê đường ăn kiêng",
+      "1/2 thìa cà phê ớt bột Hàn Quốc",
+      "Tỏi băm, hành lá, hạt nêm, dầu ăn xịt"
+    ],
+    "steps": [
+      {
+        "title": "Xào kim chi",
+        "description": "Xịt một lớp dầu ăn mỏng vào nồi, phi thơm tỏi băm. Cho kim chi vào cùng nước tương, tương ớt Hàn Quốc, đường ăn kiêng và ớt bột rồi đảo đều tay trong 1-2 phút cho ngấm gia vị."
+      },
+      {
+        "title": "Nấu nước dùng",
+        "description": "Đổ khoảng 400-500ml nước lọc vào nồi kim chi xào, đun sôi rồi nêm thêm một chút hạt nêm cho vừa khẩu vị."
+      },
+      {
+        "title": "Hoàn thành món ăn",
+        "description": "Xếp nấm kim châm, đậu hũ non, thịt bò thái mỏng và mì Chũ vào nồi. Đậy nắp đun sôi lại khoảng 1-2 phút cho mì và thịt bò vừa chín tới, rắc hành lá cắt nhỏ rồi thưởng thức ngay khi còn nóng."
+      }
+    ],
+    "tips": [
+      "Nên xào kỹ kim chi với tương ớt và gia vị trước khi châm nước để giảm bớt độ chua gắt, giúp nước dùng thơm và đậm đà hơn.",
+      "Mì Chũ rất nhanh mềm, chỉ cần nấu vừa sôi tới là tắt bếp để sợi mì giữ được độ dai ngon, không bị nhũn nát."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-01"
   }
 ]
