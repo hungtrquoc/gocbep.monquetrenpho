@@ -6236,5 +6236,56 @@
     ],
     "published": true,
     "updatedAt": "2026-12-01"
+  },
+  {
+    "slug": "bun-bo-hue-chuan-vi-thom-nuc-gian-bep",
+    "videoId": "zL9v8b5kd9o",
+    "title": "Bún Bò Huế Chuẩn Vị Thơm Nức Gian Bếp",
+    "excerpt": "Tô bún bò Huế nóng hổi với nước dùng thanh ngọt từ xương, thơm lừng mùi mắm ruốc và sả ớt sa tế cay nồng. Thưởng thức từng sợi bún mềm dai cùng bắp bò giòn ngọt sẽ khiến cả nhà thích mê.",
+    "coverImage": "https://i.ytimg.com/vi/zL9v8b5kd9o/hqdefault.jpg",
+    "category": "Món nước",
+    "keywords": [
+      "cách nấu bún bò huế",
+      "bún bò huế thơm ngon",
+      "công thức bún bò chuẩn vị"
+    ],
+    "servings": "4-5 người ăn",
+    "prepTime": "25 phút",
+    "cookTime": "90 phút",
+    "ingredients": [
+      "500g bắp bò",
+      "500g thịt chân giò heo",
+      "1kg bún sợi to",
+      "2 muỗng canh mắm ruốc Huế",
+      "5-6 nhánh sả tươi",
+      "1 củ gừng, 2 củ hành tây",
+      "3 muỗng canh sa tế sả ớt",
+      "Gia vị: Nước mắm, hạt nêm, đường phèn, bột ngọt, muối",
+      "Rau ăn kèm: Bắp chuối bào, rau muống bào, giá đỗ, hành lá, rau húng quế"
+    ],
+    "steps": [
+      {
+        "title": "Sơ chế và hầm thịt",
+        "description": "Chần sơ bắp bò và chân giò với nước sôi pha chút muối và sả để khử mùi tanh, sau đó rửa sạch. Cho thịt vào nồi cùng nước, sả đập dập, hành tây và gừng đã nướng thơm rồi đun sôi, hạ nhỏ lửa hầm khoảng 60 phút."
+      },
+      {
+        "title": "Làm nguội thịt và xử lý mắm ruốc",
+        "description": "Khi bắp bò và thịt chân giò chín mềm, vớt ra thả ngay vào tô nước đá lạnh để thịt săn và giòn, sau đó thái lát mỏng. Khuấy đều mắm ruốc với 150ml nước ấm, để yên 15 phút cho lắng rồi gạn lấy phần nước trong."
+      },
+      {
+        "title": "Nấu nước dùng bún bò",
+        "description": "Đổ phần nước trong của mắm ruốc vào nồi nước hầm, nêm nước mắm, hạt nêm, đường phèn và bột ngọt cho vừa khẩu vị. Vớt bọt thường xuyên để nước trong, sau đó cho thêm sa tế sả ớt và đun sôi liu riu thêm 30 phút."
+      },
+      {
+        "title": "Hoàn thiện tô bún",
+        "description": "Chần sơ bún tươi qua nước nóng rồi cho vào tô. Xếp bắp bò, thịt chân giò, giò lụa, các loại rau sống và đầu hành lên trên, sau đó chan nước dùng đang sôi ngập bún và thưởng thức nóng."
+      }
+    ],
+    "tips": [
+      "Luôn gạn lấy phần nước trong của mắm ruốc để nước dùng giữ được mùi thơm thanh mà không bị đục hay lắng cặn chát.",
+      "Ngâm bắp bò và thịt chân giò vào tô nước đá ngay sau khi luộc giúp thịt giữ độ giòn sần sật và không bị thâm bề mặt."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-01"
   }
 ]
