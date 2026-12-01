@@ -3580,5 +3580,55 @@
     ],
     "published": true,
     "updatedAt": "2026-12-01"
+  },
+  {
+    "slug": "thit-heo-quay-gion-bi-no-bung-bang-noi-chien-khong-dau",
+    "videoId": "i-RB-UZ6J4A",
+    "title": "Thịt Heo Quay Giòn Bì Nổ Bung Bằng Nồi Chiên Không Dầu",
+    "excerpt": "Cách làm thịt quay giòn bì với mẹo ủ muối hạt độc đáo giúp lớp bì nổ rộp vàng giòn, phần thịt bên trong vẫn mềm mọng nước.",
+    "coverImage": "https://i.ytimg.com/vi/i-RB-UZ6J4A/hqdefault.jpg",
+    "category": "Món chính",
+    "keywords": [
+      "thịt quay giòn bì",
+      "cách làm thịt quay bằng nồi chiên",
+      "thịt ba chỉ quay giòn bì"
+    ],
+    "servings": "3-4 người ăn",
+    "prepTime": "15 phút",
+    "cookTime": "85 phút",
+    "ingredients": [
+      "1kg thịt ba chỉ nguyên tảng",
+      "1 thìa canh giấm trắng",
+      "3 thìa canh muối hạt",
+      "1 thìa cà phê muối tinh",
+      "1/2 thìa cà phê tiêu xay",
+      "1 thìa cà phê ngũ vị hương (tùy chọn)",
+      "Rau sống, dưa leo, cải chua ăn kèm",
+      "Nước tương tỏi ớt chấm kèm"
+    ],
+    "steps": [
+      {
+        "title": "Sơ chế và ướp thịt",
+        "description": "Rửa sạch miếng thịt, lau thật khô. Dùng bó tăm hoặc kim nhọn xăm đều, dày đặc lên khắp bề mặt da. Khía nhẹ các đường trên phần thịt nạc rồi thoa đều muối tinh và tiêu xay, chú ý không để gia vị dính lên da."
+      },
+      {
+        "title": "Bọc giấy bạc và phủ muối",
+        "description": "Dùng giấy bạc bọc quanh miếng thịt, chừa hở toàn bộ phần da bên trên. Quét một lớp giấm mỏng lên da rồi rải đều muối hạt phủ kín bề mặt."
+      },
+      {
+        "title": "Nướng thịt",
+        "description": "Nướng lần 1 ở 170 độ trong 40 phút. Lấy ra gạt sạch toàn bộ lớp muối hạt trên mặt da. Nướng lần 2 ở 180 độ trong 30 phút để mỡ chảy bớt. Nướng lần 3 ở 200 độ trong 15 phút cho phần bì nổ bung vàng giòn."
+      },
+      {
+        "title": "Hoàn thiện và thưởng thức",
+        "description": "Lấy thịt ra để nguội bớt khoảng 5 phút rồi chặt miếng vừa ăn. Bày ra đĩa cùng dưa leo, rau thơm, dưa cải chua và chấm nước tương tỏi ớt."
+      }
+    ],
+    "tips": [
+      "Xăm da càng đều và lau thật khô ráo thì da nổ càng phồng xốp và giòn lâu.",
+      "Lớp muối hạt có tác dụng hút ẩm bề mặt da cực tốt ở giai đoạn đầu, nhớ gạt sạch muối trước khi tăng nhiệt độ làm giòn bì."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-01"
   }
 ]
