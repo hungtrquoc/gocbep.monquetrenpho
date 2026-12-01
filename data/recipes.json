@@ -2635,5 +2635,57 @@
     ],
     "published": true,
     "updatedAt": "2026-12-01"
+  },
+  {
+    "slug": "com-rang-thap-cam-hat-toi-gion-rum",
+    "videoId": "A3S3plG2BfE",
+    "title": "Cơm Rang Thập Cẩm Hạt Tơi Giòn Rụm",
+    "excerpt": "Món cơm rang thập cẩm vàng ươm, hạt cơm săn tơi kết hợp cùng rau củ giòn ngọt và giò chả đậm đà. Cách chế biến nhanh gọn, tận dụng cơm nguội cực kỳ thơm ngon.",
+    "coverImage": "https://i.ytimg.com/vi/A3S3plG2BfE/hqdefault.jpg",
+    "category": "Món chính",
+    "keywords": [
+      "cơm rang thập cẩm",
+      "cách làm cơm chiên",
+      "cơm chiên dương châu",
+      "món ngon từ cơm nguội"
+    ],
+    "servings": "2-3 người ăn",
+    "prepTime": "15 phút",
+    "cookTime": "15 phút",
+    "ingredients": [
+      "300g cơm nguội",
+      "2 quả trứng gà",
+      "50g giò lụa",
+      "1 cây xúc xích hoặc lạp xưởng",
+      "50g cà rốt",
+      "50g ngô ngọt",
+      "50g đậu Hà Lan",
+      "2 củ hành khô, 2 nhánh hành lá",
+      "Gia vị: Nước mắm, bột canh, bột ngọt, tiêu xay, dầu ăn"
+    ],
+    "steps": [
+      {
+        "title": "Trộn cơm với trứng",
+        "description": "Cho cơm nguội vào âu, thêm trứng gà và 1 thìa cà phê bột canh, trộn đều cho hạt cơm tơi và ngấm đều màu vàng."
+      },
+      {
+        "title": "Sơ chế và xào nhân",
+        "description": "Cà rốt, giò lụa, xúc xích cắt hạt lựu. Đậu và cà rốt chần sơ qua nước sôi. Phi thơm hành khô, cho rau củ và giò chả vào xào chín tới cùng 1 thìa nước mắm rồi múc ra đĩa."
+      },
+      {
+        "title": "Rang cơm",
+        "description": "Làm nóng chảo với dầu ăn, phi thơm hành rồi cho cơm vào rang ở lửa lớn, đảo liên tục đến khi hạt cơm săn lại."
+      },
+      {
+        "title": "Hoàn thiện",
+        "description": "Trút phần nhân thập cẩm vào chảo cơm, đảo đều tay cho hòa quyện, rắc thêm hành lá và tiêu xay rồi tắt bếp."
+      }
+    ],
+    "tips": [
+      "Nên dùng cơm nguội để ráo hoặc để trong ngăn mát tủ lạnh vài tiếng để hạt cơm khi rang được giòn và tơi xốp nhất.",
+      "Rang cơm ở lửa lớn và đảo đều tay giúp hạt cơm săn nhanh mà không bị ngấm nhiều dầu mỡ."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-01"
   }
 ]
