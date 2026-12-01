@@ -3715,5 +3715,57 @@
     ],
     "published": true,
     "updatedAt": "2026-12-01"
+  },
+  {
+    "slug": "bun-tron-nuoc-tuong-toi-ot-thanh-mat-de-lam",
+    "videoId": "4oJsirpZUCk",
+    "title": "Bún Trộn Nước Tương Tỏi Ớt Thanh Mát Dễ Làm",
+    "excerpt": "Bún Trộn Nước Tương Tỏi Ớt là món ăn thanh nhẹ, giải nhiệt hoàn hảo với sự kết hợp của đậu hũ giòn, thịt luộc mềm và rau sống tươi mát quyện cùng nước sốt cay mặn ngọt đậm đà.",
+    "coverImage": "https://i.ytimg.com/vi/4oJsirpZUCk/hqdefault.jpg",
+    "category": "Món chính",
+    "keywords": [
+      "bún trộn nước tương",
+      "cách làm bún trộn",
+      "món ngon thanh mát",
+      "bún trộn chay mặn"
+    ],
+    "servings": "2-3 người ăn",
+    "prepTime": "15 phút",
+    "cookTime": "15 phút",
+    "ingredients": [
+      "500g bún tươi",
+      "2 miếng đậu hũ trắng",
+      "200g thịt nạc heo hoặc ba chỉ",
+      "1 cây xà lách, 2 quả dưa leo, giá đỗ, rau thơm",
+      "3 tép tỏi, 2 quả ớt băm nhỏ",
+      "4 muỗng canh nước tương",
+      "1.5 muỗng canh đường",
+      "1 muỗng canh nước cốt chanh hoặc tắc",
+      "Đậu phộng rang giã dập, hành phi"
+    ],
+    "steps": [
+      {
+        "title": "Sơ chế và chiên đậu hũ",
+        "description": "Đậu hũ cắt miếng dài vừa ăn. Cho dầu vào chảo đun nóng rồi thả đậu hũ vào chiên vàng giòn đều các mặt, vớt ra để ráo dầu."
+      },
+      {
+        "title": "Luộc thịt và cắt rau",
+        "description": "Luộc chín thịt heo cùng chút hành tím đập dập. Để nguội rồi cắt lát mỏng. Các loại rau sống, dưa leo rửa sạch và cắt sợi vừa ăn."
+      },
+      {
+        "title": "Pha nước tương tỏi ớt",
+        "description": "Khuấy đều nước tương, đường, nước cốt chanh cùng tỏi ớt băm nhuyễn sao cho vừa khẩu vị chua cay mặn ngọt."
+      },
+      {
+        "title": "Hoàn thành tô bún trộn",
+        "description": "Cho bún vào tô, xếp thịt luộc, đậu hũ chiên, rau sống xung quanh. Rắc hành phi, đậu phộng rang lên trên rồi chan nước tương tỏi ớt, trộn đều và thưởng thức."
+      }
+    ],
+    "tips": [
+      "Chiên đậu hũ ở lửa vừa giúp lớp vỏ ngoài giòn rụm mà bên trong vẫn giữ được độ mềm béo.",
+      "Có thể điều chỉnh độ cay ngọt của nước tương tùy theo khẩu vị gia đình."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-01"
   }
 ]
