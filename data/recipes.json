@@ -6516,5 +6516,57 @@
     ],
     "published": true,
     "updatedAt": "2026-12-01"
+  },
+  {
+    "slug": "uc-ga-nuong-sot-mayonnaise-chua-ngot-la-mieng",
+    "videoId": "0lQCq7n_qZ8",
+    "title": "Ức Gà Nướng Sốt Mayonnaise Chua Ngọt Lạ Miệng",
+    "excerpt": "Ức gà nướng sốt mayonnaise là gợi ý hoàn hảo cho thực đơn ăn kiêng lành mạnh mà không sợ ngán. Thịt gà nướng mềm thơm quyện cùng sốt béo ngậy chua ngọt bắt vị vô cùng.",
+    "coverImage": "https://i.ytimg.com/vi/0lQCq7n_qZ8/hqdefault.jpg",
+    "category": "Món chính",
+    "keywords": [
+      "cách làm ức gà nướng",
+      "ức gà sốt mayonnaise",
+      "món ăn eat clean ngon",
+      "ức gà nồi chiên không dầu"
+    ],
+    "servings": "1-2 người ăn",
+    "prepTime": "15 phút",
+    "cookTime": "15 phút",
+    "ingredients": [
+      "200g ức gà tươi",
+      "2 muỗng canh xốt mayonnaise (loại giảm béo)",
+      "1 muỗng cà phê mật ong",
+      "1 muỗng cà phê tương ớt",
+      "1/2 muỗng cà phê ớt bột",
+      "1/2 muỗng cà phê hạt nêm và tiêu xay",
+      "1 lát chanh tươi",
+      "Một ít ngò rí băm nhỏ",
+      "100g cơm gạo lứt ăn kèm"
+    ],
+    "steps": [
+      {
+        "title": "Sơ chế và ướp thịt gà",
+        "description": "Ức gà rửa sạch, thấm khô rồi cắt thành các khối vuông nhỏ vừa ăn. Cho gà vào khay, nêm hạt nêm, bột ngọt, tiêu, ớt bột, tương ớt và một ít mật ong, trộn đều rồi ướp khoảng 15 phút cho thấm vị."
+      },
+      {
+        "title": "Nướng ức gà",
+        "description": "Làm nóng nồi chiên không dầu, cho phần ức gà đã ướp vào nướng ở nhiệt độ 180 độ C trong vòng 15 phút cho thịt chín vàng đều các mặt."
+      },
+      {
+        "title": "Pha nước sốt mayonnaise thảo mộc",
+        "description": "Cho 2 muỗng xốt mayonnaise vào chén, thêm mật ong, vắt nước cốt 1 lát chanh và cho ngò rí băm nhỏ vào, khuấy đều đến khi hỗn hợp sốt mịn sánh."
+      },
+      {
+        "title": "Hoàn thành và thưởng thức",
+        "description": "Xới cơm gạo lứt ra đĩa, gắp ức gà nướng ra bên cạnh rồi rưới đều nước sốt mayonnaise lên trên thịt gà và thưởng thức khi còn nóng."
+      }
+    ],
+    "tips": [
+      "Cắt ức gà thành các miếng đều nhau để khi nướng gà chín cùng lúc, không bị khô mép.",
+      "Thêm một chút ngò rí vào sốt mayonnaise giúp cân bằng độ béo và dậy mùi thơm tươi mát hơn."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-01"
   }
 ]
