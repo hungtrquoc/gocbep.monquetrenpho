@@ -2048,5 +2048,54 @@
     ],
     "published": true,
     "updatedAt": "2026-12-01"
+  },
+  {
+    "slug": "canh-ca-doc-mung-chua-thanh-thanh-mat",
+    "videoId": "TcXi_F0vnjk",
+    "title": "Canh Cá Dọc Mùng Chua Thanh Thanh Mát",
+    "excerpt": "Món canh cá dọc mùng thơm nức mùi thì là, nước canh vàng óng ánh vị chua thanh từ sấu và dọc mùng giòn xốp cực kỳ hấp dẫn.",
+    "coverImage": "https://i.ytimg.com/vi/TcXi_F0vnjk/hqdefault.jpg",
+    "category": "Món nước",
+    "keywords": [
+      "cách nấu canh cá dọc mùng",
+      "canh cá nấu sấu",
+      "canh chua cá trắm"
+    ],
+    "servings": "3-4 người ăn",
+    "prepTime": "20 phút",
+    "cookTime": "25 phút",
+    "ingredients": [
+      "500g cá trắm (khúc giữa)",
+      "3-4 cây dọc mùng",
+      "2 quả cà chua",
+      "2-3 quả sấu tươi",
+      "1 nhánh nghệ tươi (giã lấy nước)",
+      "Hành lá, thì là, hành khô, tỏi băm",
+      "Gia vị: Nước mắm, bột canh, mì chính, muối hạt"
+    ],
+    "steps": [
+      {
+        "title": "Sơ chế dọc mùng",
+        "description": "Tước sạch vỏ dọc mùng, thái vát xéo rồi bóp kỹ với 1 thìa muối hạt trong vài phút, sau đó xả lại nhiều lần với nước sạch và vắt kiệt."
+      },
+      {
+        "title": "Ướp cá",
+        "description": "Cá trắm rửa sạch qua nước muối loãng, ướp cùng 1 thìa nước mắm, 1 thìa bột canh và 2 thìa nước cốt nghệ tươi."
+      },
+      {
+        "title": "Nấu nước dùng",
+        "description": "Phi thơm hành tỏi băm, xào sơ cà chua rồi cho cá vào xào cùng. Chế nước sôi ngập cá và thả quả sấu vào đun sôi khoảng 15-20 phút."
+      },
+      {
+        "title": "Hoàn thiện món canh",
+        "description": "Dầm nát sấu để lấy vị chua, nêm nếm lại gia vị vừa ăn. Thả tiếp cà chua bổ múi, dọc mùng, hành lá và thì là vào nấu sôi bùng 1-2 phút rồi tắt bếp."
+      }
+    ],
+    "tips": [
+      "Nên đeo găng tay khi tước và bóp dọc mùng để tránh bị ngứa tay.",
+      "Nước nghệ giúp cá khử mùi tanh và nước canh có màu vàng đẹp tự nhiên."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-01"
   }
 ]
