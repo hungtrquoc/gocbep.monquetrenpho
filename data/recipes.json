@@ -6997,5 +6997,56 @@
     ],
     "published": true,
     "updatedAt": "2026-12-01"
+  },
+  {
+    "slug": "tokbokki-yen-mach-healthy-deo-dai",
+    "videoId": "cDIeCiXrYOQ",
+    "title": "Tokbokki Yến Mạch Healthy Dẻo Dai",
+    "excerpt": "Món Tokbokki yến mạch tự làm tại nhà cực kỳ dễ làm, sợi bánh dẻo mềm kết hợp sốt cay ngọt đẫm vị. Đây là lựa chọn ăn vặt tuyệt vời cho những ai yêu thích món Hàn nhưng vẫn muốn giữ dáng.",
+    "coverImage": "https://i.ytimg.com/vi/cDIeCiXrYOQ/hqdefault.jpg",
+    "category": "Bánh & Ăn vặt",
+    "keywords": [
+      "cách làm tokbokki yến mạch",
+      "tokbokki giảm cân",
+      "món ngon healthy"
+    ],
+    "servings": "1-2 người ăn",
+    "prepTime": "15 phút",
+    "cookTime": "15 phút",
+    "ingredients": [
+      "40g bột yến mạch",
+      "20g bột năng",
+      "Nước nóng",
+      "1 thìa canh tương ớt Hàn Quốc (Gochujang)",
+      "1 thìa canh tương ớt",
+      "1 gói đường ăn kiêng",
+      "Kim chi, hành tây cắt nhỏ",
+      "Chả cá hoặc mọc gà cắt lát",
+      "1 quả trứng gà"
+    ],
+    "steps": [
+      {
+        "title": "Trộn và nhồi bột",
+        "description": "Trộn bột yến mạch và bột năng trong tô, thêm nước nóng từ từ rồi dùng đũa khuấy đều. Sau đó dùng tay nhồi kỹ đến khi được khối bột dẻo mịn."
+      },
+      {
+        "title": "Tạo hình và luộc bánh",
+        "description": "Lăn bột thành các dải dài rồi dùng dao cắt khúc vừa ăn. Đun sôi một nồi nước, thả bánh vào luộc đến khi bánh nổi lên mặt nước thì vớt ra."
+      },
+      {
+        "title": "Nấu sốt tokbokki",
+        "description": "Khuấy đều tương ớt Hàn Quốc, tương ớt, đường ăn kiêng với ít nước lọc. Đổ sốt vào nồi đun sôi, sau đó cho kim chi, hành tây và chả vào đảo đều."
+      },
+      {
+        "title": "Hoàn thiện món ăn",
+        "description": "Cho phần bánh gạo đã luộc vào nồi sốt nấu thêm vài phút cho thấm gia vị, đập thêm một quả trứng gà nấu đến độ chín mong muốn rồi tắt bếp, múc ra tô thưởng thức."
+      }
+    ],
+    "tips": [
+      "Bắt buộc dùng nước nóng khi nhồi bột để yến mạch và bột năng nở đều, tạo độ dẻo kết dính tốt.",
+      "Có thể gia giảm lượng tương ớt tùy theo khẩu vị ăn cay của gia đình."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-01"
   }
 ]
