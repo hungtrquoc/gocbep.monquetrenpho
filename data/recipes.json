@@ -6129,5 +6129,58 @@
     ],
     "published": true,
     "updatedAt": "2026-12-01"
+  },
+  {
+    "slug": "sa-te-sa-ot-do-ong-anh-thom-cay-chuan-vi",
+    "videoId": "OBy_GSmfsgE",
+    "title": "Sa Tế Sả Ớt Đỏ Óng Ánh Thơm Cay Chuẩn Vị",
+    "excerpt": "Sa tế sả ớt tự làm tại nhà với màu đỏ đẹp mắt, vị cay nồng xen lẫn hương thơm của sả tỏi phi. Gia vị tuyệt vời để chấm lẩu, ướp đồ nướng hay nấu các món nước.",
+    "coverImage": "https://i.ytimg.com/vi/OBy_GSmfsgE/hqdefault.jpg",
+    "category": "Nước chấm & Gia vị",
+    "keywords": [
+      "cách làm sa tế sả ớt",
+      "sa tế chấm lẩu",
+      "sa tế ăn hủ tiếu",
+      "gia vị sa tế"
+    ],
+    "servings": "1 hũ 500ml",
+    "prepTime": "15 phút",
+    "cookTime": "15 phút",
+    "ingredients": [
+      "250g dầu ăn",
+      "150g dầu màu điều",
+      "100g sả băm",
+      "100g hành tím băm",
+      "100g tỏi xay",
+      "80g ớt tươi xay",
+      "100g ớt bột",
+      "2 muỗng canh đường",
+      "1 muỗng canh muối",
+      "2 muỗng canh bột ngọt"
+    ],
+    "steps": [
+      {
+        "title": "Phi sả và hành tím",
+        "description": "Làm nóng 250g dầu ăn trong chảo, cho sả băm vào phi lửa vừa tầm 2-3 phút cho thơm. Sau đó cho hành tím băm vào đảo đều cho dậy mùi."
+      },
+      {
+        "title": "Thêm dầu điều, tỏi và ớt tươi",
+        "description": "Rót dầu màu điều vào chảo, tiếp tục cho tỏi xay và ớt tươi xay vào đảo đều tay đến khi tỏi ớt nổi lên mặt dầu."
+      },
+      {
+        "title": "Nêm gia vị và hoàn thành",
+        "description": "Nêm đường, muối, bột ngọt và cho ớt bột vào. Đảo thật đều trên lửa nhỏ nhất để hỗn hợp sệt lại, lên màu đẹp mắt và không bị cháy rồi tắt bếp."
+      },
+      {
+        "title": "Bảo quản",
+        "description": "Để sa tế nguội hoàn toàn rồi cho vào hũ thủy tinh sạch đậy kín, bảo quản ngăn mát tủ lạnh dùng được 2-3 tháng."
+      }
+    ],
+    "tips": [
+      "Khi cho ớt bột vào phải hạ lửa nhỏ nhất và đảo liên tục để tránh sa tế bị cháy đen, mất màu đẹp.",
+      "Dùng muỗng khô, sạch mỗi khi lấy sa tế để bảo quản được lâu không bị mốc."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-01"
   }
 ]
