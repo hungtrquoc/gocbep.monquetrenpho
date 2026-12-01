@@ -5649,5 +5649,54 @@
     ],
     "published": true,
     "updatedAt": "2026-12-01"
+  },
+  {
+    "slug": "tom-chien-bo-toi-sot-thai-cay-nong",
+    "videoId": "ZdstVHsZKdg",
+    "title": "Tôm Chiên Bơ Tỏi Sốt Thái Cay Nồng",
+    "excerpt": "Tôm chiên bơ tỏi với lớp vỏ đỏ au giòn thơm quyện sốt bơ tỏi béo ngậy. Thịt tôm dai ngọt chấm cùng sốt Thái chua cay tạo nên hương vị bùng nổ khó cưỡng.",
+    "coverImage": "https://i.ytimg.com/vi/ZdstVHsZKdg/hqdefault.jpg",
+    "category": "Món chính",
+    "keywords": [
+      "cách làm tôm chiên bơ tỏi",
+      "tôm sốt bơ tỏi",
+      "tôm chiên sốt thái"
+    ],
+    "servings": "2-3 người ăn",
+    "prepTime": "15 phút",
+    "cookTime": "10 phút",
+    "ingredients": [
+      "400g tôm sú hoặc tôm càng to",
+      "40g bơ lạt",
+      "2 củ tỏi băm nhuyễn",
+      "1/2 muỗng cà phê tiêu xay",
+      "2 muỗng canh nước mắm",
+      "1.5 muỗng canh đường",
+      "1 muỗng canh nước cốt chanh",
+      "Ớt, ngò rí, hành tím băm nhuyễn"
+    ],
+    "steps": [
+      {
+        "title": "Sơ chế tôm",
+        "description": "Tôm rửa sạch, dùng kéo cắt dọc sống lưng, bỏ chỉ đen rồi rửa lại và để ráo nước."
+      },
+      {
+        "title": "Chiên sơ tôm",
+        "description": "Đun nóng dầu ăn trên chảo, cho tôm vào chiên sơ đến khi vỏ chuyển sang màu đỏ cam và thịt tôm vừa săn lại thì vớt ra."
+      },
+      {
+        "title": "Nhồi bơ tỏi và áp chảo",
+        "description": "Trộn đều bơ lạt mềm cùng tỏi băm và tiêu xay. Dùng muỗng nhồi hỗn hợp bơ tỏi vào dọc khe sống lưng tôm. Cho tôm vào chảo cùng ít bơ, áp chảo lửa nhỏ đảo đều các mặt cho tôm chín vàng thơm."
+      },
+      {
+        "title": "Pha sốt chấm",
+        "description": "Khuấy tan đường, bột ngọt, nước mắm và nước cốt chanh, sau đó cho tỏi, ớt, hành tím và ngò rí băm vào khuấy đều."
+      }
+    ],
+    "tips": [
+      "Nên chiên tôm lửa nhỏ khi đã nhồi bơ tỏi để tỏi không bị cháy khét và bơ ngấm sâu vào từng thớ thịt tôm."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-01"
   }
 ]
