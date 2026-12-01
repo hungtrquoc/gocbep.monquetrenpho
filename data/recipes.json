@@ -2001,5 +2001,52 @@
     ],
     "published": true,
     "updatedAt": "2026-10-29"
+  },
+  {
+    "slug": "ca-bong-kho-tieu-cay-nong-dua-com",
+    "videoId": "to2bHk12dZA",
+    "title": "Cá Bống Kho Tiêu Cay Nồng Đưa Cơm",
+    "excerpt": "Món cá bống kho tiêu với thịt cá săn chắc ngấm đều sốt kho keo sánh, cay the nồng nàn cực kỳ hao cơm.",
+    "coverImage": "https://i.ytimg.com/vi/to2bHk12dZA/hqdefault.jpg",
+    "category": "Món chính",
+    "keywords": [
+      "cá bống kho tiêu",
+      "cách kho cá bống",
+      "cá kho tiêu"
+    ],
+    "servings": "3-4 người ăn",
+    "prepTime": "15 phút",
+    "cookTime": "25 phút",
+    "ingredients": [
+      "500g cá bống tươi",
+      "1 chén nước dừa tươi",
+      "50g tóp mỡ",
+      "2 nhánh tiêu xanh, vài quả ớt hiểm",
+      "Hành tím, hành lá",
+      "Gia vị: Nước mắm, đường, muối hạt, tiêu xay, bột ngọt"
+    ],
+    "steps": [
+      {
+        "title": "Sơ chế cá bống",
+        "description": "Làm sạch ruột, mang và vây cá. Bóp cá thật kỹ với muối hạt rồi rửa sạch lại, để ráo."
+      },
+      {
+        "title": "Thắng nước màu",
+        "description": "Đun đường trên chảo với lửa vừa cho đến khi đường tan chảy và chuyển sang màu nâu cánh gián."
+      },
+      {
+        "title": "Ướp cá",
+        "description": "Xếp cá vào nồi, thêm tóp mỡ, hành tím, ớt, tiêu xanh cùng nước mắm, bột ngọt, muối, đường và nước màu."
+      },
+      {
+        "title": "Kho cá",
+        "description": "Châm nước dừa tươi vào kho lửa lớn cho cá săn lại, sau đó hạ lửa liu riu, thêm hành lá và tiêu xay, đun đến khi sốt keo sánh."
+      }
+    ],
+    "tips": [
+      "Dùng nước dừa tươi kho giúp thịt cá ngọt mềm tự nhiên và nước sốt bóng đẹp hơn."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-01"
   }
 ]
