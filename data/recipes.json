@@ -6613,5 +6613,59 @@
     ],
     "published": true,
     "updatedAt": "2026-12-01"
+  },
+  {
+    "slug": "ba-chi-lac-sa-tac-gion-rum-chua-cay",
+    "videoId": "eNil7sgPzW4",
+    "title": "Ba Chỉ Lắc Sả Tắc Giòn Rụm Chua Cay",
+    "excerpt": "Ba chỉ lắc sả tắc với từng miếng thịt chiên giòn rụm ngấm trọn vị chua ngọt đậm đà và mùi thơm nồng nàn từ sả tắc. Món ăn vặt hoặc nhâm nhi cực kỳ bắt vị, làm siêu nhanh tại nhà.",
+    "coverImage": "https://i.ytimg.com/vi/eNil7sgPzW4/hqdefault.jpg",
+    "category": "Bánh & Ăn vặt",
+    "keywords": [
+      "ba chỉ lắc sả tắc",
+      "cách làm ba chỉ lắc sả tắc",
+      "thịt chiên giòn lắc tắc",
+      "món nhậu ngon"
+    ],
+    "servings": "2-3 người ăn",
+    "prepTime": "15 phút",
+    "cookTime": "15 phút",
+    "ingredients": [
+      "400g thịt ba chỉ",
+      "3 cây sả tươi, bào mỏng",
+      "4-5 quả quất (tắc), thái lát",
+      "1 nắm lá húng quế",
+      "2 trái ớt sừng, thái lát",
+      "2 muỗng canh nước mắm",
+      "2 muỗng canh nước cốt tắc",
+      "2 muỗng canh đường",
+      "1 muỗng canh tỏi băm",
+      "1 muỗng canh ớt băm",
+      "Dầu ăn để chiên"
+    ],
+    "steps": [
+      {
+        "title": "Chiên thịt ba chỉ",
+        "description": "Thịt ba chỉ rửa sạch, để ráo. Bắc chảo dầu nóng, cho thịt vào chiên lửa vừa đến khi lớp da nổ vàng giòn và chín đều hai mặt thì vớt ra để ráo dầu."
+      },
+      {
+        "title": "Cắt thịt và chuẩn bị phụ liệu",
+        "description": "Cắt thịt chiên thành từng lát mỏng vừa ăn. Sả bào mỏng, tắc thái lát bỏ hạt, ớt thái xéo, lá quế nhặt sạch."
+      },
+      {
+        "title": "Pha sốt trộn",
+        "description": "Khuấy đều hỗn hợp nước mắm, đường, nước cốt tắc, tỏi băm và ớt băm cho tan hết đường tạo thành sốt chua ngọt cay đậm đà."
+      },
+      {
+        "title": "Trộn thịt lắc sả tắc",
+        "description": "Cho thịt vào âu lớn, thêm sả, tắc, ớt lát và lá quế, rưới đều nước sốt rồi đeo bao tay trộn đều cho thấm gia vị là hoàn thành."
+      }
+    ],
+    "tips": [
+      "Khía nhẹ phần da heo và lau thật khô trước khi chiên để da nổ giòn xốp và không bị bắn dầu.",
+      "Bỏ hạt tắc trước khi trộn để món ăn không bị đắng khi ngâm lâu."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-01"
   }
 ]
