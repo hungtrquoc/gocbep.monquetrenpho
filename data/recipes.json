@@ -4882,5 +4882,53 @@
     ],
     "published": true,
     "updatedAt": "2026-12-01"
+  },
+  {
+    "slug": "banh-khoai-lang-trung-muoi-pho-mai-nuong-gion",
+    "videoId": "nchVZ1sAt1c",
+    "title": "Bánh Khoai Lang Trứng Muối Phô Mai Nướng Giòn",
+    "excerpt": "Bánh khoai lang nướng thơm lừng với lớp vỏ yến mạch bùi giòn, bọc trọn nhân trứng muối chà bông mằn mặn và phô mai kéo sợi tan chảy hấp dẫn.",
+    "coverImage": "https://i.ytimg.com/vi/nchVZ1sAt1c/hqdefault.jpg",
+    "category": "Bánh & Ăn vặt",
+    "keywords": [
+      "cách làm bánh khoai lang",
+      "bánh khoai lang trứng muối phô mai",
+      "bánh khoai lang healthy"
+    ],
+    "servings": "1-2 người ăn",
+    "prepTime": "15 phút",
+    "cookTime": "15 phút",
+    "ingredients": [
+      "100g khoai lang vàng",
+      "20g yến mạch cán vỡ",
+      "1 lòng đỏ trứng muối",
+      "5g chà bông gà cay",
+      "15g phô mai mozzarella kéo sợi",
+      "15ml sữa tươi không đường"
+    ],
+    "steps": [
+      {
+        "title": "Sơ chế và làm vỏ bánh",
+        "description": "Hấp chín khoai lang rồi dùng nĩa nghiền nhuyễn trong tô. Thêm 20g yến mạch cán vỡ và một chút sữa tươi vào trộn đều đến khi thành khối dẻo mịn."
+      },
+      {
+        "title": "Chuẩn bị nhân bánh",
+        "description": "Hấp chín lòng đỏ trứng muối trong 15 phút, sau đó đem dầm nhuyễn rồi trộn đều với chà bông gà cay."
+      },
+      {
+        "title": "Tạo hình bánh",
+        "description": "Lấy một lượng bột khoai lang dàn mỏng trên tay, cho hỗn hợp trứng muối chà bông cùng phô mai mozzarella vào giữa, sau đó khéo léo bọc kín lại và vo tròn."
+      },
+      {
+        "title": "Nướng bánh",
+        "description": "Xếp bánh vào nồi chiên không dầu lót giấy bạc, nướng ở nhiệt độ 170 độ C trong vòng 15 phút đến khi vỏ ngoài vàng thơm."
+      }
+    ],
+    "tips": [
+      "Không nên cho quá nhiều sữa tươi kẻo vỏ bánh bị nhão, khó vo tròn và dễ nứt khi nướng.",
+      "Bọc kín nhân phô mai bên trong để tránh phô mai chảy ra ngoài làm cháy khét."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-01"
   }
 ]
