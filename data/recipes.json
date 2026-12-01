@@ -3525,5 +3525,60 @@
     ],
     "published": true,
     "updatedAt": "2026-12-01"
+  },
+  {
+    "slug": "goi-hai-san-sot-thai-gion-cay-tuoi-mat",
+    "videoId": "JRKmwpm4C-w",
+    "title": "Gỏi Hải Sản Sốt Thái Giòn Cay Tươi Mát",
+    "excerpt": "Gỏi hải sản sốt Thái kết hợp giữa tôm, mực giòn sần sật cùng xoài xanh và sốt Thái chua cay đậm vị. Món khai vị thanh mát, cực kỳ kích thích vị giác cho các bữa tiệc gia đình.",
+    "coverImage": "https://i.ytimg.com/vi/JRKmwpm4C-w/hqdefault.jpg",
+    "category": "Gỏi & Nộm",
+    "keywords": [
+      "gỏi hải sản sốt thái",
+      "cách làm nộm hải sản",
+      "gỏi tôm mực thái lan"
+    ],
+    "servings": "3-4 người ăn",
+    "prepTime": "20 phút",
+    "cookTime": "15 phút",
+    "ingredients": [
+      "300g tôm sú tươi",
+      "300g mực lá tươi",
+      "300g sò mai hoặc sò lụa",
+      "1 quả xoài xanh",
+      "1 quả dưa leo",
+      "1 nhánh gừng tươi cắt lát",
+      "50g rau húng lủi",
+      "1 chai sốt Thái trộn gỏi",
+      "30g đậu phộng rang giã dập"
+    ],
+    "steps": [
+      {
+        "title": "Sơ chế hải sản",
+        "description": "Mực làm sạch, khía vảy rồng rồi cắt miếng. Sò rửa sạch luộc tách lấy thịt. Tôm rửa sạch."
+      },
+      {
+        "title": "Luộc chín hải sản",
+        "description": "Đun sôi nồi nước với vài lát gừng, luộc chín lần lượt mực và tôm rồi vớt ra ngâm nước đá để giữ độ giòn. Tôm bóc bỏ vỏ."
+      },
+      {
+        "title": "Chuẩn bị rau củ",
+        "description": "Xoài xanh và dưa leo gọt vỏ, dùng dao răng cưa cắt sợi vừa ăn. Rau húng lủi nhặt rửa sạch."
+      },
+      {
+        "title": "Trộn gỏi hải sản",
+        "description": "Cho tôm, mực, sò, xoài, dưa leo và rau thơm vào tô lớn, rưới nước sốt Thái vào rồi dùng tay trộn nhẹ nhàng cho thấm đều gia vị."
+      },
+      {
+        "title": "Trình bày và thưởng thức",
+        "description": "Gắp gỏi ra đĩa, rắc thêm đậu phộng rang lên trên, ăn kèm nước sốt chấm chua cay."
+      }
+    ],
+    "tips": [
+      "Luộc hải sản không nên luộc quá lâu để tránh bị dai và mất độ ngọt tự nhiên.",
+      "Trộn gỏi ngay trước khi ăn để rau củ giữ được độ giòn rụm, không bị chảy nước."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-01"
   }
 ]
