@@ -6422,5 +6422,49 @@
     ],
     "published": true,
     "updatedAt": "2026-12-01"
+  },
+  {
+    "slug": "che-duong-nhan-bot-san-hat-chia",
+    "videoId": "jck1sLEHXTw",
+    "title": "Chè Dưỡng Nhan Bột Sắn Hạt Chia",
+    "excerpt": "Món chè dưỡng nhan bột sắn hạt chia thanh mát, dễ nấu tại nhà giúp thanh nhiệt và giữ dáng hiệu quả. Công thức biến tấu nhanh gọn cho ngày bận rộn.",
+    "coverImage": "https://i.ytimg.com/vi/jck1sLEHXTw/hqdefault.jpg",
+    "category": "Tráng miệng",
+    "keywords": [
+      "cách nấu chè dưỡng nhan",
+      "chè hạt chia bột sắn",
+      "món tráng miệng thanh mát"
+    ],
+    "servings": "1-2 người ăn",
+    "prepTime": "10 phút",
+    "cookTime": "10 phút",
+    "ingredients": [
+      "20g táo đỏ khô, cắt lát",
+      "10g kỷ tử",
+      "1 muỗng canh hạt chia",
+      "2 muỗng canh bột sắn dây",
+      "300ml nước lọc",
+      "1 muỗng canh đường phèn (tùy khẩu vị)"
+    ],
+    "steps": [
+      {
+        "title": "Sơ chế nguyên liệu",
+        "description": "Ngâm hạt chia với nước ấm cho nở đều. Hòa tan bột sắn dây với một ít nước lọc trong chén nhỏ."
+      },
+      {
+        "title": "Nấu bột sắn dây",
+        "description": "Cho phần nước bột sắn vào nồi, đun trên lửa nhỏ và khuấy đều tay liên tục cho đến khi bột chuyển sang màu trong suốt."
+      },
+      {
+        "title": "Hoàn thành món chè",
+        "description": "Thêm táo đỏ cắt lát, kỷ tử và hạt chia đã ngâm nở vào nồi, khuấy đều thêm khoảng 1-2 phút cho hòa quyện rồi tắt bếp, múc ra bát thưởng thức."
+      }
+    ],
+    "tips": [
+      "Khuấy bột sắn dây liên tục đều tay trên lửa nhỏ để chè mịn sánh và không bị vón cục.",
+      "Có thể để lạnh trước khi ăn để tăng cảm giác thanh mát, sảng khoái."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-01"
   }
 ]
