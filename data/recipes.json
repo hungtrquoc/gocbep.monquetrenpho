@@ -5831,5 +5831,53 @@
     ],
     "published": true,
     "updatedAt": "2026-12-01"
+  },
+  {
+    "slug": "sushi-nuong-ca-hoi-gao-lut-tien-loi",
+    "videoId": "duoUiOAWA6Y",
+    "title": "Sushi Nướng Cá Hồi Gạo Lứt Tiện Lợi",
+    "excerpt": "Sushi nướng cá hồi gạo lứt kết hợp cùng rong biển giòn rụm và sốt béo ngậy. Món ăn nhanh gọn, lành mạnh cực kỳ thích hợp cho bữa ăn tiện lợi cuối tuần.",
+    "coverImage": "https://i.ytimg.com/vi/duoUiOAWA6Y/hqdefault.jpg",
+    "category": "Món chính",
+    "keywords": [
+      "sushi nướng",
+      "cơm sushi cá hồi",
+      "sushi gạo lứt healthy"
+    ],
+    "servings": "1-2 người ăn",
+    "prepTime": "15 phút",
+    "cookTime": "10 phút",
+    "ingredients": [
+      "150g cơm gạo lứt nấu chín",
+      "100g cá hồi nướng chín, xé nhỏ",
+      "50g rau củ hỗn hợp (bắp ngọt, đậu Hà Lan, cà rốt)",
+      "2 thìa canh sữa chua không đường",
+      "1 thìa cà phê nước tương",
+      "2 thìa cà phê tương ớt",
+      "1 thìa cà phê sốt mayonnaise",
+      "2 thìa canh rong biển vụn trộn mè",
+      "1/2 thìa cà phê giấm gạo và đường kiêng",
+      "Rong biển lá ăn kèm"
+    ],
+    "steps": [
+      {
+        "title": "Trộn nhân cá hồi",
+        "description": "Cho cá hồi xé nhỏ vào tô cùng rau củ luộc, sữa chua không đường, nước tương và tương ớt, trộn đều cho ngấm gia vị."
+      },
+      {
+        "title": "Xếp các lớp sushi",
+        "description": "Trộn cơm gạo lứt với chút giấm và đường kiêng, ém phẳng xuống đáy khuôn thuỷ tinh. Rắc một lớp rong biển vụn lên trên rồi dàn đều hỗn hợp cá hồi."
+      },
+      {
+        "title": "Nướng và thưởng thức",
+        "description": "Xịt sốt mayonnaise và tương ớt lên mặt, nướng trong nồi chiên không dầu ở 180 độ C trong 7 phút. Rắc thêm rong biển vụn và ăn kèm rong biển lá."
+      }
+    ],
+    "tips": [
+      "Dùng sữa chua không đường thay cho nhiều mayonnaise giúp giảm calo nhưng vẫn giữ được độ ẩm mềm cho cá hồi.",
+      "Nên dùng khuôn thuỷ tinh chịu nhiệt chuyên dụng cho lò nướng và nồi chiên không dầu."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-01"
   }
 ]
