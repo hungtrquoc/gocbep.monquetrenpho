@@ -6667,5 +6667,49 @@
     ],
     "published": true,
     "updatedAt": "2026-12-01"
+  },
+  {
+    "slug": "chao-yen-mach-bi-do-thit-bam-nhanh-gon",
+    "videoId": "ZiEuOWQnyWg",
+    "title": "Cháo Yến Mạch Bí Đỏ Thịt Bằm Nhanh Gọn",
+    "excerpt": "Cháo yến mạch bí đỏ thịt bằm là món ăn thanh nhẹ, dễ tiêu hoá và nấu cực nhanh. Sự kết hợp giữa thịt xào thơm lừng, bí đỏ bùi ngọt cùng yến mạch sánh mịn tạo nên bữa ăn trọn vẹn dinh dưỡng.",
+    "coverImage": "https://i.ytimg.com/vi/ZiEuOWQnyWg/hqdefault.jpg",
+    "category": "Món nước",
+    "keywords": [
+      "cách nấu cháo yến mạch",
+      "cháo yến mạch thịt bằm",
+      "cháo bí đỏ yến mạch"
+    ],
+    "servings": "1-2 người ăn",
+    "prepTime": "10 phút",
+    "cookTime": "15 phút",
+    "ingredients": [
+      "30g yến mạch cán vỡ",
+      "100g thịt nạc heo xay",
+      "30g bí đỏ cắt hạt lựu",
+      "3-4 quả trứng cút luộc",
+      "2 củ hành tím bào mỏng",
+      "Gia vị: Nước mắm, tiêu xay, hạt nêm, bột ngọt, đường"
+    ],
+    "steps": [
+      {
+        "title": "Phi hành và xào thịt",
+        "description": "Làm nóng nồi với chút dầu, cho hành tím vào phi thơm rồi vớt bớt một ít ra để rắc mặt cháo sau cùng. Cho thịt xay vào xào săn cùng ít nước mắm và tiêu xay."
+      },
+      {
+        "title": "Nấu cháo",
+        "description": "Cho tiếp bí đỏ vào xào sơ, sau đó đổ 1 chén nước lọc và 30g yến mạch vào nồi. Nêm xíu hạt nêm, bột ngọt, đường theo khẩu vị."
+      },
+      {
+        "title": "Hoàn thiện món ăn",
+        "description": "Hạ lửa vừa, đun khoảng 10 phút cho bí đỏ chín mềm và cháo sánh mịn. Múc ra tô, xếp trứng cút cắt đôi, thịt xào, rắc hành phi và nhiều tiêu lên trên rồi thưởng thức khi còn nóng."
+      }
+    ],
+    "tips": [
+      "Nên xào săn thịt với nước mắm và tiêu trước để thịt đậm đà và cháo không bị tanh.",
+      "Khuấy đều tay trong lúc nấu lửa vừa để cháo yến mạch không bị khê đáy nồi."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-01"
   }
 ]
