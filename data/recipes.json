@@ -4210,5 +4210,50 @@
     ],
     "published": true,
     "updatedAt": "2026-12-01"
+  },
+  {
+    "slug": "chao-yen-mach-bo-nam-sanh-min",
+    "videoId": "tnIOr0IJvZk",
+    "title": "Cháo Yến Mạch Bò Nấm Sánh Mịn",
+    "excerpt": "Cháo yến mạch bò nấm là món ăn nhẹ bụng, giàu dinh dưỡng và cực kỳ nhanh gọn. Vị ngọt thanh từ nấm và bắp quyện cùng thịt bò mềm thơm giúp món cháo dẻo ngon khó cưỡng.",
+    "coverImage": "https://i.ytimg.com/vi/tnIOr0IJvZk/hqdefault.jpg",
+    "category": "Món nước",
+    "keywords": [
+      "cháo yến mạch bò nấm",
+      "cách nấu cháo yến mạch",
+      "cháo giảm cân dễ ăn"
+    ],
+    "servings": "1 người ăn",
+    "prepTime": "10 phút",
+    "cookTime": "10 phút",
+    "ingredients": [
+      "30g yến mạch cán vỡ",
+      "50g thịt bò bằm",
+      "30g nấm đùi gà cắt nhỏ",
+      "30g hạt bắp ngọt",
+      "1 tép tỏi băm",
+      "1 nhánh hành lá và ngò rí",
+      "Gia vị: hạt nêm, bột ngọt, đường ăn kiêng, tiêu xay, dầu ăn"
+    ],
+    "steps": [
+      {
+        "title": "Xào nguyên liệu",
+        "description": "Làm nóng nồi với một chút dầu ăn, phi thơm tỏi băm rồi cho nấm đùi gà, bắp ngọt và thịt bò bằm vào xào đều cho vừa chín tới."
+      },
+      {
+        "title": "Nấu cháo",
+        "description": "Thêm nước lọc vừa đủ vào nồi, đổ yến mạch cán vỡ vào khuấy đều cùng hạt nêm, bột ngọt và đường. Đun sôi nhỏ lửa khoảng 5 phút đến khi cháo nở sánh mịn."
+      },
+      {
+        "title": "Hoàn thiện món ăn",
+        "description": "Tắt bếp, cho hành ngò xắt nhỏ và tiêu xay lên trên, múc ra tô và thưởng thức ngay khi còn nóng hổi."
+      }
+    ],
+    "tips": [
+      "Nên chọn yến mạch cán vỡ để cháo nhanh chín và có độ sánh dẻo tự nhiên nhất.",
+      "Không nên xào thịt bò quá lâu trước khi cho nước để thịt giữ được độ mềm ngọt."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-01"
   }
 ]
