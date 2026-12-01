@@ -5448,5 +5448,55 @@
     ],
     "published": true,
     "updatedAt": "2026-12-01"
+  },
+  {
+    "slug": "banh-pizza-bomb-yen-mach-nhan-bo-pho-mai",
+    "videoId": "SS9WQHI4Y60",
+    "title": "Bánh Pizza Bomb Yến Mạch Nhân Bò Phô Mai",
+    "excerpt": "Bánh pizza bomb yến mạch nhân bò bắp phô mai kéo sợi thơm ngon, vỏ giòn rụm, cực kỳ thích hợp cho bữa sáng nhanh gọn hoặc bữa xế dinh dưỡng.",
+    "coverImage": "https://i.ytimg.com/vi/SS9WQHI4Y60/hqdefault.jpg",
+    "category": "Bánh & Ăn vặt",
+    "keywords": [
+      "cách làm pizza bomb",
+      "bánh yến mạch nướng",
+      "pizza yến mạch bò phô mai"
+    ],
+    "servings": "1-2 người ăn",
+    "prepTime": "10 phút",
+    "cookTime": "15 phút",
+    "ingredients": [
+      "80g yến mạch cán vỡ",
+      "50ml nước ấm",
+      "50g thịt bò băm",
+      "20g bắp ngọt tách hạt",
+      "30g phô mai mozzarella bào sợi",
+      "1 thìa canh tương cà",
+      "1 thìa cà phê tỏi băm",
+      "Gia vị: hạt nêm, dầu hào, tiêu xay, dầu ăn kiêng"
+    ],
+    "steps": [
+      {
+        "title": "Xào nhân bò bắp",
+        "description": "Làm nóng chảo với ít dầu ăn, phi thơm tỏi băm rồi cho thịt bò băm vào xào. Nêm hạt nêm, dầu hào, tiêu, sau đó thêm bắp ngọt vào xào chín đều rồi tắt bếp."
+      },
+      {
+        "title": "Trộn bột vỏ bánh",
+        "description": "Cho yến mạch vào tô, thêm 50ml nước ấm rồi trộn đều tay cho yến mạch nở dẻo và kết dính lại."
+      },
+      {
+        "title": "Tạo hình bánh",
+        "description": "Lót màng bọc thực phẩm vào chén, dàn mỏng phần bột yến mạch. Cho nhân thịt bò, thêm tương cà và phô mai bào sợi vào giữa rồi túm kín các mép lại thành viên tròn."
+      },
+      {
+        "title": "Nướng bánh",
+        "description": "Lót giấy nến vào nồi chiên không dầu, cho bánh vào nướng ở nhiệt độ 170 độ C trong vòng 10 phút đến khi vỏ bánh vàng giòn."
+      }
+    ],
+    "tips": [
+      "Nên dùng màng bọc thực phẩm để túm và nén bánh, giúp bánh không bị dính tay và phần nhân được bọc kín không bị trào ra khi nướng.",
+      "Có thể làm sẵn nhiều phần bánh cất ngăn mát hoặc ngăn đông, khi ăn chỉ cần lấy ra nướng nóng lại rất tiện lợi."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-01"
   }
 ]
