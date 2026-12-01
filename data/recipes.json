@@ -2894,5 +2894,60 @@
     ],
     "published": true,
     "updatedAt": "2026-12-01"
+  },
+  {
+    "slug": "da-me-ngao-dua-gung-deo-queo-giai-nhiet",
+    "videoId": "GNag0zm9mWY",
+    "title": "Đá Me Ngào Dứa Gừng Dẻo Quẹo Giải Nhiệt",
+    "excerpt": "Món đá me ngào đường kết hợp dứa và gừng thơm lừng, chua ngọt thanh mát cực kỳ đã khát cho những ngày nắng nóng. Cách làm đơn giản, bảo quản được lâu dùng dần quanh năm.",
+    "coverImage": "https://i.ytimg.com/vi/GNag0zm9mWY/hqdefault.jpg",
+    "category": "Tráng miệng",
+    "keywords": [
+      "cách làm đá me",
+      "me ngào đường dẻo",
+      "đồ uống giải nhiệt mùa hè"
+    ],
+    "servings": "1 hũ lớn (10-15 ly)",
+    "prepTime": "40 phút",
+    "cookTime": "35 phút",
+    "ingredients": [
+      "700g me chua vắt",
+      "800ml nước sôi",
+      "1kg đường cát trắng",
+      "200g đường thốt nốt",
+      "1/2 quả dứa (thơm)",
+      "1 củ gừng nhỏ",
+      "1/2 muỗng cà phê muối",
+      "50g mè trắng rang vàng",
+      "Đậu phộng rang ăn kèm"
+    ],
+    "steps": [
+      {
+        "title": "Ngâm và lọc cốt me",
+        "description": "Ngâm me với 800ml nước sôi khoảng 40 phút cho mềm. Dầm nát me rồi lọc qua rây 2-3 lần để lấy phần cốt mịn, bỏ xơ. Rửa sạch hạt me nhiều lần với nước rồi cho lại vào tô cốt me."
+      },
+      {
+        "title": "Ướp đường",
+        "description": "Cho toàn bộ cốt me và hạt me vào nồi, thêm đường cát và đường thốt nốt vào khuấy đều cho đường tan bớt."
+      },
+      {
+        "title": "Sơ chế dứa gừng",
+        "description": "Dứa gọt vỏ, bỏ mắt, cắt nhỏ cùng gừng rồi cho vào máy xay nhuyễn cùng 200g đường."
+      },
+      {
+        "title": "Sên sốt me",
+        "description": "Trút hỗn hợp dứa gừng và chút muối vào nồi me. Đun lửa vừa và khuấy liên tục, vớt sạch bọt. Khi me sôi thì hạ lửa nhỏ, để nguội bớt rồi đun sôi lần 2 đến khi hỗn hợp sánh keo, đảo nặng tay thì tắt bếp."
+      },
+      {
+        "title": "Hoàn thành và bảo quản",
+        "description": "Chờ sốt me nguội hoàn toàn, rắc mè rang lên trên và trộn đều. Cho vào hũ thủy tinh đậy kín nắp, bảo quản trong ngăn mát tủ lạnh. Khi uống múc sốt me ra ly, thêm đá lạnh và rắc đậu phộng rang lên thưởng thức."
+      }
+    ],
+    "tips": [
+      "Chọn me mới có màu nâu vàng sáng, không dùng me đen cũ để nước me có màu đỏ đẹp và không bị gắt dầu.",
+      "Nên đun sôi sốt me 2 lần giúp sốt dẻo đặc và bảo quản trong tủ lạnh được cả năm mà không bị lại đường hay hư mốc."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-01"
   }
 ]
