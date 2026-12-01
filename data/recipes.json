@@ -6466,5 +6466,55 @@
     ],
     "published": true,
     "updatedAt": "2026-12-01"
+  },
+  {
+    "slug": "bun-suon-chua-thanh-mat-doi-vi-cho-ca-nha",
+    "videoId": "mI-b7fkKEVU",
+    "title": "Bún Sườn Chua Thanh Mát Đổi Vị Cho Cả Nhà",
+    "excerpt": "Bún sườn chua với nước dùng chua ngọt thanh nhẹ từ dứa, cà chua và me kết hợp cùng sườn non mềm béo. Món ăn thanh vị, dễ nấu rất thích hợp để đổi bữa cho gia đình vào dịp cuối tuần.",
+    "coverImage": "https://i.ytimg.com/vi/mI-b7fkKEVU/hqdefault.jpg",
+    "category": "Món nước",
+    "keywords": [
+      "cách nấu bún sườn chua",
+      "bún sườn nấu dứa me",
+      "món bún ngon dễ làm"
+    ],
+    "servings": "3-4 người ăn",
+    "prepTime": "15 phút",
+    "cookTime": "35 phút",
+    "ingredients": [
+      "500g sườn non heo, chặt khúc vừa ăn",
+      "1/2 quả dứa (thơm), cắt miếng",
+      "2 quả cà chua, bổ múi cau",
+      "3 muỗng canh nước cốt me",
+      "1 muỗng canh sa tế tôm",
+      "500g bún tươi",
+      "Chả lụa cắt lát, hành lá, hành phi",
+      "Gia vị: Nước mắm, hạt nêm, đường phèn, dầu màu điều, tiêu"
+    ],
+    "steps": [
+      {
+        "title": "Sơ chế và ninh sườn",
+        "description": "Sườn heo chần sơ với nước sôi và gừng, rửa sạch. Phi thơm hành tỏi, xào sườn cùng nước mắm, hạt nêm cho săn lại rồi châm nước lọc vào ninh mềm cùng vài lát dứa."
+      },
+      {
+        "title": "Xào dứa và cà chua",
+        "description": "Phi thơm hành tím với chút dầu màu điều, cho dứa và cà chua vào xào sơ với hạt nêm để tạo màu và dậy mùi thơm."
+      },
+      {
+        "title": "Nấu nước dùng",
+        "description": "Vớt bỏ phần dứa đã ninh trong nồi sườn ra, trút phần dứa và cà chua vừa xào vào. Thêm nước cốt me, sa tế tôm và nêm lại gia vị cho vị chua ngọt hài hòa."
+      },
+      {
+        "title": "Hoàn thành tô bún",
+        "description": "Trần bún qua nước sôi cho vào tô, xếp sườn, chả lụa, dứa, cà chua và hành lá lên trên rồi chan ngập nước dùng nóng hổi, rắc thêm hành phi thưởng thức."
+      }
+    ],
+    "tips": [
+      "Ninh sườn cùng dứa ngay từ đầu giúp sườn nhanh mềm và nước dùng có độ ngọt thanh tự nhiên.",
+      "Pha thêm một chén muối tiêu ớt chanh tắc để chấm sườn sẽ làm món ăn đậm đà hơn rất nhiều."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-01"
   }
 ]
