@@ -6334,5 +6334,46 @@
     ],
     "published": true,
     "updatedAt": "2026-12-01"
+  },
+  {
+    "slug": "banh-chuoi-yen-mach-cacao-nuong-noi-chien-khong-dau",
+    "videoId": "WIOIFrRmEYc",
+    "title": "Bánh Chuối Yến Mạch Cacao Nướng Nồi Chiên Không Dầu",
+    "excerpt": "Bánh chuối yến mạch cacao nướng mềm ẩm, ngọt thanh tự nhiên từ chuối chín hòa quyện cùng vị đắng nhẹ của cacao. Món bánh healthy thơm ngon, cực kỳ thích hợp cho bữa sáng hoặc bữa xế nhẹ nhàng.",
+    "coverImage": "https://i.ytimg.com/vi/WIOIFrRmEYc/hqdefault.jpg",
+    "category": "Bánh & Ăn vặt",
+    "keywords": [
+      "bánh chuối yến mạch",
+      "bánh yến mạch cacao",
+      "bánh giảm cân dễ làm"
+    ],
+    "servings": "1 người ăn",
+    "prepTime": "5 phút",
+    "cookTime": "25 phút",
+    "ingredients": [
+      "200g chuối chín (khoảng 2 quả)",
+      "30g yến mạch cán dẹt",
+      "1 quả trứng gà",
+      "10g bột cacao nguyên chất"
+    ],
+    "steps": [
+      {
+        "title": "Dằm chuối",
+        "description": "Lột vỏ 1 quả rưỡi chuối, cho vào tô rồi dùng nĩa dằm nhuyễn. Nửa quả còn lại cắt lát mỏng để trang trí mặt bánh."
+      },
+      {
+        "title": "Trộn hỗn hợp bánh",
+        "description": "Cho yến mạch, trứng gà và bột cacao vào tô chuối đã dằm, khuấy đều tay cho các nguyên liệu hòa quyện hoàn toàn."
+      },
+      {
+        "title": "Nướng bánh",
+        "description": "Đổ hỗn hợp bột vào khay thủy tinh chịu nhiệt, xếp các lát chuối lên bề mặt rồi cho vào nồi chiên không dầu nướng ở 180 độ C trong 25 phút."
+      }
+    ],
+    "tips": [
+      "Nên chọn chuối tiêu hoặc chuối sứ chín muồi có đốm đen để bánh có độ ngọt tự nhiên đậm đà mà không cần thêm đường hay mật ong."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-01"
   }
 ]
