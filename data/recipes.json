@@ -4356,5 +4356,53 @@
     ],
     "published": true,
     "updatedAt": "2026-12-01"
+  },
+  {
+    "slug": "banh-goi-bang-banh-trang-nuong-gion-rum",
+    "videoId": "KOyPvyUKUeg",
+    "title": "Bánh Gối Bằng Bánh Tráng Nướng Giòn Rụm",
+    "excerpt": "Bánh gối bánh tráng nướng bằng nồi chiên không dầu giòn rụm với nhân ức gà, cà rốt và bắp ngọt thanh nhẹ. Món ăn vặt thơm ngon, ít calo cực kỳ dễ làm tại nhà.",
+    "coverImage": "https://i.ytimg.com/vi/KOyPvyUKUeg/hqdefault.jpg",
+    "category": "Bánh & Ăn vặt",
+    "keywords": [
+      "bánh gối bánh tráng",
+      "bánh tráng nướng nồi chiên không dầu",
+      "món ăn vặt dễ làm"
+    ],
+    "servings": "1-2 người ăn",
+    "prepTime": "10 phút",
+    "cookTime": "20 phút",
+    "ingredients": [
+      "2 miếng bánh tráng",
+      "1 quả trứng gà",
+      "30g ức gà luộc xé sợi",
+      "10g cà rốt cắt sợi",
+      "10g hạt bắp ngọt",
+      "Tương ớt ăn kèm"
+    ],
+    "steps": [
+      {
+        "title": "Chuẩn bị vỏ bánh",
+        "description": "Đập một quả trứng gà ra đĩa sâu lòng và đánh tan. Cho từng miếng bánh tráng vào lăn đều hai mặt để trứng bám đều và làm mềm bánh."
+      },
+      {
+        "title": "Thêm nhân và tạo hình",
+        "description": "Đặt bánh tráng đã thấm trứng vào khay nồi chiên không dầu. Xếp lần lượt ức gà xé, cà rốt cắt sợi và bắp ngọt vào một nửa mặt bánh, sau đó gập đôi bánh tráng lại tạo hình chiếc bánh gối."
+      },
+      {
+        "title": "Nướng bánh",
+        "description": "Cài đặt nồi chiên không dầu ở 190 độ C nướng trong 10 phút. Mở nồi, lật mặt bánh rồi tiếp tục nướng thêm 10 phút ở 190 độ C cho đến khi vỏ bánh vàng giòn phồng đều."
+      },
+      {
+        "title": "Thưởng thức",
+        "description": "Lấy bánh ra đĩa, bẻ đôi hoặc cắt miếng vừa ăn, thêm chút tương ớt cay cay và thưởng thức ngay khi còn nóng giòn."
+      }
+    ],
+    "tips": [
+      "Nhúng đều trứng giúp bánh tráng mềm dễ gập mà không bị rách, đồng thời tạo lớp vỏ vàng phồng xốp khi nướng.",
+      "Nên ăn ngay khi vừa nướng xong để cảm nhận trọn vẹn độ giòn của lớp vỏ."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-01"
   }
 ]
