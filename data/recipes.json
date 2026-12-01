@@ -4552,5 +4552,49 @@
     ],
     "published": true,
     "updatedAt": "2026-12-01"
+  },
+  {
+    "slug": "mien-thit-bam-nau-ca-chua-hung-que",
+    "videoId": "uo8RdZphZpg",
+    "title": "Miến Thịt Bằm Nấu Cà Chua Húng Quế",
+    "excerpt": "Món miến thịt bằm húng quế với nước dùng chua ngọt thanh nhẹ từ cà chua kết hợp hương thơm nồng của rau quế. Bữa ăn sáng hoặc đổi vị bữa tối cực kỳ nhanh gọn và hấp dẫn.",
+    "coverImage": "https://i.ytimg.com/vi/uo8RdZphZpg/hqdefault.jpg",
+    "category": "Món nước",
+    "keywords": [
+      "miến thịt bằm",
+      "cách nấu miến húng quế",
+      "món nước dễ làm"
+    ],
+    "servings": "2 người ăn",
+    "prepTime": "10 phút",
+    "cookTime": "15 phút",
+    "ingredients": [
+      "150g thịt heo bằm",
+      "100g miến dong ngâm mềm",
+      "2 quả cà chua cắt múi cau",
+      "1 nắm rau húng quế nhặt sạch",
+      "1 củ hành tím và 3 tép tỏi băm nhỏ",
+      "Gia vị: Nước mắm, hạt nêm, đường phèn, tiêu, dầu màu điều, dầu hào, tương ớt"
+    ],
+    "steps": [
+      {
+        "title": "Ướp và xào thịt bằm",
+        "description": "Ướp thịt bằm cùng hạt nêm, tiêu, đường, dầu hào, nước mắm, tương ớt và dầu màu điều. Phi thơm hành tỏi rồi cho thịt vào xào săn."
+      },
+      {
+        "title": "Nấu nước dùng",
+        "description": "Cho cà chua vào xào chín mềm cùng thịt, sau đó đổ lượng nước vừa ăn vào đun sôi. Nêm nước mắm, bột nêm và đường phèn cho vừa miệng."
+      },
+      {
+        "title": "Hoàn thành món ăn",
+        "description": "Thả miến dong và lá húng quế vào nồi, đảo nhẹ tay cho miến vừa chín tới thì tắt bếp ngay. Múc ra tô và thưởng thức nóng."
+      }
+    ],
+    "tips": [
+      "Không nấu miến quá lâu trong nồi để tránh sợi miến bị bở nát.",
+      "Lá húng quế cho vào cuối cùng rồi tắt bếp ngay để giữ trọn màu xanh và hương tinh dầu."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-01"
   }
 ]
