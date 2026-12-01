@@ -2145,5 +2145,52 @@
     ],
     "published": true,
     "updatedAt": "2026-12-01"
+  },
+  {
+    "slug": "long-xao-dua-chua-gion-san-sat",
+    "videoId": "8MqgJ9HKAlM",
+    "title": "Lòng Xào Dưa Chua Giòn Sần Sật",
+    "excerpt": "Lòng xào dưa là món ăn dân dã đưa cơm với vị chua thanh của dưa cải muối kết hợp cùng lòng non giòn sần sật, gợi nhớ hương vị ấm cúng của bữa cơm gia đình.",
+    "coverImage": "https://i.ytimg.com/vi/8MqgJ9HKAlM/hqdefault.jpg",
+    "category": "Món chính",
+    "keywords": [
+      "cách làm lòng xào dưa",
+      "lòng lợn xào dưa chua",
+      "món ngon từ lòng heo"
+    ],
+    "servings": "3-4 người ăn",
+    "prepTime": "15 phút",
+    "cookTime": "10 phút",
+    "ingredients": [
+      "400g lòng lợn non",
+      "300g dưa cải chua",
+      "2 quả cà chua",
+      "Hành lá, hành khô, tỏi, gừng, chanh",
+      "Gia vị: Nước mắm, muối, mì chính, đường, hạt tiêu"
+    ],
+    "steps": [
+      {
+        "title": "Sơ chế lòng heo",
+        "description": "Lòng non bóp kỹ cùng muối hạt, gừng băm và nước cốt chanh để sạch nhớt và khử mùi hôi. Chần lòng qua nước sôi khoảng 30 giây rồi vớt ra ngâm ngay vào thau nước đá lạnh, sau đó thái miếng vừa ăn."
+      },
+      {
+        "title": "Sơ chế các nguyên liệu khác",
+        "description": "Dưa chua rửa qua nước để giảm bớt độ mặn và chua gắt, vắt ráo. Cà chua thái múi cau, hành lá và rau củ cắt khúc."
+      },
+      {
+        "title": "Xào lòng",
+        "description": "Phi thơm hành tỏi băm, cho lòng non vào xào nhanh tay trên lửa lớn cùng 1 thìa nước mắm rồi trút ra đĩa riêng."
+      },
+      {
+        "title": "Xào dưa và hoàn thiện",
+        "description": "Xào cà chua mềm rồi cho dưa chua vào đảo đều, nêm muối, đường, mì chính vừa khẩu vị. Trút lòng non vào đảo nhanh khoảng 1-2 phút, thêm hành lá và hạt tiêu rồi tắt bếp."
+      }
+    ],
+    "tips": [
+      "Ngâm lòng vào thau nước đá ngay sau khi chần giúp lòng giòn ngon và giữ màu trắng đẹp mắt.",
+      "Nên xào lòng trên lửa lớn và không xào quá lâu để tránh bị dai."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-01"
   }
 ]
