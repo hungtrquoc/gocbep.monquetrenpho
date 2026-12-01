@@ -2386,5 +2386,60 @@
     ],
     "published": true,
     "updatedAt": "2026-12-01"
+  },
+  {
+    "slug": "lau-ech-mang-cay-gion-rum-chua-cay",
+    "videoId": "lC_LGhOUU5Y",
+    "title": "Lẩu Ếch Măng Cay Giòn Rụm Chua Cay",
+    "excerpt": "Món lẩu ếch măng cay nóng hổi với thịt ếch chiên giòn độc đáo quyện cùng măng chua giòn sần sật và nước dùng chua cay khó cưỡng.",
+    "coverImage": "https://i.ytimg.com/vi/lC_LGhOUU5Y/hqdefault.jpg",
+    "category": "Món nước",
+    "keywords": [
+      "lẩu ếch măng cay",
+      "cách làm lẩu ếch",
+      "món lẩu ngon"
+    ],
+    "servings": "3-4 người ăn",
+    "prepTime": "20 phút",
+    "cookTime": "30 phút",
+    "ingredients": [
+      "1kg thịt ếch làm sạch",
+      "500g măng củ chua",
+      "2 quả cà chua",
+      "1 bó lá lốt, ngò gai",
+      "Hành tím, tỏi, sả, ớt tươi",
+      "2-3 muỗng bột chiên giòn",
+      "Gia vị: Nước mắm, bột nêm, hạt tiêu, bột nghệ, tương ớt, dầu hào, sa tế",
+      "Nước dừa tươi hoặc nước dùng",
+      "Rau nhúng lẩu: Rau muống, hoa chuối, nấm kim châm, váng đậu"
+    ],
+    "steps": [
+      {
+        "title": "Sơ chế ếch và nguyên liệu",
+        "description": "Rửa sạch ếch bằng nước muối loãng, cắt miếng vừa ăn. Măng chua thái miếng con chì luộc sơ. Cắt cà chua múi cau, băm nhuyễn hành tỏi sả, thái nhỏ lá lốt và mùi tàu."
+      },
+      {
+        "title": "Ướp và chiên ếch",
+        "description": "Ướp ếch với hành tỏi sả băm, mắm, hạt nêm, tiêu, nghệ, tương ớt và bột chiên giòn trong 15 phút. Thả vào chảo dầu nóng chiên vàng giòn rồi vớt ra."
+      },
+      {
+        "title": "Xào ếch măng cay",
+        "description": "Phi thơm tỏi ớt, cho măng vào xào rồi trút ếch chiên vào đảo cùng nước mắm, dầu hào. Cuối cùng cho lá lốt, mùi tàu vào đảo đều rồi múc ra đĩa."
+      },
+      {
+        "title": "Nấu nước dùng lẩu",
+        "description": "Phi thơm sả, xào cà chua rồi đổ nước dừa tươi hoặc nước lọc vào đun sôi. Nêm gia vị vừa ăn kèm sa tế tạo độ cay thơm."
+      },
+      {
+        "title": "Thưởng thức",
+        "description": "Đổ nước dùng vào nồi lẩu, gắp ếch xào măng và rau nhúng ăn kèm mì hoặc bún tươi."
+      }
+    ],
+    "tips": [
+      "Áo một lớp mỏng bột chiên giòn giúp ếch khi chiên giữ được độ ngọt và giòn dai, không bị khô.",
+      "Trần sơ măng chua với nước sôi để loại bỏ bớt vị chua gắt và giúp măng giòn hơn."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-01"
   }
 ]
