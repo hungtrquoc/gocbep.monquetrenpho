@@ -6711,5 +6711,53 @@
     ],
     "published": true,
     "updatedAt": "2026-12-01"
+  },
+  {
+    "slug": "pizza-bo-yen-mach-bang-noi-chien-khong-dau",
+    "videoId": "2StJpHAeMs4",
+    "title": "Pizza Bò Yến Mạch Bằng Nồi Chiên Không Dầu",
+    "excerpt": "Công thức làm pizza bò yến mạch giòn rụm, thơm béo phô mai mà lại cực kỳ tốt cho sức khỏe. Cách làm nhanh gọn chỉ với nồi chiên không dầu cho bữa ăn nhẹ tiện lợi.",
+    "coverImage": "https://i.ytimg.com/vi/2StJpHAeMs4/hqdefault.jpg",
+    "category": "Bánh & Ăn vặt",
+    "keywords": [
+      "pizza yến mạch",
+      "cách làm pizza bằng nồi chiên không dầu",
+      "pizza bò yến mạch"
+    ],
+    "servings": "1 người ăn",
+    "prepTime": "10 phút",
+    "cookTime": "12 phút",
+    "ingredients": [
+      "20g yến mạch cán vỡ",
+      "1 quả trứng gà",
+      "70g thịt bò thái mỏng",
+      "70g nấm đùi gà cắt khoanh tròn",
+      "30g ớt chuông cắt hạt lựu",
+      "30g phô mai mozzarella bào sợi",
+      "Tương ớt hoặc sốt cà chua"
+    ],
+    "steps": [
+      {
+        "title": "Làm đế bánh",
+        "description": "Cho yến mạch và trứng gà vào đĩa sứ chịu nhiệt, trộn đều và dàn phẳng mặt. Xếp các khoanh nấm đùi gà lên trên."
+      },
+      {
+        "title": "Nướng sơ đế bánh",
+        "description": "Cho đĩa bánh vào nồi chiên không dầu, nướng ở 180 độ C trong 5 phút để đế định hình."
+      },
+      {
+        "title": "Thêm nhân bánh",
+        "description": "Lấy bánh ra, rưới tương ớt, xếp đều thịt bò thái mỏng, ớt chuông và phủ phô mai mozzarella lên trên."
+      },
+      {
+        "title": "Hoàn thiện bánh",
+        "description": "Nướng tiếp ở 180 độ C trong khoảng 7 phút cho đến khi thịt bò chín, phô mai tan chảy và viền bánh xém giòn là hoàn thành."
+      }
+    ],
+    "tips": [
+      "Nên cắt mỏng thịt bò để thịt chín đều và giữ được độ mềm mọng khi nướng nhanh."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-01"
   }
 ]
