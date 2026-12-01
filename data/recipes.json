@@ -6759,5 +6759,47 @@
     ],
     "published": true,
     "updatedAt": "2026-12-01"
+  },
+  {
+    "slug": "banh-tart-sua-chua-yen-mach-gion-tan-mat-lanh",
+    "videoId": "ySyDQdvOQN0",
+    "title": "Bánh Tart Sữa Chua Yến Mạch Giòn Tan Mát Lạnh",
+    "excerpt": "Bánh tart sữa chua yến mạch là món ăn vặt lành mạnh cực dễ làm với vỏ bánh giòn thơm và nhân sữa chua trái cây tươi mát. Thích hợp cho cả gia đình thưởng thức mà không lo tăng cân.",
+    "coverImage": "https://i.ytimg.com/vi/ySyDQdvOQN0/hqdefault.jpg",
+    "category": "Bánh & Ăn vặt",
+    "keywords": [
+      "bánh tart sữa chua yến mạch",
+      "bánh ăn kiêng giảm cân",
+      "cách làm tart yến mạch"
+    ],
+    "servings": "2-3 người ăn",
+    "prepTime": "10 phút",
+    "cookTime": "10 phút",
+    "ingredients": [
+      "1 quả chuối chín (khoảng 90kcal)",
+      "40g yến mạch cán vỡ",
+      "1 hộp sữa chua (tùy chọn có đường hoặc không đường)",
+      "50g trái cây tươi cắt hạt lựu (xoài, thanh long đỏ, táo)"
+    ],
+    "steps": [
+      {
+        "title": "Trộn bột vỏ bánh",
+        "description": "Lột vỏ quả chuối cho vào tô dằm nhuyễn, sau đó đổ 40g yến mạch cán vỡ vào trộn đều đến khi quyện thành khối dẻo."
+      },
+      {
+        "title": "Tạo hình và nướng đế bánh",
+        "description": "Chia đều hỗn hợp vào 6 khuôn nhôm nhỏ, dùng tay ấn dẹt và tạo hõm sâu ở giữa. Xếp vào nồi chiên không dầu nướng ở nhiệt độ 180 độ C trong 7 đến 10 phút đến khi vàng giòn."
+      },
+      {
+        "title": "Hoàn thiện bánh",
+        "description": "Lấy vỏ bánh ra để nguội hoàn toàn. Múc sữa chua lấp đầy lòng bánh, sau đó trang trí thêm trái cây tươi cắt nhỏ lên trên và thưởng thức."
+      }
+    ],
+    "tips": [
+      "Muốn đế bánh giòn lâu hơn có thể nướng thêm 1-2 phút cho vàng đậm.",
+      "Bắt buộc để đế bánh nguội hẳn mới cho sữa chua để tránh làm nhũn vỏ bánh."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-01"
   }
 ]
