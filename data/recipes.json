@@ -6287,5 +6287,52 @@
     ],
     "published": true,
     "updatedAt": "2026-12-01"
+  },
+  {
+    "slug": "mi-ngo-sot-rong-bien-ga-nuong-noi-chien-khong-dau",
+    "videoId": "NKHIKXrljVM",
+    "title": "Mì Ngô Sốt Rong Biển Gà Nướng Nồi Chiên Không Dầu",
+    "excerpt": "Mì ngô sốt rong biển kết hợp má đùi gà nướng mọng nước là lựa chọn hoàn hảo cho bữa ăn nhẹ nhàng, đủ chất mà làm cực kỳ nhanh gọn. Đĩa mì thơm lừng vị rong biển và dầu mè khiến ai nếm thử cũng thích mê.",
+    "coverImage": "https://i.ytimg.com/vi/NKHIKXrljVM/hqdefault.jpg",
+    "category": "Món chính",
+    "keywords": [
+      "mì ngô sốt rong biển",
+      "gà nướng nồi chiên không dầu",
+      "món ăn giảm cân",
+      "món ngon dễ làm"
+    ],
+    "servings": "1-2 người ăn",
+    "prepTime": "15 phút",
+    "cookTime": "20 phút",
+    "ingredients": [
+      "300g má đùi gà rút xương",
+      "100g mì ngô khô (hoặc mì Ý)",
+      "100g bông cải xanh",
+      "1 muỗng canh rong biển sấy vụn kèm mè",
+      "1 muỗng cà phê sốt mayonnaise",
+      "1 muỗng cà phê nước tương",
+      "1/2 muỗng cà phê dầu mè",
+      "1 muỗng cà phê mật ong",
+      "Gia vị ướp gà: hạt nêm, dầu hào, tiêu xay, ớt bột, đường ăn kiêng"
+    ],
+    "steps": [
+      {
+        "title": "Ướp và nướng gà",
+        "description": "Má đùi gà rửa sạch, để ráo. Ướp gà với bột nêm, dầu hào, đường ăn kiêng, tiêu và ớt bột trong 30 phút. Cho vào nồi chiên không dầu nướng ở 180 độ C trong 10 phút, sau đó lật mặt nướng thêm 7 phút cho chín vàng đều."
+      },
+      {
+        "title": "Luộc mì và rau củ",
+        "description": "Đun sôi nước, cho mì ngô và bông cải xanh vào luộc chín tới, sau đó vớt ra để ráo nước."
+      },
+      {
+        "title": "Trộn sốt và hoàn thành",
+        "description": "Cho rong biển sấy, nước tương, dầu mè, mật ong và mayonnaise vào đĩa trộn đều, sau đó cho mì ngô vào trộn thấm sốt. Xếp gà nướng cắt miếng và bông cải xanh lên đĩa rồi thưởng thức."
+      }
+    ],
+    "tips": [
+      "Dùng má đùi gà thay vì ức gà giúp thịt mềm mọng nước, nướng nồi chiên không bị khô bã."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-01"
   }
 ]
