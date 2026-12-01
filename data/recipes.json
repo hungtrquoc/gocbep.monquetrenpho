@@ -5357,5 +5357,48 @@
     ],
     "published": true,
     "updatedAt": "2026-12-01"
+  },
+  {
+    "slug": "yen-mach-ngam-bo-tuoi-tien-loi",
+    "videoId": "1xMDW8L97_0",
+    "title": "Yến Mạch Ngâm Bơ Tươi Tiện Lợi",
+    "excerpt": "Món yến mạch ngâm bơ tươi mát lành, dẻo thơm không cần nấu nướng. Bữa sáng hoàn hảo, nhanh gọn cho những ngày bận rộn.",
+    "coverImage": "https://i.ytimg.com/vi/1xMDW8L97_0/hqdefault.jpg",
+    "category": "Món chay",
+    "keywords": [
+      "cách làm yến mạch ngâm qua đêm",
+      "yến mạch bơ tươi",
+      "bữa sáng healthy",
+      "overnight oats bơ"
+    ],
+    "servings": "1 người ăn",
+    "prepTime": "5 phút",
+    "cookTime": "0 phút (ngâm qua đêm)",
+    "ingredients": [
+      "30g yến mạch cán dẹt",
+      "5g hạt chia",
+      "100g sữa chua không đường (1 hộp)",
+      "50ml sữa tươi không đường",
+      "70g bơ sáp chín, cắt lát"
+    ],
+    "steps": [
+      {
+        "title": "Trộn hỗn hợp yến mạch",
+        "description": "Cho yến mạch và hạt chia vào hộp thủy tinh có nắp. Rót tiếp sữa chua không đường và sữa tươi vào."
+      },
+      {
+        "title": "Ủ lạnh qua đêm",
+        "description": "Dùng thìa khuấy đều cho các nguyên liệu hòa quyện vào nhau, đậy chặt nắp rồi cất vào ngăn mát tủ lạnh để qua đêm."
+      },
+      {
+        "title": "Hoàn thành và thưởng thức",
+        "description": "Sáng hôm sau lấy hộp yến mạch ra, xếp bơ cắt lát lên bề mặt và thưởng thức ngay."
+      }
+    ],
+    "tips": [
+      "Nên dùng yến mạch cán dẹt (rolled oats) để khi ngâm qua đêm giữ được độ dẻo thơm mà không bị nhão nát."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-01"
   }
 ]
