@@ -7289,5 +7289,52 @@
     ],
     "published": true,
     "updatedAt": "2026-12-01"
+  },
+  {
+    "slug": "ga-sot-trung-muoi-gion-rum-beo-ngay",
+    "videoId": "uPT_oIKBttU",
+    "title": "Gà Sốt Trứng Muối Giòn Rụm Béo Ngậy",
+    "excerpt": "Gà sốt trứng muối với lớp vỏ giòn tan quyện cùng nước sốt bơ trứng muối béo bùi, làm cực nhanh cho bữa cơm gia đình thêm phần lạ miệng.",
+    "coverImage": "https://i.ytimg.com/vi/uPT_oIKBttU/hqdefault.jpg",
+    "category": "Món chính",
+    "keywords": [
+      "cách làm gà sốt trứng muối",
+      "gà chiên sốt trứng muối",
+      "món ngon từ thịt gà"
+    ],
+    "servings": "2-3 người ăn",
+    "prepTime": "15 phút",
+    "cookTime": "20 phút",
+    "ingredients": [
+      "500g thịt gà (cánh hoặc đùi)",
+      "4 lòng đỏ trứng muối hấp chín, tán nhuyễn",
+      "50g bột chiên giòn",
+      "30g bột bắp",
+      "30g bơ lạt",
+      "1 muỗng canh dầu hào",
+      "1 muỗng canh xì dầu",
+      "1 muỗng canh sữa đặc",
+      "Gia vị: Tiêu xay, bột tỏi, ớt tươi, đường, bột ngọt, dầu ăn"
+    ],
+    "steps": [
+      {
+        "title": "Sơ chế và ướp gà",
+        "description": "Thịt gà rửa sạch, chặt miếng vừa ăn. Ướp cùng một muỗng canh dầu ăn, dầu hào, xì dầu, một ít tiêu xay, bột tỏi và muối trong 15 phút."
+      },
+      {
+        "title": "Tẩm bột và chiên gà",
+        "description": "Trộn đều bột chiên giòn và bột bắp. Lăn từng miếng gà qua hỗn hợp bột rồi cho vào chảo chiên ngập dầu đến khi vàng giòn hai mặt, vớt ra để ráo dầu."
+      },
+      {
+        "title": "Làm sốt trứng muối và hoàn thành",
+        "description": "Đun tan chảy bơ trên chảo, cho trứng muối nghiền vào đảo nhỏ lửa đến khi sủi bọt cát mịn. Cho gà chiên vào đảo đều, thêm ớt xắt, sữa đặc, chút đường và bột nêm đảo nhanh tay khoảng 10 giây cho sốt bám đều rồi tắt bếp."
+      }
+    ],
+    "tips": [
+      "Chiên gà trên lửa vừa để thịt bên trong chín đều mà lớp bột bên ngoài vẫn giữ được độ giòn rụm.",
+      "Nên cho sữa đặc vào sốt để tạo vị béo ngậy ngọt nhẹ cân bằng với vị mặn bùi của trứng muối."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-01"
   }
 ]
