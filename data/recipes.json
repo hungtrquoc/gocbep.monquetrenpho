@@ -3257,5 +3257,60 @@
     ],
     "published": true,
     "updatedAt": "2026-12-01"
+  },
+  {
+    "slug": "ca-dieu-hong-hap-xi-dau-mem-ngot-dam-vi",
+    "videoId": "L0GzZamB33E",
+    "title": "Cá Điêu Hồng Hấp Xì Dầu Mềm Ngọt Đậm Vị",
+    "excerpt": "Cá điêu hồng hấp xì dầu với từng thớ thịt cá mềm ngọt, hòa quyện sốt xì dầu sánh thơm và rau củ tươi giòn. Món ăn thanh nhẹ, cực kỳ dễ làm cho bữa cơm gia đình tròn vị.",
+    "coverImage": "https://i.ytimg.com/vi/L0GzZamB33E/hqdefault.jpg",
+    "category": "Món chính",
+    "keywords": [
+      "cá hấp xì dầu",
+      "cá điêu hồng hấp",
+      "cách làm cá hấp xì dầu"
+    ],
+    "servings": "3-4 người ăn",
+    "prepTime": "15 phút",
+    "cookTime": "20 phút",
+    "ingredients": [
+      "1 con cá điêu hồng (khoảng 800g - 1kg)",
+      "50g hành lá",
+      "30g thì là",
+      "1 củ hành tây nhỏ",
+      "1/2 củ cà rốt",
+      "1 quả ớt sừng",
+      "3 thìa canh xì dầu",
+      "1 thìa canh dầu hào",
+      "1 thìa cà phê tương ớt",
+      "1/2 thìa cà phê hạt nêm",
+      "1/2 thìa cà phê tiêu xay",
+      "2 thìa canh tỏi phi vàng",
+      "2 thìa canh dầu ăn nóng"
+    ],
+    "steps": [
+      {
+        "title": "Sơ chế cá và rau củ",
+        "description": "Cá điêu hồng đánh vảy, làm sạch ruột, rửa qua nước muối loãng rồi để ráo. Khía các đường xéo trên hai mặt thân cá. Hành lá, thì là cắt khúc. Hành tây, cà rốt và ớt sừng thái sợi mỏng."
+      },
+      {
+        "title": "Pha sốt và ướp cá",
+        "description": "Trộn đều xì dầu, dầu hào, tương ớt, hạt nêm và tiêu xay trong chén nhỏ. Rưới đều hỗn hợp sốt lên toàn bộ thân cá và các kẽ khía, để ướp trong khoảng 10-15 phút."
+      },
+      {
+        "title": "Hấp cá",
+        "description": "Trộn đều các loại rau củ thái sợi. Rải một nửa phần rau củ xuống đáy khay hấp lót giấy bạc, đặt cá lên trên rồi đậy nắp hấp chín trong khoảng 15-20 phút."
+      },
+      {
+        "title": "Hoàn thiện món ăn",
+        "description": "Khi cá chín, phủ nốt phần rau củ còn lại lên trên, rắc tỏi phi vàng rồi rưới dầu ăn đun sôi nóng lên để dậy mùi thơm nức là có thể thưởng thức."
+      }
+    ],
+    "tips": [
+      "Khía nhẹ thân cá giúp thịt nhanh chín đều và ngấm sâu nước sốt xì dầu.",
+      "Rưới dầu ăn thật sôi lên trên lớp hành thì là và tỏi phi ở bước cuối giúp món cá hấp thơm lừng và giữ màu rau củ tươi xanh."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-01"
   }
 ]
