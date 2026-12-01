@@ -5214,5 +5214,55 @@
     ],
     "published": true,
     "updatedAt": "2026-12-01"
+  },
+  {
+    "slug": "ba-chi-xao-dua-leo-gion-san-sat",
+    "videoId": "xt9HRSUaclQ",
+    "title": "Ba Chỉ Xào Dưa Leo Giòn Sần Sật",
+    "excerpt": "Món ba chỉ xào dưa leo thanh mát với miếng thịt béo ngậy xém cạnh hòa quyện cùng dưa leo giòn tan thấm vị. Một công thức đơn giản, nhanh gọn cho bữa cơm gia đình thêm phong phú.",
+    "coverImage": "https://i.ytimg.com/vi/xt9HRSUaclQ/hqdefault.jpg",
+    "category": "Món chính",
+    "keywords": [
+      "cách làm ba chỉ xào dưa leo",
+      "thịt xào dưa chuột",
+      "món ngon với thịt ba chỉ"
+    ],
+    "servings": "2-3 người ăn",
+    "prepTime": "15 phút",
+    "cookTime": "10 phút",
+    "ingredients": [
+      "300g thịt ba chỉ, rửa sạch",
+      "2 quả dưa leo",
+      "3 tép tỏi, 2 củ hành tím băm nhỏ",
+      "1 quả ớt sừng cắt sợi",
+      "Vài nhánh hành lá cắt khúc",
+      "1 muỗng canh dầu hào",
+      "1 muỗng canh xì dầu",
+      "Gia vị: muối, hạt nêm, tiêu xay"
+    ],
+    "steps": [
+      {
+        "title": "Sơ chế thịt ba chỉ",
+        "description": "Chần sơ thịt ba chỉ trong nước sôi cùng vài lát gừng, sau đó vớt ra thái miếng vừa ăn rồi áp chảo đến khi xém vàng hai mặt, trút ra để riêng."
+      },
+      {
+        "title": "Sơ chế dưa leo",
+        "description": "Dưa leo rửa sạch, chẻ đôi nạo bỏ phần ruột rồi thái sợi dày. Ướp dưa với 1 chút muối trong 15 phút, sau đó rửa lại và vắt thật kiệt nước để dưa giòn rụm."
+      },
+      {
+        "title": "Xào thịt và dưa leo",
+        "description": "Phi thơm hành, tỏi băm và ớt trên chảo, cho thịt ba chỉ vào đảo đều cùng hạt nêm và hắc xì dầu. Tiếp tục cho dưa leo vào nêm thêm dầu hào, xì dầu rồi xào nhanh trên lửa lớn tầm 30 giây."
+      },
+      {
+        "title": "Hoàn thiện món ăn",
+        "description": "Cho hành lá và tiêu xay vào chảo, đảo đều thêm 10 giây rồi tắt bếp, múc ra đĩa dùng nóng."
+      }
+    ],
+    "tips": [
+      "Bỏ ruột và ướp muối vắt ráo dưa leo là bí quyết giúp dưa giữ được độ giòn ngon và không bị chảy nước khi xào.",
+      "Nên xào dưa leo trên lửa lớn thật nhanh tay để dưa không bị chín mềm."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-01"
   }
 ]
