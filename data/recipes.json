@@ -4068,5 +4068,54 @@
     ],
     "published": true,
     "updatedAt": "2026-12-01"
+  },
+  {
+    "slug": "canh-chua-tom-ngot-thanh-dam-vi",
+    "videoId": "V9DjgJNaVFI",
+    "title": "Canh Chua Tôm Ngọt Thanh Đậm Vị",
+    "excerpt": "Canh chua tôm tươi nấu cùng dứa và đậu bắp, nước dùng ngọt thanh nhờ bí quyết nêm đường phèn chuẩn vị thanh mát.",
+    "coverImage": "https://i.ytimg.com/vi/V9DjgJNaVFI/hqdefault.jpg",
+    "category": "Món nước",
+    "keywords": [
+      "cách nấu canh chua tôm",
+      "canh chua tôm đường phèn",
+      "món canh ngon mỗi ngày"
+    ],
+    "servings": "3-4 người ăn",
+    "prepTime": "15 phút",
+    "cookTime": "15 phút",
+    "ingredients": [
+      "300g tôm sú tươi, rửa sạch",
+      "1/2 quả dứa gọt vỏ, cắt lát",
+      "2 quả cà chua bổ múi cau",
+      "5 quả đậu bắp cắt xéo",
+      "100g giá đỗ, hành lá, ớt xắt",
+      "2 viên đường phèn nhỏ",
+      "Gia vị: Nước mắm, hạt nêm, bột ngọt, tỏi phi thơm"
+    ],
+    "steps": [
+      {
+        "title": "Xào rau củ",
+        "description": "Phi thơm hành tím băm, cho cà chua và dứa vào xào sơ cùng nước mắm, bột nêm và bột ngọt."
+      },
+      {
+        "title": "Nấu nước canh",
+        "description": "Đổ lượng nước vừa ăn vào đun sôi, cho tôm vào nấu đến khi ngả màu đỏ cam."
+      },
+      {
+        "title": "Nêm gia vị",
+        "description": "Thêm 2 viên đường phèn vào nồi nước canh để tạo vị ngọt thanh dịu."
+      },
+      {
+        "title": "Hoàn thiện món canh",
+        "description": "Cho đậu bắp đun tầm 1 phút rồi thêm giá đỗ, ớt xắt và hành lá vào, tắt bếp. Múc ra tô và rắc tỏi phi lên trên."
+      }
+    ],
+    "tips": [
+      "Dùng đường phèn giúp nước canh chua có độ ngọt thanh tự nhiên và dịu vị hơn đường cát trắng.",
+      "Không nên nấu đậu bắp và giá quá lâu để giữ được độ giòn ngọt tươi ngon."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-01"
   }
 ]
