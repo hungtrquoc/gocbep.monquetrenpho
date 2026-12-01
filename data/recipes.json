@@ -2097,5 +2097,53 @@
     ],
     "published": true,
     "updatedAt": "2026-12-01"
+  },
+  {
+    "slug": "chim-cut-quay-la-moc-mat-thom-lung",
+    "videoId": "NapAEfN-6IQ",
+    "title": "Chim Cút Quay Lá Móc Mật Thơm Lừng",
+    "excerpt": "Món chim cút quay lá móc mật với lớp da vàng giòn, thịt mềm ngọt và hương thơm đặc trưng cuốn hút. Công thức chế biến đơn giản mang lại bữa ăn hấp dẫn cho cả gia đình.",
+    "coverImage": "https://i.ytimg.com/vi/NapAEfN-6IQ/hqdefault.jpg",
+    "category": "Món chính",
+    "keywords": [
+      "cách làm chim cút quay",
+      "chim cút chiên lá móc mật",
+      "món ngon từ chim cút"
+    ],
+    "servings": "3-4 người ăn",
+    "prepTime": "20 phút",
+    "cookTime": "25 phút",
+    "ingredients": [
+      "500g chim cút làm sạch",
+      "50g lá móc mật tươi",
+      "2 củ hành tím, 1 củ tỏi, 2 nhánh sả, 1 quả ớt",
+      "1 củ gừng nhỏ và 2 thìa canh rượu trắng",
+      "1 thìa cà phê ngũ vị hương",
+      "1 thìa cà phê dầu hào, 1 thìa nước mắm, hạt nêm, tiêu, đường"
+    ],
+    "steps": [
+      {
+        "title": "Sơ chế nguyên liệu",
+        "description": "Rửa chim cút với rượu trắng và gừng đập dập để khử mùi. Lá móc mật rửa sạch, để ráo."
+      },
+      {
+        "title": "Làm sốt ướp",
+        "description": "Xay nhuyễn hành, tỏi, sả, ớt rồi trộn cùng ngũ vị hương, dầu hào, hạt nêm, đường, nước mắm và lá móc mật thái nhỏ."
+      },
+      {
+        "title": "Ướp chim cút",
+        "description": "Xoa đều sốt ướp lên thân chim, nhồi lá móc mật vào bụng chim và ướp khoảng 30-45 phút cho ngấm."
+      },
+      {
+        "title": "Chiên quay chim cút",
+        "description": "Đun nóng dầu ăn, cho chim cút vào chiên ở lửa vừa đến khi lớp da vàng giòn thì vớt ra để ráo dầu."
+      }
+    ],
+    "tips": [
+      "Nhồi lá móc mật vào bụng chim giúp thịt giữ được độ ẩm và thơm sâu từ bên trong.",
+      "Chiên ngập dầu ở lửa vừa giúp da chim giòn đều mà thịt không bị khô."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-01"
   }
 ]
