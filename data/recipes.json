@@ -3096,5 +3096,59 @@
     ],
     "published": true,
     "updatedAt": "2026-12-01"
+  },
+  {
+    "slug": "hai-san-sot-thai-chua-cay-gion-ngon",
+    "videoId": "tFK_LDGtQbs",
+    "title": "Hải Sản Sốt Thái Chua Cay Giòn Ngon",
+    "excerpt": "Hải sản sốt Thái với tôm, mực giòn ngọt quyện cùng xoài non thanh mát và nước sốt chua cay đậm đà. Món ăn vặt lý tưởng cho những buổi tụ họp cuối tuần thêm rôm rả.",
+    "coverImage": "https://i.ytimg.com/vi/tFK_LDGtQbs/hqdefault.jpg",
+    "category": "Bánh & Ăn vặt",
+    "keywords": [
+      "hải sản sốt Thái",
+      "gỏi hải sản chua cay",
+      "cách làm hải sản sốt Thái"
+    ],
+    "servings": "3-4 người ăn",
+    "prepTime": "20 phút",
+    "cookTime": "10 phút",
+    "ingredients": [
+      "300g mực lá tươi",
+      "300g tôm sú tươi",
+      "500g sò (sò mai hoặc sò huyết)",
+      "1 quả xoài xanh",
+      "1 quả dưa leo",
+      "1 củ gừng nhỏ",
+      "1 chén nước sốt Thái chua ngọt",
+      "Rau húng lủi, ớt lát, đậu phộng rang"
+    ],
+    "steps": [
+      {
+        "title": "Sơ chế hải sản",
+        "description": "Mực làm sạch, khía vảy rồng rồi cắt miếng. Sò rửa sạch luộc mở miệng lấy phần thịt. Tôm rửa sạch để ráo."
+      },
+      {
+        "title": "Luộc hải sản",
+        "description": "Đun sôi nước với vài lát gừng, lần lượt chần chín mực và tôm vừa tới để giữ độ giòn ngọt. Tôm chín vớt ra bóc bỏ vỏ."
+      },
+      {
+        "title": "Chuẩn bị rau củ",
+        "description": "Xoài xanh và dưa leo rửa sạch, dùng dao lượn sóng cắt sợi dạng con chì vừa ăn."
+      },
+      {
+        "title": "Trộn sốt Thái",
+        "description": "Cho tôm, mực, thịt sò, xoài non, dưa leo và rau thơm vào tô lớn. Rưới nước sốt Thái đều lên trên rồi mang bao tay bóp nhẹ cho thấm vị."
+      },
+      {
+        "title": "Hoàn thiện và thưởng thức",
+        "description": "Bày hải sản sốt Thái ra đĩa hoặc mẹt tre, rắc đậu phộng rang giòn và thưởng thức ngay kèm nước sốt chấm cay."
+      }
+    ],
+    "tips": [
+      "Luộc hải sản vừa chín tới rồi ngâm nhanh qua nước đá lạnh nếu muốn tăng độ giòn sần sật.",
+      "Chọn xoài xanh có vị chua dịu và thịt chắc để khi trộn giữ được độ giòn ngon."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-01"
   }
 ]
