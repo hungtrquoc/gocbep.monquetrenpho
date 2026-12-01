@@ -2687,5 +2687,54 @@
     ],
     "published": true,
     "updatedAt": "2026-12-01"
+  },
+  {
+    "slug": "nom-rau-muong-thit-bo-gion-mat",
+    "videoId": "1LTmtvkdosY",
+    "title": "Nộm Rau Muống Thịt Bò Giòn Mát",
+    "excerpt": "Nộm rau muống thịt bò kết hợp vị giòn sần sật của rau muống chẻ cùng thịt bò mềm ngọt ngấm sốt chua cay. Món ăn thanh mát rất thích hợp đổi vị cho bữa cơm gia đình.",
+    "coverImage": "https://i.ytimg.com/vi/1LTmtvkdosY/hqdefault.jpg",
+    "category": "Gỏi & Nộm",
+    "keywords": [
+      "nộm rau muống",
+      "gỏi rau muống thịt bò",
+      "món nộm ngon"
+    ],
+    "servings": "3-4 người ăn",
+    "prepTime": "20 phút",
+    "cookTime": "10 phút",
+    "ingredients": [
+      "1 bó rau muống cọng",
+      "200g thịt thăn bò thái mỏng",
+      "1 củ hành tây",
+      "1 củ cà rốt",
+      "Rau thơm: húng quế, kinh giới, ngò rí",
+      "Gia vị ướp bò: tỏi băm, tiêu, hạt nêm, dầu ăn, nước mắm",
+      "Gia vị nước trộn: nước mắm, đường, giấm gạo, chanh, tỏi ớt băm",
+      "50g lạc rang giã dập"
+    ],
+    "steps": [
+      {
+        "title": "Sơ chế rau củ",
+        "description": "Rau muống bỏ bớt lá, dùng dao chẻ sợi ngâm nước đá cho giòn. Hành tây cắt mỏng ngâm nước đá, cà rốt bào sợi mỏng."
+      },
+      {
+        "title": "Ướp và xào thịt bò",
+        "description": "Thịt bò thái lát mỏng ướp tỏi băm, tiêu, hạt nêm trong 10 phút. Phi thơm hành tỏi, xào bò chín tới trên lửa lớn."
+      },
+      {
+        "title": "Pha nước sốt nộm",
+        "description": "Khuấy đều nước mắm, đường, giấm, nước cốt chanh và tỏi ớt băm theo khẩu vị chua ngọt vừa ăn."
+      },
+      {
+        "title": "Trộn nộm và hoàn thiện",
+        "description": "Cho rau muống, hành tây, cà rốt, thịt bò và rau thơm vào tô lớn, rưới nước sốt trộn đều. Bày ra đĩa rắc lạc rang lên trên."
+      }
+    ],
+    "tips": [
+      "Ngâm rau muống và hành tây vào nước đá lạnh giúp nguyên liệu giữ độ giòn và khử vị hăng."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-01"
   }
 ]
