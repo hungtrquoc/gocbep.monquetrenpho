@@ -4165,5 +4165,50 @@
     ],
     "published": true,
     "updatedAt": "2026-12-01"
+  },
+  {
+    "slug": "cha-uc-ga-khoai-lang-nuong-noi-chien-khong-dau",
+    "videoId": "HrZgp5qoj3Y",
+    "title": "Chả Ức Gà Khoai Lang Nướng Nồi Chiên Không Dầu",
+    "excerpt": "Chả ức gà khoai lang giòn ngoài mềm trong, nướng thơm lừng bằng nồi chiên không dầu. Món ăn vặt ít calo, cực kỳ thích hợp cho thực đơn ăn uống lành mạnh.",
+    "coverImage": "https://i.ytimg.com/vi/HrZgp5qoj3Y/hqdefault.jpg",
+    "category": "Bánh & Ăn vặt",
+    "keywords": [
+      "cách làm chả ức gà",
+      "ức gà nướng khoai lang",
+      "món ngon nồi chiên không dầu"
+    ],
+    "servings": "1-2 người ăn",
+    "prepTime": "10 phút",
+    "cookTime": "15 phút",
+    "ingredients": [
+      "100g ức gà tươi, cắt hạt lựu nhỏ",
+      "50g khoai lang vàng, gọt vỏ cắt hạt lựu",
+      "1 quả trứng gà",
+      "1 thìa canh bột bắp",
+      "1/2 thìa cà phê hạt nêm",
+      "1/3 thìa cà phê tiêu xay",
+      "1 ít mè đen rang"
+    ],
+    "steps": [
+      {
+        "title": "Trộn nguyên liệu",
+        "description": "Cho ức gà và khoai lang cắt nhỏ vào tô. Thêm hạt nêm, tiêu xay, bột bắp và 1 lòng trắng trứng vào rồi trộn đều cho hòa quyện."
+      },
+      {
+        "title": "Tạo hình và nướng lần một",
+        "description": "Lót giấy bạc hoặc xịt chút dầu ăn vào khay nướng. Nắn hỗn hợp thành các khối dẹt tròn vừa ăn, nướng ở nhiệt độ 180 độ C trong 10 phút."
+      },
+      {
+        "title": "Quét trứng và hoàn thiện",
+        "description": "Lấy khay ra, dùng cọ quét lòng đỏ trứng gà lên bề mặt từng miếng chả, rắc thêm chút mè đen rồi cho vào nướng tiếp ở 180 độ C trong 5 phút."
+      }
+    ],
+    "tips": [
+      "Cắt khoai lang hạt lựu thật nhỏ để khoai chín đều cùng lúc với thịt ức gà.",
+      "Quét lòng đỏ trứng ở lượt nướng thứ hai giúp bánh có màu vàng óng ả bắt mắt mà không bị cháy."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-01"
   }
 ]
