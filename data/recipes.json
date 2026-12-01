@@ -7336,5 +7336,57 @@
     ],
     "published": true,
     "updatedAt": "2026-12-01"
+  },
+  {
+    "slug": "rau-cau-son-thuy-dep-mat-gion-ngon",
+    "videoId": "yOC4o6QlBu0",
+    "title": "Rau Câu Sơn Thủy Đẹp Mắt Giòn Ngon",
+    "excerpt": "Rau câu sơn thủy với từng lớp vân thạch đan xen tựa như đá hoa cương tuyệt đẹp. Miếng rau câu giòn sần sật, béo ngậy vị cốt dừa và thơm thoang thoảng mùi lá dứa xen lẫn cà phê đậm đà.",
+    "coverImage": "https://i.ytimg.com/vi/yOC4o6QlBu0/hqdefault.jpg",
+    "category": "Tráng miệng",
+    "keywords": [
+      "cách làm rau câu sơn thủy",
+      "rau câu lá dứa cà phê",
+      "thạch sơn thủy giòn ngon"
+    ],
+    "servings": "6-8 người ăn",
+    "prepTime": "30 phút",
+    "cookTime": "25 phút",
+    "ingredients": [
+      "50g bột rau câu giòn (2 gói)",
+      "600g đường cát trắng",
+      "2.5 lít nước lọc",
+      "500ml nước cốt dừa",
+      "200ml nước cốt lá dứa đậm đặc",
+      "200ml nước cốt cà phê pha phin"
+    ],
+    "steps": [
+      {
+        "title": "Trộn và ngâm bột rau câu",
+        "description": "Cho đường và bột rau câu giòn vào nồi trộn đều, sau đó thêm 2.5 lít nước lọc vào khuấy tan. Để ngâm khoảng 1 tiếng cho bột rau câu nở hoàn toàn."
+      },
+      {
+        "title": "Chuẩn bị các loại nước màu",
+        "description": "Pha cà phê phin lấy 200ml nước cốt đậm đặc. Lá dứa rửa sạch cắt nhỏ, xay cùng chút nước rồi vắt lấy 200ml nước cốt xanh."
+      },
+      {
+        "title": "Nấu nước rau câu",
+        "description": "Đặt nồi nước rau câu lên bếp đun sôi, khuấy đều tay. Khi sôi hạ lửa vừa nấu thêm 10-15 phút cho rau câu chín trong và hớt sạch bọt trên mặt."
+      },
+      {
+        "title": "Pha màu rau câu",
+        "description": "Múc 700ml rau câu hòa với nước lá dứa, 700ml hòa với cà phê (đặt các tô trong thau nước nóng để giữ ấm). Phần rau câu còn lại trong nồi hòa cùng 500ml nước cốt dừa."
+      },
+      {
+        "title": "Đổ vân và làm lạnh",
+        "description": "Chờ rau câu nguội bớt, rót các màu vào ca chia 3 ngăn rồi nghiêng đổ từ từ vào khuôn để tạo vân sơn thủy. Để nguội rồi cho vào ngăn mát tủ lạnh 2-3 tiếng trước khi cắt miếng."
+      }
+    ],
+    "tips": [
+      "Không nên đổ khi rau câu còn quá nóng vì các màu sẽ bị hòa trộn lẫn vào nhau làm mất hoa văn.",
+      "Giữ ấm các âu nước thạch bằng cách đặt trong chậu nước sôi để thạch không bị đông trước khi đổ khuôn."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-01"
   }
 ]
