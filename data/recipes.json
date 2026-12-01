@@ -2441,5 +2441,53 @@
     ],
     "published": true,
     "updatedAt": "2026-12-01"
+  },
+  {
+    "slug": "canh-cua-rau-day-mong-toi-muop-huong-thanh-mat",
+    "videoId": "L3Qtjfojx4c",
+    "title": "Canh Cua Rau Đay Mồng Tơi Mướp Hương Thanh Mát",
+    "excerpt": "Món canh cua đồng truyền thống nấu cùng rau đay, mồng tơi và mướp hương thơm ngọt, giải nhiệt cực tốt cho ngày nóng.",
+    "coverImage": "https://i.ytimg.com/vi/L3Qtjfojx4c/hqdefault.jpg",
+    "category": "Món nước",
+    "keywords": [
+      "canh cua rau đay",
+      "canh cua mồng tơi",
+      "món ngon mùa hè"
+    ],
+    "servings": "3-4 người ăn",
+    "prepTime": "20 phút",
+    "cookTime": "15 phút",
+    "ingredients": [
+      "300g cua đồng xay sẵn",
+      "1 mớ rau đay",
+      "1 mớ rau mồng tơi",
+      "1 quả mướp hương",
+      "2 củ hành khô băm nhỏ",
+      "Gia vị: Nước mắm, muối hạt, bột ngọt, hạt nêm, dầu ăn"
+    ],
+    "steps": [
+      {
+        "title": "Lọc nước cua",
+        "description": "Hòa thịt cua xay với nước sạch, dùng tay khuấy đều rồi lọc qua rây để loại bỏ cặn xương, lặp lại 2-3 lần."
+      },
+      {
+        "title": "Sơ chế rau củ",
+        "description": "Rau đay, mồng tơi nhặt sạch, rửa ráo và thái nhỏ. Mướp gọt vỏ, bổ đôi và thái miếng xéo."
+      },
+      {
+        "title": "Chưng gạch cua",
+        "description": "Phi thơm hành tím băm với chút dầu ăn, cho gạch cua vào xào nhanh cùng 1 thìa cà phê nước mắm cho thơm rồi múc riêng ra chén."
+      },
+      {
+        "title": "Nấu canh",
+        "description": "Nêm muối vào nồi nước cua, đun lửa vừa đến khi thịt cua đóng bánh nổi lên thì hạ lửa nhỏ, cho gạch cua, rau và mướp vào nấu sôi lại khoảng 2-3 phút cho chín mềm rồi tắt bếp."
+      }
+    ],
+    "tips": [
+      "Khuấy nhẹ tay trước khi sôi và giữ lửa vừa để váng thịt cua kết tảng dày, không bị vỡ nát.",
+      "Không đậy nắp vung khi thả rau vào để giữ màu xanh mướt cho canh."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-01"
   }
 ]
