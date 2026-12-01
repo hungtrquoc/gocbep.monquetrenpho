@@ -3200,5 +3200,62 @@
     ],
     "published": true,
     "updatedAt": "2026-12-01"
+  },
+  {
+    "slug": "bo-hap-tia-to-cuon-rau-cham-mam-nem",
+    "videoId": "HNvbvFPhdJ4",
+    "title": "Bò Hấp Tía Tô Cuốn Rau Chấm Mắm Nêm",
+    "excerpt": "Bò hấp tía tô là món ăn thanh nhẹ, dễ làm với thịt bò ngọt mềm quyện hương sả gừng và tía tô, chấm cùng mắm nêm đậm vị cực kỳ bắt miệng.",
+    "coverImage": "https://i.ytimg.com/vi/HNvbvFPhdJ4/hqdefault.jpg",
+    "category": "Món chính",
+    "keywords": [
+      "cách làm bò hấp tía tô",
+      "bò hấp sả tía tô",
+      "bò cuốn mắm nêm"
+    ],
+    "servings": "2-3 người ăn",
+    "prepTime": "15 phút",
+    "cookTime": "10 phút",
+    "ingredients": [
+      "350g thịt bò bắp hoặc thăn bò",
+      "1 nắm lớn lá tía tô",
+      "2 nhánh sả tươi",
+      "1 nhánh gừng nhỏ",
+      "1/2 củ hành tây",
+      "3 muỗng canh mắm nêm",
+      "1 muỗng canh đường",
+      "1/2 quả chanh",
+      "Tỏi băm, ớt băm",
+      "Gia vị: hạt nêm, tiêu",
+      "Rau ăn kèm: dứa, chuối xanh, khế chua, rau sống"
+    ],
+    "steps": [
+      {
+        "title": "Sơ chế nguyên liệu",
+        "description": "Thịt bò rửa sạch, lau khô rồi thái lát mỏng. Sả bào mỏng khoanh tròn. Gừng gọt vỏ thái sợi. Hành tây bổ múi cau. Tía tô và rau sống rửa sạch, để ráo."
+      },
+      {
+        "title": "Ướp thịt bò",
+        "description": "Cho thịt bò vào tô cùng sả bào, gừng sợi, 1 thìa cà phê hạt nêm, 1/2 thìa cà phê đường, trộn đều và ướp khoảng 10-15 phút cho ngấm."
+      },
+      {
+        "title": "Pha nước chấm mắm nêm",
+        "description": "Cho mắm nêm ra bát, thêm đường, nước cốt chanh, tỏi ớt băm nhỏ rồi khuấy thật đều đến khi đường tan hoàn toàn và vừa khẩu vị."
+      },
+      {
+        "title": "Hấp thịt bò",
+        "description": "Xếp một lớp lá tía tô và hành tây vào xửng hấp, dàn đều thịt bò đã ướp lên trên. Đậy nắp hấp trên lửa lớn khoảng 5-7 phút cho thịt bò vừa chín tới thì tắt bếp."
+      },
+      {
+        "title": "Hoàn thiện và thưởng thức",
+        "description": "Bày thịt bò hấp ra đĩa cùng khế, dứa, chuối xanh và rau sống. Cuộn tròn lại và chấm cùng mắm nêm cay thơm."
+      }
+    ],
+    "tips": [
+      "Không hấp thịt bò quá lâu vì thịt sẽ bị dai và mất vị ngọt tự nhiên.",
+      "Lót tía tô và hành tây bên dưới giúp thịt bò thơm hơn và không bị dính vào xửng."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-01"
   }
 ]
