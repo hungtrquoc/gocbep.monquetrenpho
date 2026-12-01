@@ -3417,5 +3417,62 @@
     ],
     "published": true,
     "updatedAt": "2026-12-01"
+  },
+  {
+    "slug": "ga-hap-muoi-sa-thom-nuc-mui-da-gion-thit-ngot",
+    "videoId": "Mtl8IPOckFo",
+    "title": "Gà Hấp Muối Sả Thơm Nức Mũi Da Giòn Thịt Ngọt",
+    "excerpt": "Gà hấp muối sả giữ trọn độ ngọt thơm tự nhiên của thịt gà ta, lớp da vàng giòn mọng nước quyện cùng hương sả nồng nàn. Món ăn chấm kèm muối ớt chanh cay xé lưỡi cực kỳ hấp dẫn.",
+    "coverImage": "https://i.ytimg.com/vi/Mtl8IPOckFo/hqdefault.jpg",
+    "category": "Món chính",
+    "keywords": [
+      "gà hấp muối sả",
+      "cách làm gà hấp muối",
+      "gà hấp lá chanh",
+      "món ngon từ gà"
+    ],
+    "servings": "3-4 người ăn",
+    "prepTime": "25 phút",
+    "cookTime": "35 phút",
+    "ingredients": [
+      "1 con gà ta làm sạch (khoảng 1.3 - 1.5kg)",
+      "500g muối hạt (muối hột)",
+      "8-10 cây sả tươi đập dập",
+      "1 nắm lá chanh tươi",
+      "2 muỗng canh muối hột giã",
+      "1 muỗng cà phê bột ngọt",
+      "1 muỗng canh đường",
+      "5-6 trái ớt hiểm đỏ",
+      "1/2 muỗng cà phê tiêu xay",
+      "1-2 trái chanh tươi"
+    ],
+    "steps": [
+      {
+        "title": "Làm muối ớt ướp gà",
+        "description": "Cho 2 muỗng canh muối hột, ớt hiểm, bột ngọt, đường và tiêu vào tô rồi giã nhuyễn hỗn hợp. Chia làm 2 phần bằng nhau."
+      },
+      {
+        "title": "Ướp gà",
+        "description": "Dùng một nửa phần muối ớt vừa giã xoa đều lên khắp da gà và bên trong bụng gà. Để ướp khoảng 20 phút cho thịt thấm vị."
+      },
+      {
+        "title": "Pha nước chấm",
+        "description": "Phần muối ớt còn lại vắt nước cốt chanh vào khuấy đều, thêm lá chanh cắt sợi nhuyễn để làm nước chấm ăn kèm."
+      },
+      {
+        "title": "Chuẩn bị chảo hấp",
+        "description": "Lót 1-2 lớp giấy bạc kín lòng chảo, đổ 500g muối hạt dàn đều đáy chảo, sau đó xếp lớp sả đập dập và lá chanh phủ kín mặt muối."
+      },
+      {
+        "title": "Hấp gà",
+        "description": "Đặt gà và lòng mề lên trên lớp sả, rưới đều phần nước ướp còn lại. Đậy kín bằng nắp vung hoặc thau inox, bật lửa vừa hấp trong 30-35 phút đến khi gà chín tới."
+      }
+    ],
+    "tips": [
+      "Dùng giấy bạc lót chảo giúp chảo không bị cháy xém và giữ nhiệt cực kỳ tốt.",
+      "Không mở nắp trong suốt quá trình hấp để hơi nóng từ muối và hương sả làm gà chín đều, ngọt thịt mà không bị khô."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-01"
   }
 ]
