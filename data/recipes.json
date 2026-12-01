@@ -6801,5 +6801,49 @@
     ],
     "published": true,
     "updatedAt": "2026-12-01"
+  },
+  {
+    "slug": "mong-toi-xao-tom-kho-gion-ngot",
+    "videoId": "LbjZ4FS9X6s",
+    "title": "Mồng Tơi Xào Tôm Khô Giòn Ngọt",
+    "excerpt": "Mồng tơi xào tôm khô là món xào thanh mát với rau xanh giòn, quyện vị ngọt bùi từ tôm khô và mùi thơm lừng của tỏi ớt. Món ăn chế biến cực nhanh nhưng lại rất đưa cơm cho bữa ăn hàng ngày.",
+    "coverImage": "https://i.ytimg.com/vi/LbjZ4FS9X6s/hqdefault.jpg",
+    "category": "Món chính",
+    "keywords": [
+      "mồng tơi xào tôm khô",
+      "cách xào rau mồng tơi",
+      "món xào đưa cơm"
+    ],
+    "servings": "2-3 người ăn",
+    "prepTime": "10 phút",
+    "cookTime": "5 phút",
+    "ingredients": [
+      "300g rau mồng tơi nhặt sạch, để ráo",
+      "30g tôm khô ngâm nở, băm nhỏ",
+      "3 tép tỏi băm nhỏ",
+      "1 quả ớt sừng xắt lát",
+      "1 nhánh gừng thái sợi mỏng",
+      "Gia vị: 1/2 muỗng cà phê muối, 1/2 muỗng cà phê hạt nêm, 1 muỗng canh dầu hào, 1 muỗng canh nước bột bắp loãng, dầu ăn"
+    ],
+    "steps": [
+      {
+        "title": "Phi thơm gia vị và tôm khô",
+        "description": "Làm nóng chảo với chút dầu ăn, cho tôm khô băm nhỏ vào rang thơm. Tiếp tục thêm tỏi băm, ớt xắt và gừng thái sợi vào phi vàng dậy mùi."
+      },
+      {
+        "title": "Xào rau mồng tơi",
+        "description": "Cho toàn bộ rau mồng tơi vào chảo, nêm muối, hạt nêm, dầu hào và rưới thêm xíu nước bột bắp loãng."
+      },
+      {
+        "title": "Hoàn thành món ăn",
+        "description": "Đảo thật nhanh tay trên lửa lớn đến khi rau vừa chín tới, giữ được màu xanh mướt thì tắt bếp và múc ra đĩa."
+      }
+    ],
+    "tips": [
+      "Xào trên lửa lớn và thao tác nhanh để rau mồng tơi không bị ra quá nhiều nước và giữ được độ giòn ngon.",
+      "Thêm một chút nước bột bắp loãng giúp nước sốt sánh nhẹ, bám đều quanh từng cọng rau."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-01"
   }
 ]
