@@ -4788,5 +4788,51 @@
     ],
     "published": true,
     "updatedAt": "2026-12-01"
+  },
+  {
+    "slug": "banh-choco-yen-mach-healthy-nhanh-gon",
+    "videoId": "OFvWz_60CIk",
+    "title": "Bánh Choco Yến Mạch Healthy Nhanh Gọn",
+    "excerpt": "Bánh choco yến mạch thơm lừng, xốp mềm với nhân socola tan chảy hấp dẫn. Công thức làm cực nhanh từ chuối và yến mạch, vừa ngon miệng vừa tốt cho sức khỏe.",
+    "coverImage": "https://i.ytimg.com/vi/OFvWz_60CIk/hqdefault.jpg",
+    "category": "Bánh & Ăn vặt",
+    "keywords": [
+      "bánh choco yến mạch",
+      "bánh yến mạch chuối",
+      "làm bánh bằng nồi chiên không dầu",
+      "bánh healthy giảm cân"
+    ],
+    "servings": "2-3 người ăn",
+    "prepTime": "5 phút",
+    "cookTime": "15 phút",
+    "ingredients": [
+      "1 quả chuối chín (khoảng 100g)",
+      "2 quả trứng gà",
+      "50g bột yến mạch",
+      "20g bột cacao nguyên chất",
+      "60ml sữa tươi không đường",
+      "1 muỗng cà phê mật ong",
+      "36g socola đen (chia làm 4 phần)"
+    ],
+    "steps": [
+      {
+        "title": "Sơ chế và trộn bột",
+        "description": "Dầm nhuyễn chuối chín trong tô, sau đó cho trứng gà, sữa tươi không đường, bột yến mạch, bột cacao và mật ong vào trộn đều cho đến khi hỗn hợp hòa quyện mịn màng."
+      },
+      {
+        "title": "Đổ khuôn và thêm socola",
+        "description": "Rót đều hỗn hợp bột bánh vào các khuôn chịu nhiệt, sau đó ấn nhẹ các viên socola đen vào chính giữa mỗi khuôn."
+      },
+      {
+        "title": "Nướng bánh",
+        "description": "Làm nóng nồi chiên không dầu trước, cho các khuôn bánh vào nướng ở nhiệt độ 160 độ C trong vòng 13 phút. Khi bánh nở xốp thì lấy ra, rắc thêm chút bột cacao lên mặt và thưởng thức nóng."
+      }
+    ],
+    "tips": [
+      "Nên dùng chuối tiêu hoặc chuối sứ thật chín để tạo độ ngọt tự nhiên đậm đà mà không cần dùng đường tinh luyện.",
+      "Ăn bánh khi còn ấm nóng để cảm nhận trọn vẹn phần sốt socola tan chảy béo ngậy bên trong."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-01"
   }
 ]
