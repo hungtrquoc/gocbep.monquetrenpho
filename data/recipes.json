@@ -4255,5 +4255,57 @@
     ],
     "published": true,
     "updatedAt": "2026-12-01"
+  },
+  {
+    "slug": "mi-ngo-sot-bo-bam-beo-ngay-doi-vi-cuoi-tuan",
+    "videoId": "OekMOwis4vA",
+    "title": "Mì Ngô Sốt Bò Bằm Béo Ngậy Đổi Vị Cuối Tuần",
+    "excerpt": "Món mì ngô sốt bò bằm với sợi mì ngô dai mềm, quyện cùng sốt thịt bò cà chua chua ngọt, béo ngậy nhẹ từ sốt mayonnaise. Món ăn thanh nhẹ, ít calo cực kỳ thích hợp cho bữa trưa nhanh gọn ngày cuối tuần.",
+    "coverImage": "https://i.ytimg.com/vi/OekMOwis4vA/hqdefault.jpg",
+    "category": "Món chính",
+    "keywords": [
+      "cách làm mì ngô sốt bò bằm",
+      "mì ngô sốt bò bằm",
+      "món ngon eat clean",
+      "mì ý sốt bò bằm ít calo"
+    ],
+    "servings": "1 người ăn",
+    "prepTime": "10 phút",
+    "cookTime": "15 phút",
+    "ingredients": [
+      "80g mì sợi ngô (hoặc mì spaghetti)",
+      "70g thịt bò bằm",
+      "1 quả cà chua cắt hạt lựu",
+      "1/2 củ hành tây cắt hạt lựu",
+      "1 muỗng cà phê tỏi băm",
+      "1 muỗng canh tương cà",
+      "1 muỗng canh tương ớt",
+      "1 muỗng cà phê sốt mayonnaise",
+      "Gia vị: hạt nêm, bột ngọt, tiêu, đường ăn kiêng, dầu ăn"
+    ],
+    "steps": [
+      {
+        "title": "Luộc mì ngô",
+        "description": "Đun sôi nồi nước, thả mì ngô vào luộc khoảng 7 phút cho vừa chín tới. Vớt ra xả nhanh qua nước lạnh để sợi mì săn lại và không bị nhũn mềm."
+      },
+      {
+        "title": "Nấu sốt cà chua",
+        "description": "Bắc chảo lên bếp, cho một ít dầu ăn vào phi thơm tỏi băm. Cho tiếp hành tây vào xào chín thơm, sau đó thêm cà chua cắt hạt lựu, hạt nêm, tiêu, đường, tương cà, tương ớt và một ít nước lọc, đun đến khi cà chua mềm nhừ."
+      },
+      {
+        "title": "Xào thịt bò và hoàn thiện sốt",
+        "description": "Cho 70g thịt bò bằm vào chảo sốt cà chua, đảo đều tay cho thịt chín đều. Khi thịt đã chín, thêm 1 muỗng cà phê mayonnaise, đảo nhanh tay cho sốt hòa quyện sánh mịn rồi tắt bếp."
+      },
+      {
+        "title": "Trình bày món ăn",
+        "description": "Gắp mì ra đĩa sâu lòng, cuộn gọn lại rồi múc phần sốt bò bằm nóng hổi rưới đều lên trên mì và thưởng thức ngay."
+      }
+    ],
+    "tips": [
+      "Luộc mì vừa chín tới rồi xả nước lạnh sẽ giữ được độ dai ngon tự nhiên của sợi mì ngô.",
+      "Thêm một chút sốt mayonnaise ở bước cuối giúp nước sốt có độ ngậy béo thơm ngon mà không cần dùng nhiều bơ hay phô mai."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-01"
   }
 ]
