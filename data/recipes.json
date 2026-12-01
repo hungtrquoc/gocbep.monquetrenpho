@@ -3044,5 +3044,57 @@
     ],
     "published": true,
     "updatedAt": "2026-12-01"
+  },
+  {
+    "slug": "ca-chien-gion-cuon-banh-trang-me-den",
+    "videoId": "SrEk604K0Cc",
+    "title": "Cá Chiên Giòn Cuốn Bánh Tráng Mè Đen",
+    "excerpt": "Cá phi lê tẩm bột chiên giòn rụm cuốn cùng bánh tráng mè đen và rau sống tươi mát. Chấm ngập chén nước mắm chua ngọt pha thì là tạo nên hương vị cực kỳ bắt miệng.",
+    "coverImage": "https://i.ytimg.com/vi/SrEk604K0Cc/hqdefault.jpg",
+    "category": "Món chính",
+    "keywords": [
+      "cá chiên giòn cuốn bánh tráng",
+      "cách làm cá phi lê chiên giòn",
+      "cá cuốn bánh tráng"
+    ],
+    "servings": "3-4 người ăn",
+    "prepTime": "15 phút",
+    "cookTime": "15 phút",
+    "ingredients": [
+      "600g cá điêu hồng (lọc phi lê)",
+      "50g bột chiên giòn",
+      "1 thìa cà phê hạt nêm",
+      "1/2 thìa cà phê tiêu xay",
+      "1/2 thìa cà phê bột hành, bột tỏi",
+      "1 ít rau thì là băm nhỏ",
+      "Bánh tráng mè đen, bún tươi",
+      "Rau ăn kèm: xà lách, dưa leo, cà rốt, dứa, rau thơm",
+      "Nước mắm tỏi ớt chua ngọt pha thì là",
+      "Dầu ăn để chiên"
+    ],
+    "steps": [
+      {
+        "title": "Sơ chế và ướp cá",
+        "description": "Cá phi lê rửa sạch, thấm khô rồi cắt miếng dài vừa ăn. Ướp cá với hạt nêm, tiêu xay, bột hành và bột tỏi trong khoảng 5 phút."
+      },
+      {
+        "title": "Áo bột chiên giòn",
+        "description": "Rắc trực tiếp bột chiên giòn khô vào tô cá, dùng tay đảo nhẹ nhàng để bột bám đều một lớp mỏng xung quanh từng miếng thịt cá."
+      },
+      {
+        "title": "Chiên giòn cá",
+        "description": "Đun nóng nhiều dầu trong chảo, thả từng miếng cá vào chiên ở lửa vừa đến khi cá chín vàng đều hai mặt và đạt độ giòn thì vớt ra để ráo dầu, rắc thêm thì là thái nhỏ lên trên."
+      },
+      {
+        "title": "Thưởng thức",
+        "description": "Bày cá ra đĩa cùng bún tươi, rau sống và bánh tráng mè đen. Khi ăn, cuốn cá cùng các loại rau củ và chấm với nước mắm chua ngọt."
+      }
+    ],
+    "tips": [
+      "Nên thấm thật khô miếng cá trước khi áo bột để lớp vỏ ngoài khi chiên được giòn xốp và không bị văng dầu.",
+      "Rắc bột chiên giòn khô trực tiếp giúp miếng cá giữ được độ giòn lâu hơn so với nhúng qua bột nước."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-01"
   }
 ]
