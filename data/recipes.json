@@ -3000,5 +3000,49 @@
     ],
     "published": true,
     "updatedAt": "2026-12-01"
+  },
+  {
+    "slug": "ca-moi-chien-sa-ot-gion-thom-cay-nong",
+    "videoId": "HwhQmio6c3I",
+    "title": "Cá Mối Chiên Sả Ớt Giòn Thơm Cay Nồng",
+    "excerpt": "Cá mối chiên sả ớt với lớp vỏ vàng giòn rụm, thơm nức mùi sả ớt, kết hợp cùng trứng dầm nước mắm cay ngọt cực kỳ bắt cơm.",
+    "coverImage": "https://i.ytimg.com/vi/HwhQmio6c3I/hqdefault.jpg",
+    "category": "Món chính",
+    "keywords": [
+      "cá mối chiên sả ớt",
+      "cách làm cá mối chiên",
+      "món ngon đưa cơm"
+    ],
+    "servings": "2-3 người ăn",
+    "prepTime": "15 phút",
+    "cookTime": "20 phút",
+    "ingredients": [
+      "400g cá mối tươi (làm sạch ruột, đánh vảy)",
+      "3 cây sả tươi",
+      "2 trái ớt hiểm",
+      "3 quả trứng gà",
+      "300g đọt su non",
+      "Gia vị: hạt nêm, nước mắm, muối, đường, tỏi băm, dầu ăn"
+    ],
+    "steps": [
+      {
+        "title": "Sơ chế và ướp cá",
+        "description": "Cá mối rửa sạch để ráo. Sả và ớt băm nhỏ. Cho sả ớt băm cùng 1 muỗng cà phê hạt nêm vào cá, thoa đều khắp mình cá để thấm vị khoảng 10 phút."
+      },
+      {
+        "title": "Chiên cá mối",
+        "description": "Đun nóng dầu ăn trong chảo, cho cá vào chiên ở lửa vừa. Khi mặt dưới vàng giòn thì trở mặt chiên tiếp cho vàng đều hai mặt rồi vớt ra đĩa có lót giấy thấm dầu."
+      },
+      {
+        "title": "Luộc rau và làm nước mắm trứng",
+        "description": "Luộc trứng gà lòng đào khoảng 5-6 phút rồi ngâm nước lạnh bóc vỏ. Đun sôi nồi nước có chút muối, cho đọt su vào luộc chín tới rồi vớt ra. Pha nước mắm tỏi ớt đường, cho trứng luộc vào dầm nhẹ."
+      }
+    ],
+    "tips": [
+      "Gạt bớt sả dính ngoài da trước khi thả vào chảo để sả không bị cháy khét trước khi cá chín, khi cá gần chín mới rắc sả lại vào chiên giòn.",
+      "Luộc đọt su với chút muối và lửa lớn giúp rau giữ được màu xanh mướt và độ giòn ngọt tự nhiên."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-01"
   }
 ]
