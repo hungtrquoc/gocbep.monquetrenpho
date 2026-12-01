@@ -2784,5 +2784,57 @@
     ],
     "published": true,
     "updatedAt": "2026-12-01"
+  },
+  {
+    "slug": "bo-tai-chanh-tron-chua-ngot-thanh-mat",
+    "videoId": "IGlGY-YllVg",
+    "title": "Bò Tái Chanh Trộn Chua Ngọt Thanh Mát",
+    "excerpt": "Bò tái chanh là món khai vị thanh mát, dễ làm với thịt bò mềm ngọt ngấm vị chua thanh của chanh, hòa cùng rau thơm giòn rụm và nước mắm tỏi ớt đậm vị.",
+    "coverImage": "https://i.ytimg.com/vi/IGlGY-YllVg/hqdefault.jpg",
+    "category": "Gỏi & Nộm",
+    "keywords": [
+      "cách làm bò tái chanh",
+      "gỏi bò tái chanh",
+      "món khai vị dễ làm",
+      "bò trộn thấu"
+    ],
+    "servings": "3-4 người ăn",
+    "prepTime": "15 phút",
+    "cookTime": "10 phút",
+    "ingredients": [
+      "400g thịt thăn bò tươi, thái lát mỏng",
+      "4 quả chanh tươi (vắt lấy nước cốt)",
+      "1 củ hành tây, thái mỏng ngâm nước đá",
+      "2 cây sả bào mỏng",
+      "1 quả khế chua, thái lát mỏng",
+      "1 quả ớt sừng, thái sợi",
+      "1 nắm rau húng quế, thái nhỏ",
+      "Gia vị nước sốt: 6 muỗng canh đường, 4 muỗng canh nước mắm, 3 muỗng canh nước chanh, tỏi ớt băm nhuyễn",
+      "Hành phi, đậu phộng rang (tùy thích)"
+    ],
+    "steps": [
+      {
+        "title": "Sơ chế thịt bò và làm tái",
+        "description": "Thịt bò rửa sạch, lau khô rồi thái lát thật mỏng ngang thớ. Rưới nước cốt chanh ngập thịt bò, bọc kín và để tủ lạnh khoảng 15-20 phút cho thịt chín tái đều."
+      },
+      {
+        "title": "Sơ chế rau củ",
+        "description": "Hành tây bóc vỏ, thái mỏng rồi ngâm ngay vào tô nước đá lạnh. Sả, khế chua, ớt chuông thái mỏng; rau húng quế nhặt rửa sạch rồi cắt nhỏ."
+      },
+      {
+        "title": "Pha nước mắm trộn gỏi",
+        "description": "Khuấy đều hỗn hợp gồm 6 muỗng canh đường, 4 muỗng canh nước mắm, 3 muỗng canh nước cốt chanh cùng tỏi ớt băm nhuyễn cho tan sánh."
+      },
+      {
+        "title": "Trộn bò tái chanh",
+        "description": "Lấy thịt bò ra vắt nhẹ cho ráo bớt nước chua. Cho thịt bò, hành tây vớt ráo, sả, khế, ớt và rau húng quế vào âu lớn, rưới nước sốt rồi nhẹ nhàng bóp trộn đều cho thấm vị. Bày ra đĩa và rắc hành phi lên trên."
+      }
+    ],
+    "tips": [
+      "Nên chọn phần thăn bò tươi mềm, thái thật mỏng ngang thớ để khi tái chanh thịt mềm và ngấm vị nhất.",
+      "Ngâm hành tây vào nước đá lạnh ít nhất 10 phút sẽ giúp hành giữ được độ giòn sần sật và bay hết mùi hăng cay."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-01"
   }
 ]
