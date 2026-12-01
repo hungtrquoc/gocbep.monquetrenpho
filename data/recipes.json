@@ -5698,5 +5698,46 @@
     ],
     "published": true,
     "updatedAt": "2026-12-01"
+  },
+  {
+    "slug": "banh-chuoi-nuong-banh-trang-bang-noi-chien-khong-dau",
+    "videoId": "D3YMcCal1fc",
+    "title": "Bánh Chuối Nướng Bánh Tráng Bằng Nồi Chiên Không Dầu",
+    "excerpt": "Bánh chuối nướng bánh tráng là món ăn vặt siêu nhanh gọn với lớp vỏ giòn rụm thơm mùi mè đen, hòa quyện vị ngọt tự nhiên của chuối chín.",
+    "coverImage": "https://i.ytimg.com/vi/D3YMcCal1fc/hqdefault.jpg",
+    "category": "Bánh & Ăn vặt",
+    "keywords": [
+      "cách làm bánh chuối nướng",
+      "bánh chuối nướng bánh tráng",
+      "món ăn vặt giảm cân"
+    ],
+    "servings": "1 người ăn",
+    "prepTime": "5 phút",
+    "cookTime": "10 phút",
+    "ingredients": [
+      "1 quả chuối chín",
+      "1 cái bánh tráng",
+      "1 quả trứng gà",
+      "1 ít mè đen (vừng đen)"
+    ],
+    "steps": [
+      {
+        "title": "Sơ chế và bọc bánh",
+        "description": "Đập trứng gà ra đĩa sâu lòng đánh tan, cho bánh tráng vào lăn đều cho thấm trứng và mềm ra. Đặt quả chuối vào giữa rồi cuộn kín lại."
+      },
+      {
+        "title": "Rắc mè và nướng bánh",
+        "description": "Đặt cuộn bánh chuối vào khay nướng có lót giấy bạc, rắc mè đen lên mặt bánh rồi nướng trong nồi chiên không dầu ở nhiệt độ 180 độ C trong khoảng 8-10 phút cho vỏ vàng giòn."
+      },
+      {
+        "title": "Hoàn thành",
+        "description": "Lấy bánh ra cắt thành từng khúc vừa ăn và thưởng thức khi còn nóng giòn."
+      }
+    ],
+    "tips": [
+      "Nên chọn chuối vừa chín tới để khi nướng có độ ngọt tự nhiên và không bị nhão nát."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-01"
   }
 ]
