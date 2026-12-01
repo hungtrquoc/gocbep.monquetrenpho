@@ -4404,5 +4404,57 @@
     ],
     "published": true,
     "updatedAt": "2026-12-01"
+  },
+  {
+    "slug": "hu-tieu-pheo-non-nuoc-dung-thanh-ngot",
+    "videoId": "Y0Y9x4sZljQ",
+    "title": "Hủ Tiếu Phèo Non Nước Dùng Thanh Ngọt",
+    "excerpt": "Hủ tiếu phèo non giòn sần sật kết hợp cùng nước dùng ngọt thanh từ mực nướng và tôm khô. Công thức đơn giản giúp bạn nấu được tô hủ tiếu thơm lừng chuẩn vị ngay tại nhà.",
+    "coverImage": "https://i.ytimg.com/vi/Y0Y9x4sZljQ/hqdefault.jpg",
+    "category": "Món nước",
+    "keywords": [
+      "cách nấu hủ tiếu phèo non",
+      "hủ tiếu lòng heo",
+      "nấu nước lèo hủ tiếu trong"
+    ],
+    "servings": "3-4 người ăn",
+    "prepTime": "20 phút",
+    "cookTime": "50 phút",
+    "ingredients": [
+      "400g phèo non (lòng non heo)",
+      "500g xương sườn heo",
+      "1 con mực khô nhỏ (nướng thơm)",
+      "30g tôm khô (rang thơm)",
+      "1 củ hành tây, 2 củ hành tím (nướng qua)",
+      "1 củ cải trắng, 1 củ cà rốt",
+      "500g hủ tiếu sợi",
+      "10-15 quả trứng cút luộc",
+      "Giá đỗ, hành lá, tỏi băm, hành tím phi",
+      "Gia vị: đường phèn, hạt nêm, nước mắm, tiêu"
+    ],
+    "steps": [
+      {
+        "title": "Sơ chế và hầm nước dùng",
+        "description": "Chần sơ xương sườn qua nước sôi rồi rửa sạch. Cho sườn vào nồi nước cùng mực khô nướng, tôm khô rang, hành tây nướng, hành tím nướng, củ cải và cà rốt cắt khúc, hầm nhỏ lửa khoảng 45 phút."
+      },
+      {
+        "title": "Luộc phèo non",
+        "description": "Cho phèo non đã làm sạch vào nồi nước lèo luộc khoảng 6-7 phút cho vừa chín tới, vớt ra ngâm ngay vào tô nước đá lạnh để phèo giữ được độ trắng giòn, sau đó cắt khúc vừa ăn."
+      },
+      {
+        "title": "Nêm nước lèo",
+        "description": "Nêm vào nồi nước dùng đường phèn, bột nêm và nước mắm cho vừa khẩu vị, tiếp tục đun liu riu thêm 20-25 phút cho nước ngọt trong."
+      },
+      {
+        "title": "Hoàn thiện tô hủ tiếu",
+        "description": "Trụng hủ tiếu và giá xếp vào tô, thêm phèo non, trứng cút, đầu hành lá. Chan nước lèo thật nóng vào tô rồi rắc hành tỏi phi thơm lên trên, dùng kèm chén nước mắm ớt tỏi."
+      }
+    ],
+    "tips": [
+      "Nướng hành tây, hành tím và mực khô trước khi cho vào hầm sẽ khử mùi hôi của xương và tạo mùi thơm đặc trưng cho nước lèo.",
+      "Luộc phèo non không nên luộc quá lâu sẽ bị dai, sau khi vớt ra ngâm nước đá lạnh giúp phèo giòn và không bị thâm."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-01"
   }
 ]
