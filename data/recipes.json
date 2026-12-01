@@ -2342,5 +2342,49 @@
     ],
     "published": true,
     "updatedAt": "2026-12-01"
+  },
+  {
+    "slug": "ca-hap-la-dinh-lang-ngot-mem-bo-duong",
+    "videoId": "sweaeMBWnL8",
+    "title": "Cá Hấp Lá Đinh Lăng Ngọt Mềm Bổ Dưỡng",
+    "excerpt": "Cá hấp lá đinh lăng với phần thịt cá ngọt thanh, thấm trọn hương thơm đặc trưng của đinh lăng và nhân thịt nấm đậm đà. Món ăn thanh nhẹ, bổ dưỡng cho cả gia đình.",
+    "coverImage": "https://i.ytimg.com/vi/sweaeMBWnL8/hqdefault.jpg",
+    "category": "Món chính",
+    "keywords": [
+      "cá hấp lá đinh lăng",
+      "cách làm cá hấp đinh lăng",
+      "cá điêu hồng hấp thảo mộc"
+    ],
+    "servings": "3-4 người ăn",
+    "prepTime": "20 phút",
+    "cookTime": "60 phút",
+    "ingredients": [
+      "1 con cá rô phi (khoảng 1kg), làm sạch",
+      "100g lá đinh lăng tươi",
+      "150g thịt heo băm",
+      "3-4 tai nấm hương ngâm nở",
+      "2 tai mộc nhĩ ngâm nở",
+      "2 nhánh hành lá",
+      "Gia vị: Nước mắm, hạt tiêu, đường, mì chính, dầu hào, rượu nấu ăn"
+    ],
+    "steps": [
+      {
+        "title": "Sơ chế nguyên liệu",
+        "description": "Rửa cá với rượu nấu ăn để khử tanh, khứa nhẹ thân cá. Mộc nhĩ, nấm hương, hành lá và một phần lá đinh lăng băm nhỏ."
+      },
+      {
+        "title": "Ướp cá và làm nhân",
+        "description": "Pha nước mắm, đường, dầu hào, tiêu xoa đều lên thân cá. Trộn thịt băm với nấm hương, mộc nhĩ, gia vị rồi nhồi vào bụng cá."
+      },
+      {
+        "title": "Bọc giấy bạc và hấp cá",
+        "description": "Xếp lớp lá đinh lăng bên dưới, đặt cá lên rồi phủ kín thêm một lớp lá đinh lăng, gói kín giấy bạc và đem hấp nhỏ lửa trong 1 tiếng."
+      }
+    ],
+    "tips": [
+      "Gói kín giấy bạc giúp cá chín đều bằng hơi và giữ trọn vẹn vị ngọt nước bên trong."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-01"
   }
 ]
