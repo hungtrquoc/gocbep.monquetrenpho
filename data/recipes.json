@@ -6568,5 +6568,50 @@
     ],
     "published": true,
     "updatedAt": "2026-12-01"
+  },
+  {
+    "slug": "uc-ga-sot-bo-bap-giau-dam-it-calo",
+    "videoId": "681Rc5UgQ78",
+    "title": "Ức Gà Sốt Bơ Bắp Giàu Đạm Ít Calo",
+    "excerpt": "Ức gà sốt bơ bắp là món ăn eat clean cực kỳ thơm ngon, thịt gà mềm mọng ngấm sốt cay ngọt béo thơm mùi bơ và ngọt thanh từ bắp.",
+    "coverImage": "https://i.ytimg.com/vi/681Rc5UgQ78/hqdefault.jpg",
+    "category": "Món chính",
+    "keywords": [
+      "cách làm ức gà sốt bơ bắp",
+      "ức gà sốt bắp ngọt",
+      "món ngon giảm cân từ ức gà"
+    ],
+    "servings": "1 người ăn",
+    "prepTime": "10 phút",
+    "cookTime": "15 phút",
+    "ingredients": [
+      "100g ức gà, cắt miếng vuông vừa ăn",
+      "1 quả trứng gà",
+      "1 muỗng canh bột bắp",
+      "100g bắp ngọt tách hạt",
+      "1/2 viên bơ lạt (khoảng 5g)",
+      "1 muỗng cà phê tỏi băm",
+      "Gia vị sốt: 1 muỗng đường ăn kiêng, 1 muỗng nước mắm, 1 muỗng tương ớt, 2 muỗng nước lọc",
+      "Ăn kèm: cơm gạo lứt, bông cải xanh luộc"
+    ],
+    "steps": [
+      {
+        "title": "Ướp và nướng ức gà",
+        "description": "Ướp ức gà với xíu hạt nêm, tiêu xay, 1 quả trứng gà và 1 muỗng canh bột bắp. Trộn đều rồi xếp vào nồi chiên không dầu nướng ở 180 độ C trong 10 phút."
+      },
+      {
+        "title": "Pha nước sốt",
+        "description": "Khuấy tan 1 muỗng đường ăn kiêng, 1 muỗng nước mắm, 1 muỗng tương ớt và 2 muỗng nước lọc trong chén nhỏ."
+      },
+      {
+        "title": "Xào bơ bắp và hoàn thành",
+        "description": "Đun chảy bơ trên chảo, phi thơm tỏi băm rồi cho bắp ngọt vào xào khoảng 1 phút. Tiếp tục đổ chén nước sốt vào đun sôi nhẹ, trút phần ức gà đã nướng chín vào đảo đều 1-2 phút cho ngấm đều sốt rồi tắt bếp."
+      }
+    ],
+    "tips": [
+      "Ướp ức gà cùng trứng và bột bắp trước khi nướng giúp thịt mềm mọng nước, không hề bị khô xác."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-01"
   }
 ]
