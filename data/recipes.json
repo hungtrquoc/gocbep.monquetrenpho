@@ -7241,5 +7241,53 @@
     ],
     "published": true,
     "updatedAt": "2026-12-01"
+  },
+  {
+    "slug": "canh-chua-ca-dieu-hong-thanh-mat",
+    "videoId": "gq4hMGQRzwE",
+    "title": "Canh Chua Cá Diêu Hồng Thanh Mát",
+    "excerpt": "Canh chua cá diêu hồng nóng hổi với vị chua ngọt hài hòa từ cà chua, dứa kết hợp cùng đầu cá béo ngọt và rau bùi giòn. Bí quyết xào săn cá trước giúp món canh thơm lừng, nước trong veo không tanh.",
+    "coverImage": "https://i.ytimg.com/vi/gq4hMGQRzwE/hqdefault.jpg",
+    "category": "Món nước",
+    "keywords": [
+      "canh chua cá diêu hồng",
+      "cách nấu canh chua cá",
+      "canh chua đầu cá",
+      "món ngon mỗi ngày"
+    ],
+    "servings": "3-4 người ăn",
+    "prepTime": "15 phút",
+    "cookTime": "20 phút",
+    "ingredients": [
+      "2 cái đầu cá diêu hồng (khoảng 500g), làm sạch ướp chút gia vị",
+      "2 quả cà chua bổ múi cau",
+      "1/4 quả dứa cắt lát",
+      "100g chả cá chiên cắt miếng",
+      "2 nhánh dọc mùng (bạc hà) tước vỏ, cắt xéo",
+      "5 quả đậu bắp cắt xéo",
+      "100g giá đỗ",
+      "Hành tím băm, hành lá, thì là, ớt tươi",
+      "Gia vị: Nước mắm, hạt nêm, đường, muối, dầu ăn"
+    ],
+    "steps": [
+      {
+        "title": "Sơ chế và phi thơm gia vị",
+        "description": "Làm sạch đầu cá diêu hồng, ướp sơ với chút hạt nêm và nước mắm. Đun nóng dầu ăn trong nồi, cho hành tím vào phi vàng thơm rồi trút cà chua và dứa vào xào chín tới để tạo màu đẹp."
+      },
+      {
+        "title": "Nấu chín cá",
+        "description": "Cho đầu cá vào xào săn nhẹ với cà chua và dứa, sau đó đổ nước sôi vào ngập cá, đun sôi và hớt bọt cho nước canh trong."
+      },
+      {
+        "title": "Thêm rau củ và hoàn thành",
+        "description": "Cho chả cá, dọc mùng và đậu bắp vào nấu vừa chín tới. Tiếp tục cho giá đỗ, nêm nếm lại gia vị vừa ăn rồi rắc hành lá, thì là cắt khúc vào và tắt bếp ngay."
+      }
+    ],
+    "tips": [
+      "Xào săn đầu cá với dứa và cà chua trước khi đổ nước sôi giúp thịt cá chắc ngọt và khử hoàn toàn mùi tanh.",
+      "Nên cho các loại rau thơm như thì là, hành lá vào cuối cùng và tắt bếp ngay để giữ được mùi thơm và màu xanh đẹp mắt."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-01"
   }
 ]
