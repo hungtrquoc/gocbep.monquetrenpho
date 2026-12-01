@@ -2836,5 +2836,63 @@
     ],
     "published": true,
     "updatedAt": "2026-12-01"
+  },
+  {
+    "slug": "ca-bong-kho-tieu-thom-cay-dam-vi",
+    "videoId": "Emck-CjAt2c",
+    "title": "Cá Bống Kho Tiêu Thơm Cay Đậm Vị",
+    "excerpt": "Cá bống kho tiêu với từng con cá săn chắc ngấm đều nước màu cánh gián, vị cay nồng của tiêu ớt quyện cùng tóp mỡ béo giòn cực kỳ hao cơm.",
+    "coverImage": "https://i.ytimg.com/vi/Emck-CjAt2c/hqdefault.jpg",
+    "category": "Món chính",
+    "keywords": [
+      "cá bống kho tiêu",
+      "cách làm cá bống kho",
+      "cá bống kho tóp mỡ"
+    ],
+    "servings": "3-4 người ăn",
+    "prepTime": "15 phút",
+    "cookTime": "25 phút",
+    "ingredients": [
+      "500g cá bống tươi",
+      "50g tóp mỡ",
+      "3 nhánh tiêu xanh",
+      "3 củ hành tím cắt lát",
+      "3-4 quả ớt tươi",
+      "200ml nước dừa tươi",
+      "2 muỗng canh nước mắm",
+      "2 muỗng canh đường (thắng nước màu)",
+      "1 muỗng cà phê bột ngọt",
+      "1 muỗng cà phê muối hạt",
+      "1 muỗng cà phê tiêu xay",
+      "Hành lá cắt khúc"
+    ],
+    "steps": [
+      {
+        "title": "Sơ chế cá bống",
+        "description": "Cắt bỏ đầu, ruột, vây và đuôi cá bống. Rửa sạch cá với muối hạt nhiều lần để loại bỏ nhớt và mùi tanh, sau đó vớt ra để ráo."
+      },
+      {
+        "title": "Thắng nước màu đường",
+        "description": "Cho đường và chút dầu ăn vào chảo, đun lửa vừa và đảo đều tay đến khi đường tan chảy, chuyển sang màu nâu cánh gián thì tắt bếp."
+      },
+      {
+        "title": "Ướp và nêm gia vị",
+        "description": "Xếp cá bống vào nồi, cho tóp mỡ, hành tím, tiêu xanh, ớt, nước mắm, đường, muối, bột ngọt và nước màu đường vào trộn đều."
+      },
+      {
+        "title": "Kho cá",
+        "description": "Đổ nước dừa tươi vào nồi ngập xâm xấp mặt cá. Đun sôi lớn khoảng 5 phút cho thịt cá săn lại, sau đó hạ lửa nhỏ kho liu riu đến khi nước kho cạn sánh sệt."
+      },
+      {
+        "title": "Hoàn thiện món ăn",
+        "description": "Khi nước kho sánh lại bám đều quanh thân cá, rắc hành lá cắt nhỏ và thật nhiều tiêu xay lên trên rồi tắt bếp."
+      }
+    ],
+    "tips": [
+      "Kho bằng nước dừa tươi giúp nước kho ngọt thanh tự nhiên và thịt cá săn chắc, bóng đẹp hơn.",
+      "Không nên đảo cá nhiều trong lúc kho để tránh làm nát thân cá."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-01"
   }
 ]
