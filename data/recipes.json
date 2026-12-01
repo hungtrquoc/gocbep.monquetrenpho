@@ -6375,5 +6375,52 @@
     ],
     "published": true,
     "updatedAt": "2026-12-01"
+  },
+  {
+    "slug": "banh-khoai-lang-ngan-lop-nuong-noi-chien-khong-dau",
+    "videoId": "ySd_3nybGQU",
+    "title": "Bánh Khoai Lang Ngàn Lớp Nướng Nồi Chiên Không Dầu",
+    "excerpt": "Bánh khoai lang ngàn lớp mềm thơm, ngọt dịu tự nhiên từ khoai kết hợp cùng lớp sốt trứng sữa chua béo nhẹ. Món ăn vặt thơm ngon, lành mạnh và cực kỳ dễ làm tại nhà.",
+    "coverImage": "https://i.ytimg.com/vi/ySd_3nybGQU/hqdefault.jpg",
+    "category": "Bánh & Ăn vặt",
+    "keywords": [
+      "bánh khoai lang ngàn lớp",
+      "bánh khoai lang nướng",
+      "món ngon nồi chiên không dầu"
+    ],
+    "servings": "2-3 người ăn",
+    "prepTime": "15 phút",
+    "cookTime": "30 phút",
+    "ingredients": [
+      "2-3 củ khoai lang",
+      "2 quả trứng gà",
+      "1 hũ sữa chua (có đường hoặc không đường)",
+      "1 thìa canh bột bắp",
+      "1 ít mè đen rắc mặt"
+    ],
+    "steps": [
+      {
+        "title": "Sơ chế khoai lang",
+        "description": "Khoai lang rửa sạch, gọt bỏ vỏ rồi dùng dao bào bào dọc củ khoai thành từng lát mỏng dài."
+      },
+      {
+        "title": "Pha hỗn hợp trứng sữa",
+        "description": "Cho 2 quả trứng gà, 1 hũ sữa chua và 1 thìa canh bột bắp vào tô, dùng đũa khuấy đều đến khi hỗn hợp hòa quyện mịn màng."
+      },
+      {
+        "title": "Xếp bánh vào khay",
+        "description": "Xếp các lát khoai lang lần lượt đan xen vào khuôn giấy bạc thành từng lớp dày dặn."
+      },
+      {
+        "title": "Nướng bánh",
+        "description": "Rưới đều hỗn hợp trứng sữa chua lên mặt khoai, dàn phẳng rồi rắc thêm ít mè đen. Cho vào nồi chiên không dầu nướng ở nhiệt độ 180 độ C trong 30 phút đến khi mặt bánh chín vàng đều."
+      }
+    ],
+    "tips": [
+      "Bào khoai càng mỏng thì các lớp bánh càng dính kết chặt và nhanh chín mềm hơn.",
+      "Có thể kết hợp nhiều loại khoai lang vàng và tím để bánh có màu sắc bắt mắt."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-01"
   }
 ]
