@@ -6081,5 +6081,53 @@
     ],
     "published": true,
     "updatedAt": "2026-12-01"
+  },
+  {
+    "slug": "rau-muong-xao-top-mo-gion-ngon-dua-com",
+    "videoId": "aVgzmeUZWo4",
+    "title": "Rau Muống Xào Tóp Mỡ Giòn Ngon Đưa Cơm",
+    "excerpt": "Rau muống xào tóp mỡ xanh mướt, giòn ngọt hòa quyện cùng tóp mỡ béo bùi và tỏi phi thơm phức. Món xào giản dị nhưng cực kỳ bắt cơm cho mọi gia đình.",
+    "coverImage": "https://i.ytimg.com/vi/aVgzmeUZWo4/hqdefault.jpg",
+    "category": "Món chính",
+    "keywords": [
+      "cách làm rau muống xào tóp mỡ",
+      "rau muống xào tỏi tóp mỡ",
+      "món xào đưa cơm"
+    ],
+    "servings": "2-3 người ăn",
+    "prepTime": "10 phút",
+    "cookTime": "5 phút",
+    "ingredients": [
+      "300g rau muống (nhặt khúc vừa ăn, rửa sạch để ráo)",
+      "50g tóp mỡ chiên giòn",
+      "1 củ tỏi (bóc vỏ, đập dập)",
+      "1 quả ớt sừng (cắt lát xéo)",
+      "1 muỗng canh mỡ heo",
+      "Gia vị sốt: 1 muỗng cà phê đường, 1/2 muỗng cà phê hạt nêm, 1 muỗng canh xì dầu, 1 muỗng canh dầu hào, 1/2 muỗng cà phê tương ớt, 1/3 muỗng cà phê tiêu xay"
+    ],
+    "steps": [
+      {
+        "title": "Pha nước sốt và phi thơm tỏi",
+        "description": "Khuấy đều hỗn hợp gồm đường, hạt nêm, xì dầu, dầu hào, tương ớt và tiêu xay để làm sốt xào. Đun nóng mỡ heo trong chảo, cho tỏi đập dập vào phi đến khi ngả vàng thơm."
+      },
+      {
+        "title": "Xào tóp mỡ thấm vị",
+        "description": "Cho tóp mỡ vào chảo tỏi phi, rưới khoảng 1/3 lượng nước sốt vào rồi đảo đều trên lửa vừa để tóp mỡ ngấm gia vị thơm ngon."
+      },
+      {
+        "title": "Xào rau muống lửa lớn",
+        "description": "Bật lửa lớn nhất, trút toàn bộ rau muống vào đảo nhanh tay. Rưới nốt phần sốt còn lại và cho ớt sừng vào, đảo đều trong khoảng 10 giây cho rau vừa chín tới thì tắt bếp ngay."
+      },
+      {
+        "title": "Hoàn thành và thưởng thức",
+        "description": "Gắp rau muống xào ra đĩa, rải tóp mỡ và ớt sừng lên trên, dùng ngay khi còn nóng cùng cơm trắng."
+      }
+    ],
+    "tips": [
+      "Xào rau trên lửa to nhất và không xào quá lâu để rau giữ được màu xanh tươi và độ giòn ngọt.",
+      "Dùng mỡ heo để xào sẽ giúp món rau muống bóng đẹp và thơm ngậy chuẩn vị hơn."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-01"
   }
 ]
