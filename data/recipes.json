@@ -5544,5 +5544,61 @@
     ],
     "published": true,
     "updatedAt": "2026-12-01"
+  },
+  {
+    "slug": "com-tron-gao-lut-eat-clean-nhanh-gon",
+    "videoId": "F0gx10oFxpY",
+    "title": "Cơm Trộn Gạo Lứt Eat Clean Nhanh Gọn",
+    "excerpt": "Cơm trộn gạo lứt kết hợp thịt bò, trứng và rau củ tươi ngon, rưới đẫm sốt tương ớt đậm đà. Món ăn nhanh gọn, kiểm soát calo hiệu quả cho thực đơn hàng ngày.",
+    "coverImage": "https://i.ytimg.com/vi/F0gx10oFxpY/hqdefault.jpg",
+    "category": "Món chính",
+    "keywords": [
+      "cách làm cơm trộn gạo lứt",
+      "cơm trộn giảm cân",
+      "thực đơn eat clean",
+      "cơm bò trộn rau củ"
+    ],
+    "servings": "1 người ăn",
+    "prepTime": "10 phút",
+    "cookTime": "10 phút",
+    "ingredients": [
+      "80g cơm gạo lứt đen",
+      "80g thịt bò cắt mỏng",
+      "1 quả trứng gà",
+      "100g cải thìa",
+      "90g nấm hương tươi",
+      "60g cà rốt bào sợi",
+      "60g giá đỗ",
+      "Gia vị ướp bò: Tỏi băm, tiêu, hạt nêm, muối",
+      "Gia vị sốt: 1 thìa tương ớt Hàn Quốc, 1 thìa mật ong, 1.5 thìa dầu mè, 1 thìa mè rang, 1 thìa xì dầu"
+    ],
+    "steps": [
+      {
+        "title": "Sơ chế & Ướp thịt bò",
+        "description": "Ướp thịt bò với tỏi băm, hạt nêm, tiêu và chút muối. Rửa sạch các loại rau củ, nấm cắt lát, cà rốt bào sợi."
+      },
+      {
+        "title": "Chần rau củ",
+        "description": "Đun sôi nồi nước, lần lượt chần sơ giá đỗ, cà rốt và cải thìa cho vừa chín tới rồi vớt ra để ráo."
+      },
+      {
+        "title": "Nấu sốt trộn",
+        "description": "Khuấy đều tương ớt Hàn Quốc, mật ong, dầu mè, mè rang, xì dầu và xíu nước, cho lên chảo đun đến khi sốt hơi sệt lại."
+      },
+      {
+        "title": "Xào thịt bò & Nấm",
+        "description": "Phi thơm tỏi trên chảo, xào chín thịt bò rồi cho ra đĩa. Tiếp tục cho nấm hương vào xào chín."
+      },
+      {
+        "title": "Hoàn thiện món ăn",
+        "description": "Cho cơm gạo lứt vào tô, xếp đều rau củ, thịt bò, nấm và trứng ốp la lên trên. Rưới nước sốt rồi trộn đều thưởng thức."
+      }
+    ],
+    "tips": [
+      "Xào thịt bò trên lửa lớn đảo nhanh tay để thịt mềm và giữ được độ ngọt nước.",
+      "Không luộc rau củ quá lâu để giữ trọn độ giòn ngọt tự nhiên."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-01"
   }
 ]
