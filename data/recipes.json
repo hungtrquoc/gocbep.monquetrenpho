@@ -7142,5 +7142,53 @@
     ],
     "published": true,
     "updatedAt": "2026-12-01"
+  },
+  {
+    "slug": "banh-trung-thu-khoai-lang-yen-mach-tot-cho-suc-khoe",
+    "videoId": "ELXnARqV4kY",
+    "title": "Bánh Trung Thu Khoai Lang Yến Mạch Tốt Cho Sức Khỏe",
+    "excerpt": "Bánh trung thu khoai lang ba tầng màu sắc bắt mắt, mềm béo tự nhiên và không lo tăng cân. Món bánh ngọt lành, thanh nhẹ thích hợp cho cả gia đình cùng thưởng thức.",
+    "coverImage": "https://i.ytimg.com/vi/ELXnARqV4kY/hqdefault.jpg",
+    "category": "Bánh & Ăn vặt",
+    "keywords": [
+      "bánh trung thu khoai lang",
+      "bánh trung thu eat clean",
+      "cách làm bánh trung thu healthy"
+    ],
+    "servings": "1-2 người ăn",
+    "prepTime": "15 phút",
+    "cookTime": "25 phút",
+    "ingredients": [
+      "100g khoai lang vàng hấp chín",
+      "40g khoai lang tím hấp chín",
+      "10g yến mạch cán vỡ",
+      "1 quả trứng gà",
+      "40ml sữa tươi không đường",
+      "1 muỗng cà phê đường ăn kiêng"
+    ],
+    "steps": [
+      {
+        "title": "Làm đế bánh",
+        "description": "Nghiền nát khoai lang vàng cùng yến mạch và một chút nước ấm, sau đó ém chặt vào khuôn lót giấy nến tạo hình chén và nướng ở 180 độ trong 15 phút."
+      },
+      {
+        "title": "Làm nhân khoai tím",
+        "description": "Tán nhuyễn khoai lang tím đã hấp với 10ml sữa tươi không đường cho đến khi thu được hỗn hợp dẻo mịn."
+      },
+      {
+        "title": "Pha lớp mặt trứng",
+        "description": "Đánh tan 1 quả trứng gà cùng 30ml sữa tươi không đường và đường ăn kiêng, sau đó lọc qua rây cho thật mịn."
+      },
+      {
+        "title": "Hoàn thiện và nướng bánh",
+        "description": "Phết đều nhân khoai tím vào lòng đế bánh đã nướng sơ, đổ lớp trứng sữa lên trên cùng rồi nướng tiếp ở 180 độ trong 10 phút."
+      }
+    ],
+    "tips": [
+      "Nên lót giấy nến quanh khuôn để dễ lấy bánh ra mà không bị vỡ nát.",
+      "Lọc hỗn hợp trứng qua rây giúp bề mặt bánh bóng mịn và không bị rỗ sau khi nướng."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-01"
   }
 ]
