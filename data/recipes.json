@@ -5981,5 +5981,54 @@
     ],
     "published": true,
     "updatedAt": "2026-12-01"
+  },
+  {
+    "slug": "canh-xuong-khoai-so-nau-sau-rau-muong",
+    "videoId": "cLLxHAZpZMA",
+    "title": "Canh Xương Khoai Sọ Nấu Sấu Rau Muống",
+    "excerpt": "Canh xương khoai sọ nấu sấu kết hợp cùng rau muống mang lại vị chua thanh mát lành và khoai sọ bùi dẻo. Món canh chuẩn vị Bắc cực kỳ dễ nấu cho bữa cơm gia đình.",
+    "coverImage": "https://i.ytimg.com/vi/cLLxHAZpZMA/hqdefault.jpg",
+    "category": "Món nước",
+    "keywords": [
+      "canh khoai sọ",
+      "canh sấu sườn heo",
+      "canh sấu rau muống",
+      "món ngon mỗi ngày"
+    ],
+    "servings": "3-4 người ăn",
+    "prepTime": "15 phút",
+    "cookTime": "25 phút",
+    "ingredients": [
+      "400g sườn hoặc xương heo (đã ninh mềm)",
+      "300g khoai sọ (gọt vỏ, cắt miếng vừa ăn)",
+      "4-5 quả sấu xanh",
+      "1 bó nhỏ rau muống (nhặt khúc vừa ăn)",
+      "Hành tím băm, hành lá, mùi tàu (ngò gai)",
+      "Gia vị: hạt nêm, muối, nước mắm, tiêu"
+    ],
+    "steps": [
+      {
+        "title": "Xào và nấu mềm khoai sọ",
+        "description": "Phi thơm hành tím băm trong nồi, cho khoai sọ vào xào sơ cùng chút gia vị. Đổ nước dùng và thả quả sấu vào đun sôi cho đến khi khoai mềm bở."
+      },
+      {
+        "title": "Dầm sấu lấy vị chua",
+        "description": "Khi sấu đã chín mềm, vớt ra muôi dầm nhuyễn rồi khuấy đều vào nồi canh để tạo vị chua dịu tự nhiên."
+      },
+      {
+        "title": "Nấu sườn và nêm nếm",
+        "description": "Cho phần sườn heo đã hầm mềm vào nồi canh, đun sôi lại và nêm nếm gia vị cho vừa miệng."
+      },
+      {
+        "title": "Hoàn thiện món canh",
+        "description": "Thêm hành lá, mùi tàu xắt nhỏ và rau muống vào, đảo nhẹ rồi tắt bếp ngay để rau muống giữ được màu xanh và độ giòn."
+      }
+    ],
+    "tips": [
+      "Dầm sấu từ từ và nếm thử độ chua theo khẩu vị gia đình để tránh bị quá chua.",
+      "Nên cho rau muống vào sau cùng khi tắt bếp để rau không bị nhũn và đổi màu úa."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-01"
   }
 ]
