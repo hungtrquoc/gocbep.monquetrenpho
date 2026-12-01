@@ -5031,5 +5031,49 @@
     ],
     "published": true,
     "updatedAt": "2026-12-01"
+  },
+  {
+    "slug": "bun-gao-lut-tron-thit-luoc-mam-nem",
+    "videoId": "uN7e-pYd89I",
+    "title": "Bún Gạo Lứt Trộn Thịt Luộc Mắm Nêm",
+    "excerpt": "Tô bún gạo lứt trộn thịt luộc kết hợp cùng rau tươi và nước mắm nêm đậm vị, vừa thanh nhẹ vừa dinh dưỡng cho bữa ăn hàng ngày.",
+    "coverImage": "https://i.ytimg.com/vi/uN7e-pYd89I/hqdefault.jpg",
+    "category": "Món chính",
+    "keywords": [
+      "bún gạo lứt trộn",
+      "bún thịt luộc mắm nêm",
+      "món ngon giảm cân",
+      "eat clean đơn giản"
+    ],
+    "servings": "1 người ăn",
+    "prepTime": "15 phút",
+    "cookTime": "10 phút",
+    "ingredients": [
+      "50g bún gạo lứt khô",
+      "100g thịt nạc vai luộc",
+      "110g dưa chuột",
+      "70g rau xà lách và húng quế",
+      "30g mắm nêm đã pha tỏi ớt"
+    ],
+    "steps": [
+      {
+        "title": "Sơ chế nguyên liệu",
+        "description": "Bún gạo lứt luộc chín mềm, vớt ra xả nước nguội để ráo. Thịt nạc vai luộc chín thái lát mỏng. Dưa chuột thái miếng, rau xà lách rửa sạch cắt nhỏ."
+      },
+      {
+        "title": "Bày ra tô",
+        "description": "Cho bún gạo lứt vào tô, xếp thịt luộc, dưa chuột và rau thơm gọn gàng lên mặt bún."
+      },
+      {
+        "title": "Trộn và thưởng thức",
+        "description": "Rưới đều mắm nêm đã pha sẵn lên trên tô bún, dùng đũa trộn đều tất cả nguyên liệu và thưởng thức ngay."
+      }
+    ],
+    "tips": [
+      "Sau khi luộc bún gạo lứt, xả ngay qua nước lạnh để sợi bún tơi ngon, không bị dính chùm.",
+      "Pha mắm nêm kèm chút thơm băm nhuyễn và nước cốt chanh để vị dịu và thơm hơn."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-01"
   }
 ]
