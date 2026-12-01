@@ -4307,5 +4307,54 @@
     ],
     "published": true,
     "updatedAt": "2026-12-01"
+  },
+  {
+    "slug": "mi-udon-xao-bo-rau-cu-healthy",
+    "videoId": "sxnLclCeeVo",
+    "title": "Mì Udon Xào Bò Rau Củ Healthy",
+    "excerpt": "Mì Udon xào bò kết hợp cùng rau củ tươi giòn và nước sốt thơm ngon là lựa chọn tuyệt vời cho bữa ăn nhanh gọn, đủ chất mà lại cực kỳ ít calo.",
+    "coverImage": "https://i.ytimg.com/vi/sxnLclCeeVo/hqdefault.jpg",
+    "category": "Món chính",
+    "keywords": [
+      "cách làm mì udon xào bò",
+      "mì udon xào thịt bò",
+      "món ăn giảm cân healthy"
+    ],
+    "servings": "1-2 người ăn",
+    "prepTime": "10 phút",
+    "cookTime": "10 phút",
+    "ingredients": [
+      "100g mì Udon tươi",
+      "70g thịt bò cắt lát mỏng",
+      "50g súp lơ xanh",
+      "30g cà rốt cắt lát",
+      "30g ớt chuông (đỏ, vàng)",
+      "1 tép tỏi băm nhỏ",
+      "1 muỗng canh nước tương",
+      "1 muỗng cà phê hắc xì dầu",
+      "1 muỗng canh dầu hào",
+      "1 muỗng cà phê đường ăn kiêng",
+      "1 ít tiêu xay và mè rang"
+    ],
+    "steps": [
+      {
+        "title": "Sơ chế mì và rau củ",
+        "description": "Trụng mì Udon trong nước sôi cho sợi mì tơi ra rồi vớt ráo. Trụng sơ súp lơ, cà rốt và ớt chuông qua nước sôi để rau giữ màu tươi."
+      },
+      {
+        "title": "Xào thịt bò",
+        "description": "Xịt một chút dầu ăn vào chảo, phi thơm tỏi băm. Cho thịt bò vào xào sơ cùng một thìa sốt cho vừa chín tới rồi trút ra đĩa riêng."
+      },
+      {
+        "title": "Xào mì và hoàn thành",
+        "description": "Cho rau củ vào chảo đảo nhanh tay, thêm mì Udon, thịt bò và toàn bộ phần sốt pha sẵn vào. Đảo đều trên lửa lớn cho sốt áo đều sợi mì rồi tắt bếp, rắc thêm mè rang lên trên."
+      }
+    ],
+    "tips": [
+      "Xào thịt bò trên lửa lớn và nhanh tay để thịt mềm, không bị dai.",
+      "Có thể gia giảm lượng ớt chuông và súp lơ tùy theo sở thích."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-01"
   }
 ]
