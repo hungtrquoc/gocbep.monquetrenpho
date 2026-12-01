@@ -2736,5 +2736,53 @@
     ],
     "published": true,
     "updatedAt": "2026-12-01"
+  },
+  {
+    "slug": "bo-sot-vang-sot-sanh-thom-mem",
+    "videoId": "fseyJD24jgQ",
+    "title": "Bò Sốt Vang Sốt Sánh Thơm Mềm",
+    "excerpt": "Bò sốt vang thơm lừng mùi thảo mộc, thịt mềm béo hòa quyện nước sốt sánh mịn cực hợp ăn cùng bánh mì.",
+    "coverImage": "https://i.ytimg.com/vi/fseyJD24jgQ/hqdefault.jpg",
+    "category": "Món nước",
+    "keywords": [
+      "bò sốt vang",
+      "cách nấu bò sốt vang",
+      "bò hầm khoai tây"
+    ],
+    "servings": "3-4 người ăn",
+    "prepTime": "20 phút",
+    "cookTime": "40 phút",
+    "ingredients": [
+      "500g thịt bắp bò hoặc dẻ sườn bò",
+      "2 củ khoai tây",
+      "1 củ cà rốt",
+      "3 nhánh sả cây",
+      "1 gói gia vị sốt vang",
+      "Gia vị: dầu hào, hạt nêm, nước mắm, tiêu, bột ngũ vị hương, bột hành tỏi",
+      "2 thìa canh bột năng pha loãng"
+    ],
+    "steps": [
+      {
+        "title": "Sơ chế và ướp thịt",
+        "description": "Thịt bò rửa sạch, thái miếng vuông quân cờ. Ướp thịt với dầu hào, nước mắm, hạt nêm, tiêu, ngũ vị hương, bột tỏi hành và gói gia vị sốt vang trong 20 phút."
+      },
+      {
+        "title": "Chuẩn bị rau củ",
+        "description": "Khoai tây, cà rốt gọt vỏ, cắt miếng vừa ăn. Sả cây đập dập, cắt khúc."
+      },
+      {
+        "title": "Nấu bò sốt vang",
+        "description": "Phi thơm sả trong nồi, cho thịt bò vào xào săn. Đổ nước ngập mặt thịt và đun sôi, hạ nhỏ lửa hầm cho thịt chín mềm."
+      },
+      {
+        "title": "Hoàn thiện món ăn",
+        "description": "Cho khoai tây, cà rốt vào nấu chín tới. Rót từ từ bột năng pha loãng vào khuấy đều đến khi nước sánh lại, múc ra tô và thêm rau mùi."
+      }
+    ],
+    "tips": [
+      "Xào săn thịt bò trước khi cho nước hầm sẽ giúp miếng thịt giữ được độ ngọt tự nhiên."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-01"
   }
 ]
