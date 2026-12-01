@@ -5739,5 +5739,53 @@
     ],
     "published": true,
     "updatedAt": "2026-12-01"
+  },
+  {
+    "slug": "banh-uc-ga-khoai-tay-nuong-gion-rum",
+    "videoId": "-FSt10ibN3I",
+    "title": "Bánh Ức Gà Khoai Tây Nướng Giòn Rụm",
+    "excerpt": "Bánh ức gà khoai tây là món ăn nhẹ thơm ngon, kết hợp giữa thịt gà mềm ngọt và khoai tây bùi bùi giòn rụm. Cách làm siêu đơn giản với nồi chiên không dầu, cực kỳ thích hợp để đổi vị cho cả nhà.",
+    "coverImage": "https://i.ytimg.com/vi/-FSt10ibN3I/hqdefault.jpg",
+    "category": "Bánh & Ăn vặt",
+    "keywords": [
+      "bánh ức gà khoai tây",
+      "cách làm bánh ức gà",
+      "món ngon từ ức gà"
+    ],
+    "servings": "1-2 người ăn",
+    "prepTime": "15 phút",
+    "cookTime": "20 phút",
+    "ingredients": [
+      "125g ức gà, cắt hạt lựu",
+      "100g khoai tây, gọt vỏ cắt hạt lựu",
+      "2 thìa canh bột bắp",
+      "1 củ hành tím băm nhỏ",
+      "Gia vị: hạt nêm, tiêu xay, nước mắm, dầu ăn dạng xịt",
+      "Ăn kèm: tương ớt, sốt mayonnaise"
+    ],
+    "steps": [
+      {
+        "title": "Sơ chế và ướp nguyên liệu",
+        "description": "Cắt hạt lựu ức gà và khoai tây. Ướp ức gà với hành tím băm, chút tiêu, hạt nêm và nước mắm trong khoảng 10 phút."
+      },
+      {
+        "title": "Chần khoai và trộn bột",
+        "description": "Cho khoai tây vào nồi nước sôi chần sơ khoảng 1-2 phút rồi vớt ra. Trộn khoai tây với tô ức gà, thêm 2 thìa bột bắp đảo đều để tạo độ kết dính."
+      },
+      {
+        "title": "Nướng bánh",
+        "description": "Thoa nhẹ lớp dầu vào khay, nặn hỗn hợp thành các miếng bánh tròn dẹt xếp vào khay và xịt nhẹ lớp dầu ăn lên bề mặt. Nướng trong nồi chiên không dầu ở 180 độ C đến khi bánh chín vàng đều hai mặt."
+      },
+      {
+        "title": "Thưởng thức",
+        "description": "Lấy bánh ra đĩa, thưởng thức nóng cùng tương ớt và sốt mayonnaise."
+      }
+    ],
+    "tips": [
+      "Chần sơ khoai tây giúp khoai chín đều bên trong khi nướng mà không bị sống.",
+      "Lật mặt bánh giữa thời gian nướng để hai mặt vàng đều và giòn ngon hơn."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-01"
   }
 ]
