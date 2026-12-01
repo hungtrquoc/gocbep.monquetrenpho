@@ -5161,5 +5161,58 @@
     ],
     "published": true,
     "updatedAt": "2026-12-01"
+  },
+  {
+    "slug": "banh-xeo-yen-mach-gion-rum-lanh-manh",
+    "videoId": "GOo7X_mTCo8",
+    "title": "Bánh Xèo Yến Mạch Giòn Rụm Lành Mạnh",
+    "excerpt": "Bánh xèo yến mạch là phiên bản thanh đạm bất ngờ cho tín đồ ăn kiêng. Vỏ bánh vàng ươm giòn rụm kết hợp cùng nhân tôm ức gà ngọt thơm và rau sống tươi mát.",
+    "coverImage": "https://i.ytimg.com/vi/GOo7X_mTCo8/hqdefault.jpg",
+    "category": "Bánh & Ăn vặt",
+    "keywords": [
+      "cách làm bánh xèo yến mạch",
+      "bánh xèo eat clean",
+      "bánh xèo giảm cân"
+    ],
+    "servings": "2 người ăn",
+    "prepTime": "15 phút",
+    "cookTime": "20 phút",
+    "ingredients": [
+      "50g bột yến mạch",
+      "20g bột bắp",
+      "1/2 muỗng cà phê bột nghệ",
+      "150ml nước lọc (hoặc nước có ga)",
+      "100g ức gà cắt nhỏ",
+      "100g tôm tươi bóc vỏ",
+      "50g giá đỗ",
+      "Hành lá, hành tím băm",
+      "Gia vị: hạt nêm, tiêu, nước mắm, tỏi, ớt",
+      "Rau sống ăn kèm: xà lách, rau thơm, dưa leo",
+      "Bánh tráng cuốn"
+    ],
+    "steps": [
+      {
+        "title": "Pha bột bánh",
+        "description": "Cho bột yến mạch, bột bắp, bột nghệ vào tô. Rót nước từ từ và khuấy đều tay đến khi hỗn hợp sánh mịn, sau đó cho hành lá cắt nhỏ vào trộn đều."
+      },
+      {
+        "title": "Xào nhân tôm thịt",
+        "description": "Phi thơm hành tím trên chảo với ít dầu, cho ức gà và tôm vào đảo đều, nêm chút hạt nêm và tiêu cho vừa vị rồi trút ra đĩa."
+      },
+      {
+        "title": "Đổ bánh xèo",
+        "description": "Làm nóng chảo chống dính, quét lớp dầu mỏng rồi múc một vá bột tráng đều. Xếp nhân tôm gà và giá đỗ lên một nửa mặt bánh, đậy nắp khoảng 2-3 phút cho vỏ bánh chín giòn rồi gập đôi lại."
+      },
+      {
+        "title": "Hoàn thiện và thưởng thức",
+        "description": "Dùng bánh tráng cuốn bánh xèo cùng xà lách, rau thơm và dưa leo, chấm cùng nước mắm tỏi ớt chua ngọt."
+      }
+    ],
+    "tips": [
+      "Dùng nước có ga hoặc chút bia thay cho một phần nước lọc sẽ giúp vỏ bánh yến mạch giòn xốp hơn.",
+      "Nên dùng chảo chống dính tốt và chỉ cần xịt một lớp dầu ăn mỏng để bánh chuẩn độ healthy."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-01"
   }
 ]
