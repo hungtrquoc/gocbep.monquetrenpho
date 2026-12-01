@@ -4505,5 +4505,52 @@
     ],
     "published": true,
     "updatedAt": "2026-12-01"
+  },
+  {
+    "slug": "mong-toi-xao-top-mo-gion-beo-doi-vi",
+    "videoId": "51Kw4lH_dAE",
+    "title": "Mồng Tơi Xào Tóp Mỡ Giòn Béo Đổi Vị",
+    "excerpt": "Mồng tơi xào tóp mỡ là món xào thanh mát kết hợp với tóp mỡ giòn rụm béo thơm, tạo nên hương vị cực kỳ bắt cơm cho bữa ăn gia đình.",
+    "coverImage": "https://i.ytimg.com/vi/51Kw4lH_dAE/hqdefault.jpg",
+    "category": "Món chính",
+    "keywords": [
+      "cách làm mồng tơi xào tóp mỡ",
+      "mồng tơi xào tỏi tóp mỡ",
+      "món xào ngon dễ làm"
+    ],
+    "servings": "2-3 người ăn",
+    "prepTime": "10 phút",
+    "cookTime": "5 phút",
+    "ingredients": [
+      "300g rau mồng tơi, nhặt rửa sạch",
+      "100g tóp mỡ chiên giòn",
+      "1 củ tỏi băm nhỏ",
+      "1 quả ớt sừng cắt lát",
+      "1 thìa canh xì dầu",
+      "1 thìa canh dầu hào",
+      "1/2 thìa cà phê đường",
+      "1/3 thìa cà phê bột ngọt",
+      "1 thìa canh tỏi phi sẵn"
+    ],
+    "steps": [
+      {
+        "title": "Nấu sốt và ngấm tóp mỡ",
+        "description": "Phi thơm tỏi băm trên chảo dầu, cho xì dầu, dầu hào, đường và bột ngọt vào đảo đều đến khi sôi. Sau đó cho tóp mỡ vào xào đều cho ngấm gia vị."
+      },
+      {
+        "title": "Xào rau mồng tơi",
+        "description": "Bật lửa lớn, cho rau mồng tơi vào chảo xào nhanh tay trong khoảng 2 phút đến khi rau vừa chín tới và giữ màu xanh."
+      },
+      {
+        "title": "Hoàn thành món ăn",
+        "description": "Thêm ớt cắt lát, đảo thêm vài giây rồi múc ra đĩa, rắc thêm tỏi phi giòn lên bề mặt và thưởng thức."
+      }
+    ],
+    "tips": [
+      "Nên xào rau mồng tơi trên lửa lớn và đảo nhanh tay để rau không bị nhũn hoặc ra nước quá nhiều.",
+      "Chọn tóp mỡ giòn mới rán để món ăn thơm ngon và dậy mùi hơn."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-01"
   }
 ]
