@@ -5498,5 +5498,51 @@
     ],
     "published": true,
     "updatedAt": "2026-12-01"
+  },
+  {
+    "slug": "canh-bau-nau-tom-thanh-mat",
+    "videoId": "7KBjRlH3XPo",
+    "title": "Canh Bầu Nấu Tôm Thanh Mát",
+    "excerpt": "Canh bầu nấu tôm với vị ngọt tự nhiên từ tôm tươi kết hợp sợi bầu giòn ngọt thanh mát. Món canh nhẹ nhàng, ít calo, rất thích hợp để giải nhiệt cơ thể trong những ngày nắng nóng.",
+    "coverImage": "https://i.ytimg.com/vi/7KBjRlH3XPo/hqdefault.jpg",
+    "category": "Món nước",
+    "keywords": [
+      "canh bầu nấu tôm",
+      "canh thanh nhiệt",
+      "canh giảm cân ít calo",
+      "món canh ngày hè"
+    ],
+    "servings": "1-2 người ăn",
+    "prepTime": "10 phút",
+    "cookTime": "10 phút",
+    "ingredients": [
+      "150g bầu gọt vỏ, nạo sợi dài",
+      "5 con tôm tươi bóc vỏ",
+      "50g tôm băm nhỏ",
+      "30g miến rong (hoặc rong biển)",
+      "1 củ hành tím băm nhỏ",
+      "Gia vị: hạt nêm, nước mắm, tiêu xay",
+      "Hành lá, ngò rí cắt nhỏ"
+    ],
+    "steps": [
+      {
+        "title": "Xào tôm",
+        "description": "Bắc nồi lên bếp, phi thơm hành tím với chút dầu ăn rồi cho tôm băm và tôm nguyên con vào xào săn."
+      },
+      {
+        "title": "Nấu canh và nêm vị",
+        "description": "Đổ nước vừa ăn vào đun sôi, thả bầu nạo sợi vào rồi nêm gia vị hạt nêm, nước mắm cho vừa khẩu vị."
+      },
+      {
+        "title": "Hoàn thành món canh",
+        "description": "Thả tiếp miến rong vào nấu sôi lại khoảng 1 phút rồi tắt bếp. Múc ra tô, rắc thêm hành ngò, tiêu xay và thưởng thức."
+      }
+    ],
+    "tips": [
+      "Không nên nấu bầu quá lâu trên lửa lớn để tránh bị nhũn và mất màu xanh tự nhiên.",
+      "Băm nhỏ một phần tôm xào trước sẽ giúp nước dùng ngọt đậm đà hơn."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-01"
   }
 ]
