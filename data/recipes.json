@@ -7093,5 +7093,54 @@
     ],
     "published": true,
     "updatedAt": "2026-12-01"
+  },
+  {
+    "slug": "nem-vuong-banh-trang-nuong-gion-rum",
+    "videoId": "toTXCr575EU",
+    "title": "Nem Vuông Bánh Tráng Nướng Giòn Rụm",
+    "excerpt": "Nem vuông bánh tráng nướng bằng nồi chiên không dầu với lớp vỏ giòn tan, nhân ức gà béo bùi healthy. Công thức ăn vặt làm cực nhanh chỉ trong vài phút.",
+    "coverImage": "https://i.ytimg.com/vi/toTXCr575EU/hqdefault.jpg",
+    "category": "Bánh & Ăn vặt",
+    "keywords": [
+      "nem vuông bánh tráng",
+      "bánh tráng nướng nhân gà",
+      "món ăn vặt healthy",
+      "nem bánh tráng nồi chiên không dầu"
+    ],
+    "servings": "1-2 người ăn",
+    "prepTime": "10 phút",
+    "cookTime": "15 phút",
+    "ingredients": [
+      "6 cái bánh tráng",
+      "2 quả trứng gà luộc",
+      "70g ức gà luộc xé sợi",
+      "20g rau củ hỗn hợp (bắp, cà rốt, đậu que)",
+      "1 quả trứng gà tươi",
+      "1 thìa cà phê nước tương",
+      "1 thìa cà phê tương ớt",
+      "1/4 thìa cà phê muối",
+      "1/4 thìa cà phê tiêu xay",
+      "1 thìa cà phê mè trắng"
+    ],
+    "steps": [
+      {
+        "title": "Trộn nhân nem",
+        "description": "Cho 2 quả trứng gà luộc vào đĩa dằm nhuyễn, nêm nước tương, tương ớt, muối và tiêu. Tiếp tục cho ức gà xé sợi và rau củ hỗn hợp vào trộn thật đều."
+      },
+      {
+        "title": "Cuốn nem vuông",
+        "description": "Đập 1 quả trứng gà tươi ra đĩa sâu lòng đánh tan. Nhúng bánh tráng vào trứng cho mềm đều rồi trải ra thớt. Múc nhân vào giữa rồi nhanh tay gấp các mép lại thành hình vuông vắn, rắc mè trắng lên trên mặt."
+      },
+      {
+        "title": "Nướng nem",
+        "description": "Lót giấy nến vào nồi chiên không dầu, xếp các miếng nem vuông vào nướng ở 180 độ C trong khoảng 15 phút cho đến khi vỏ bánh vàng ươm và giòn rụm."
+      }
+    ],
+    "tips": [
+      "Nhúng bánh tráng qua trứng gà tươi giúp vỏ ngoài khi nướng giòn rụm và có màu vàng óng rất hấp dẫn.",
+      "Thao tác gấp bánh tráng cần nhanh tay vì bánh sau khi ngấm trứng sẽ rất nhanh mềm nhũn."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-01"
   }
 ]
