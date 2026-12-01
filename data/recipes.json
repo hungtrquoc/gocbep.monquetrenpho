@@ -5879,5 +5879,57 @@
     ],
     "published": true,
     "updatedAt": "2026-12-01"
+  },
+  {
+    "slug": "goi-bo-ca-phao-gion-tan-chua-ngot",
+    "videoId": "hvgnZ3tr2eg",
+    "title": "Gỏi Bò Cà Pháo Giòn Tan Chua Ngọt",
+    "excerpt": "Gỏi bò cà pháo là sự kết hợp độc đáo giữa thịt bò mềm ngọt và cà pháo giòn sần sật thấm đẫm sốt chua cay mặn ngọt. Món ăn thanh mát, làm siêu nhanh giúp bữa cơm gia đình thêm phần lạ miệng.",
+    "coverImage": "https://i.ytimg.com/vi/hvgnZ3tr2eg/hqdefault.jpg",
+    "category": "Gỏi & Nộm",
+    "keywords": [
+      "cách làm gỏi bò cà pháo",
+      "nộm bò cà pháo",
+      "món ngon từ thịt bò",
+      "gỏi bò"
+    ],
+    "servings": "2-3 người ăn",
+    "prepTime": "10 phút",
+    "cookTime": "5 phút",
+    "ingredients": [
+      "200g thịt bò (thái lát mỏng)",
+      "300g cà pháo tươi",
+      "1 nắm rau thơm (húng lủi, kinh giới)",
+      "1 củ tỏi, 1 nhánh gừng nhỏ, 2 quả ớt",
+      "1.5 quả chanh tươi",
+      "3 thìa canh nước mắm",
+      "3 thìa canh đường",
+      "1 thìa canh vừng rang vàng",
+      "Gia vị: hạt nêm, tiêu xay, dầu ăn"
+    ],
+    "steps": [
+      {
+        "title": "Sơ chế cà pháo",
+        "description": "Cà pháo cắt bỏ cuống, thái lát mỏng vừa ăn rồi thả ngay vào chậu nước có pha muối loãng và nước cốt chanh để cà không bị thâm và giữ độ giòn. Ngâm khoảng 15 phút rồi vớt ra rửa sạch, để ráo."
+      },
+      {
+        "title": "Ướp và xào thịt bò",
+        "description": "Thịt bò ướp cùng tỏi băm, gừng băm, 1 thìa cà phê hạt nêm và chút tiêu trong 10 phút. Phi thơm tỏi với chút dầu ăn, cho thịt bò vào xào nhanh trên lửa lớn vừa chín tới thì tắt bếp ngay để thịt giữ độ mềm mọng."
+      },
+      {
+        "title": "Pha nước sốt trộn gỏi",
+        "description": "Khuấy đều 3 thìa canh nước mắm, 3 thìa canh đường, nước cốt 1.5 quả chanh cho tan hết, sau đó thêm tỏi băm và ớt băm vào."
+      },
+      {
+        "title": "Trộn gỏi và hoàn thành",
+        "description": "Cho cà pháo vào tô lớn, rưới một nửa nước sốt vào trộn đều cho ngấm. Tiếp tục cho thịt bò đã xào, rau thơm cắt nhỏ và phần nước sốt còn lại vào trộn đều tay. Bày ra đĩa và rắc vừng rang lên trên."
+      }
+    ],
+    "tips": [
+      "Xào thịt bò trên lửa lớn thật nhanh, không xào kỹ sẽ làm thịt bị dai và khô.",
+      "Nên trộn cà pháo với nước sốt trước khoảng 5 phút để cà ngấm trọn vị chua ngọt đậm đà."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-01"
   }
 ]
