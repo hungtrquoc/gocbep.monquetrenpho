@@ -7048,5 +7048,50 @@
     ],
     "published": true,
     "updatedAt": "2026-12-01"
+  },
+  {
+    "slug": "cha-ga-cuon-la-lot-nuong-thom-lanh",
+    "videoId": "cQhuzQkRWDI",
+    "title": "Chả Gà Cuốn Lá Lốt Nướng Thơm Lành",
+    "excerpt": "Chả gà cuốn lá lốt thơm lừng, nhân ngọt mềm từ ức gà kết hợp rau củ tươi ngon. Món ăn vừa dễ làm lại thanh nhẹ, cực kỳ thích hợp cho thực đơn hằng ngày.",
+    "coverImage": "https://i.ytimg.com/vi/cQhuzQkRWDI/hqdefault.jpg",
+    "category": "Món chính",
+    "keywords": [
+      "chả gà cuốn lá lốt",
+      "cách làm chả ức gà",
+      "món ngon nồi chiên không dầu"
+    ],
+    "servings": "2-3 người ăn",
+    "prepTime": "15 phút",
+    "cookTime": "15 phút",
+    "ingredients": [
+      "300g ức gà xay nhuyễn",
+      "1 bó lá lốt tươi",
+      "30g mộc nhĩ ngâm nở băm nhỏ",
+      "1/2 củ cà rốt bào sợi",
+      "30g hạt bắp ngọt",
+      "1 quả trứng gà",
+      "Hành lá băm nhỏ",
+      "Gia vị: hạt nêm, tiêu xay"
+    ],
+    "steps": [
+      {
+        "title": "Trộn nhân chả",
+        "description": "Cho ức gà xay vào tô cùng mộc nhĩ, cà rốt, bắp ngọt, hành lá, đập thêm 1 quả trứng gà và nêm chút hạt nêm, tiêu xay rồi trộn thật đều."
+      },
+      {
+        "title": "Cuốn chả lá lốt",
+        "description": "Trải từng chiếc lá lốt ra thớt, múc một lượng nhân vừa phải đặt vào giữa rồi cuộn tròn chặt tay."
+      },
+      {
+        "title": "Nướng chả",
+        "description": "Xếp các cuốn chả vào khay của nồi chiên không dầu, nướng ở nhiệt độ 160-180 độ C trong khoảng 15 phút cho chả chín đều và dậy mùi thơm."
+      }
+    ],
+    "tips": [
+      "Dùng mặt gân lá lốt hướng vào trong khi cuốn để khi nướng xong cuốn chả có màu xanh bóng đẹp mắt."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-01"
   }
 ]
