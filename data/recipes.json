@@ -2535,5 +2535,50 @@
     ],
     "published": true,
     "updatedAt": "2026-12-01"
+  },
+  {
+    "slug": "oc-xao-me-chua-ngot-dam-vi",
+    "videoId": "kBVuT3Dm-DY",
+    "title": "Ốc Xào Me Chua Ngọt Đậm Vị",
+    "excerpt": "Ốc xào me với vị chua ngọt hài hòa, thịt ốc giòn sần sật quyện đẫm nước sốt me sánh mịn thơm lừng mùi sả gừng.",
+    "coverImage": "https://i.ytimg.com/vi/kBVuT3Dm-DY/hqdefault.jpg",
+    "category": "Bánh & Ăn vặt",
+    "keywords": [
+      "cách làm ốc xào me",
+      "ốc xào me chua ngọt",
+      "món ăn vặt từ ốc"
+    ],
+    "servings": "2-3 người ăn",
+    "prepTime": "30 phút",
+    "cookTime": "15 phút",
+    "ingredients": [
+      "1kg ốc nhồi (hoặc ốc mít)",
+      "100g me chín",
+      "25g cùi dừa tươi",
+      "3 nhánh sả",
+      "1 củ gừng nhỏ",
+      "3 tép tỏi, 2 củ hành tím, 2 quả ớt",
+      "Gia vị: Nước mắm, đường, tương ớt, dầu ăn"
+    ],
+    "steps": [
+      {
+        "title": "Sơ chế và luộc sơ ốc",
+        "description": "Ngâm ốc với nước pha muối và ớt cắt lát trong 3-4 tiếng cho sạch cát, rửa lại nhiều lần. Đun sôi nước với gừng và sả đập dập, cho ốc vào luộc sơ 2 phút rồi vớt ra ngâm nước lạnh."
+      },
+      {
+        "title": "Chuẩn bị nguyên liệu phụ",
+        "description": "Cùi dừa thái sợi nhỏ. Gừng thái sợi, sả thái lát mỏng, hành tỏi băm nhỏ, ớt băm nhuyễn. Dầm me với nước ấm rồi lọc lấy nước cốt."
+      },
+      {
+        "title": "Xào ốc với sốt me",
+        "description": "Phi thơm hành, tỏi, sả trong chảo dầu nóng, đổ nước cốt me vào cùng đường, nước mắm, tương ớt đun sôi. Cho ốc vào đảo đều đến khi nước sốt sệt lại, bám đều quanh vỏ ốc thì tắt bếp."
+      }
+    ],
+    "tips": [
+      "Sau khi luộc sơ, ngâm ốc ngay vào nước đá lạnh để giữ được độ giòn ngon tự nhiên.",
+      "Điều chỉnh lượng đường và ớt tùy theo khẩu vị chua ngọt của gia đình."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-01"
   }
 ]
