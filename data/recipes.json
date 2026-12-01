@@ -3474,5 +3474,56 @@
     ],
     "published": true,
     "updatedAt": "2026-12-01"
+  },
+  {
+    "slug": "bo-luc-lac-tieu-xanh-mem-mong-dam-vi",
+    "videoId": "BmKVhIS6ye4",
+    "title": "Bò Lúc Lắc Tiêu Xanh Mềm Mọng Đậm Vị",
+    "excerpt": "Món bò lúc lắc tiêu xanh thơm lừng với thịt bò mềm ngọt ngấm đều nước sốt sóng sánh cay nhẹ. Cách chế biến nhanh gọn giúp thịt giữ trọn độ mọng nước cực kỳ đưa cơm.",
+    "coverImage": "https://i.ytimg.com/vi/BmKVhIS6ye4/hqdefault.jpg",
+    "category": "Món chính",
+    "keywords": [
+      "cách làm bò lúc lắc",
+      "bò xào tiêu xanh",
+      "bò lúc lắc mềm ngon"
+    ],
+    "servings": "3-4 người ăn",
+    "prepTime": "15 phút",
+    "cookTime": "10 phút",
+    "ingredients": [
+      "400g thịt thăn bò, thái khối vuông con cờ",
+      "5-6 nhánh tiêu xanh",
+      "1 củ hành tây, cắt múi cau",
+      "1 quả ớt sừng, cắt lát",
+      "1 củ tỏi (nửa băm nhỏ, nửa bóc tép nguyên)",
+      "1 muỗng cà phê hạt nêm",
+      "2 muỗng canh dầu hào",
+      "1 muỗng canh nước tương",
+      "1 muỗng canh tương ớt",
+      "1 muỗng canh đường",
+      "1 muỗng cà phê tiêu xay",
+      "1 muỗng cà phê bột năng",
+      "Dầu ăn để chiên xào"
+    ],
+    "steps": [
+      {
+        "title": "Sơ chế và ướp thịt bò",
+        "description": "Thịt bò rửa sạch, thấm khô rồi thái miếng vuông con cờ. Ướp thịt với 1 muỗng cà phê hạt nêm, 1 muỗng canh dầu hào, 1 muỗng cà phê tiêu, tỏi băm và 1 muỗng cà phê bột năng trong khoảng 15 phút."
+      },
+      {
+        "title": "Chiên tỏi và chao thịt bò",
+        "description": "Đun nóng dầu ăn, cho các tép tỏi nguyên vào chiên vàng xém cạnh rồi vớt ra. Tiếp tục đun dầu thật sôi, cho thịt bò vào chao nhanh khoảng 20 giây rồi vớt ra ngay để ráo dầu."
+      },
+      {
+        "title": "Pha sốt và xào hoàn thiện",
+        "description": "Pha hỗn hợp sốt gồm 3 muỗng canh nước lọc, 1 muỗng canh dầu hào, 1 muỗng canh nước tương, 1 muỗng canh tương ớt, 1 muỗng canh đường và nửa muỗng tiêu. Đổ sốt vào chảo đun sôi lăn tăn, cho hành tây, ớt sừng và thịt bò cùng tiêu xanh, tỏi chiên vào đảo đều tay trên lửa lớn khoảng 1 phút rồi tắt bếp."
+      }
+    ],
+    "tips": [
+      "Trộn một chút bột năng vào thịt bò khi ướp giúp giữ nước ngọt, thịt xào xong rất mềm và không bị khô.",
+      "Chỉ chao thịt bò trong dầu sôi tầm 20 giây và xào thật nhanh trên lửa lớn để bò chín tới, giữ được độ mềm mọng."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-01"
   }
 ]
