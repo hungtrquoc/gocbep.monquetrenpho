@@ -7190,5 +7190,56 @@
     ],
     "published": true,
     "updatedAt": "2026-12-01"
+  },
+  {
+    "slug": "banh-yen-mach-pho-mai-cha-bong-noi-chien-khong-dau",
+    "videoId": "2MZ2JL2dllE",
+    "title": "Bánh Yến Mạch Phô Mai Chà Bông Nồi Chiên Không Dầu",
+    "excerpt": "Bánh Yến Mạch Phô Mai Chà Bông là lựa chọn tuyệt vời cho bữa sáng đủ chất, ít calo mà vẫn thơm béo ngậy vị phô mai. Bánh làm cực nhanh bằng nồi chiên không dầu, vỏ ngoài thơm nhẹ, cốt bánh ẩm xốp mềm mại.",
+    "coverImage": "https://i.ytimg.com/vi/2MZ2JL2dllE/hqdefault.jpg",
+    "category": "Bánh & Ăn vặt",
+    "keywords": [
+      "bánh yến mạch",
+      "bánh yến mạch phô mai chà bông",
+      "bánh eat clean",
+      "món ngon nồi chiên không dầu"
+    ],
+    "servings": "1-2 người ăn",
+    "prepTime": "10 phút",
+    "cookTime": "15 phút",
+    "ingredients": [
+      "100g bột yến mạch",
+      "2g bột nở",
+      "2 quả trứng gà",
+      "120ml sữa tươi không đường",
+      "2 miếng phô mai tam giác (hoặc phô mai lát)",
+      "5g chà bông gà cay",
+      "1 nhánh hành lá xắt nhỏ",
+      "1 ít bơ quét khuôn"
+    ],
+    "steps": [
+      {
+        "title": "Pha bột bánh",
+        "description": "Cho 100g bột yến mạch, 2g bột nở, 1 quả trứng gà và 120ml sữa tươi không đường vào tô, khuấy đều rồi để bột nghỉ khoảng 5 đến 10 phút."
+      },
+      {
+        "title": "Đổ khuôn và xếp nhân",
+        "description": "Quét một lớp bơ mỏng vào khuôn. Đổ 1/2 lượng bột vào trước, xếp phô mai và chà bông lên trên, sau đó đổ nốt phần bột còn lại phủ kín nhân."
+      },
+      {
+        "title": "Trang trí mặt bánh",
+        "description": "Đập thêm 1 quả trứng gà lên trên cùng, dùng thìa dàn đều lòng đỏ và rắc hành lá xắt nhỏ lên mặt bánh."
+      },
+      {
+        "title": "Nướng bánh",
+        "description": "Làm nóng nồi chiên không dầu, cho khuôn bánh vào nướng ở nhiệt độ 170 độ C trong 15 phút đến khi bánh chín vàng mặt."
+      }
+    ],
+    "tips": [
+      "Để bột nghỉ 5-10 phút giúp yến mạch hút đủ ẩm, cốt bánh sau khi nướng sẽ mềm xốp hơn.",
+      "Tùy loại nồi chiên không dầu, có thể dùng tăm xiên kiểm tra, nếu tăm khô ráo là bánh đã chín hoàn toàn."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-01"
   }
 ]
