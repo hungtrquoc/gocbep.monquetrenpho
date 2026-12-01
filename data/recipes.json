@@ -6845,5 +6845,57 @@
     ],
     "published": true,
     "updatedAt": "2026-12-01"
+  },
+  {
+    "slug": "ca-ri-ga-sanh-min-thom-lung",
+    "videoId": "nj8anDqIHGY",
+    "title": "Cà Ri Gà Sánh Mịn Thơm Lừng",
+    "excerpt": "Cà ri gà thơm phức với từng miếng thịt mềm ngấm vị, khoai bùi bùi và nước xốt sánh mịn kích thích vị giác. Món ngon dễ làm rất thích hợp để đổi vị cho cả gia đình.",
+    "coverImage": "https://i.ytimg.com/vi/nj8anDqIHGY/hqdefault.jpg",
+    "category": "Món chính",
+    "keywords": [
+      "cách nấu cà ri gà",
+      "cà ri gà",
+      "món ngon từ thịt gà",
+      "cà ri gà đơn giản"
+    ],
+    "servings": "3-4 người ăn",
+    "prepTime": "20 phút",
+    "cookTime": "30 phút",
+    "ingredients": [
+      "500g thịt gà (chặt miếng vừa ăn)",
+      "2 củ khoai tây (cắt miếng vừa)",
+      "1 củ cà rốt (tỉa hoa cắt lát dày)",
+      "1 gói bột cà ri",
+      "2 cây sả băm nhỏ",
+      "1 củ hành khô và tỏi băm nhỏ",
+      "1 thìa canh bột năng",
+      "Hành lá, ngò rí thái nhỏ",
+      "Gia vị: hạt nêm, đường, muối, bột canh, dầu ăn"
+    ],
+    "steps": [
+      {
+        "title": "Ướp thịt gà",
+        "description": "Cho thịt gà vào tô cùng hành, tỏi, sả băm, gói bột cà ri và các loại gia vị cơ bản. Trộn đều rồi để khoảng 30 phút cho thịt thấm đều gia vị."
+      },
+      {
+        "title": "Xào săn và nấu nước dùng",
+        "description": "Phi thơm hành và sả trong nồi, trút thịt gà đã ướp vào đảo săn. Đổ nước xâm xấp mặt thịt, đậy nắp và đun sôi."
+      },
+      {
+        "title": "Nấu khoai và tạo độ sánh",
+        "description": "Khi gà bắt đầu mềm, cho khoai tây và cà rốt vào nấu chín tới. Hòa tan một ít bột năng với nước lọc rồi từ từ rót vào nồi, khuấy nhẹ tay để tạo độ sánh sệt vừa ý."
+      },
+      {
+        "title": "Hoàn thành và thưởng thức",
+        "description": "Rắc hành lá, ngò rí cắt nhỏ lên trên, tắt bếp và múc ra tô thưởng thức nóng cùng bánh mì, bún hoặc cơm trắng."
+      }
+    ],
+    "tips": [
+      "Ướp gà với sả băm và bột cà ri trước giúp thịt gà ngấm gia vị sâu và khử sạch mùi hôi hiệu quả.",
+      "Không nên cho khoai tây vào quá sớm để tránh khoai bị nát làm đục nước dùng."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-01"
   }
 ]
