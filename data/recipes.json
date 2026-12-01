@@ -4834,5 +4834,53 @@
     ],
     "published": true,
     "updatedAt": "2026-12-01"
+  },
+  {
+    "slug": "mi-udon-sot-kem-dau-hu-cay-ngon-healthy",
+    "videoId": "uP5pklqvq6s",
+    "title": "Mì Udon Sốt Kem Đậu Hũ Cay Ngon Healthy",
+    "excerpt": "Mì Udon Sốt Kem Đậu Hũ là sự kết hợp mới mẻ giữa sợi mì dai ngon, sốt kem đậu hũ sánh mịn thanh nhẹ cùng ức gà xào sa tế cay the. Món ăn nhanh gọn, đủ chất mà lại cực kỳ ít calo cho bữa ăn mỗi ngày.",
+    "coverImage": "https://i.ytimg.com/vi/uP5pklqvq6s/hqdefault.jpg",
+    "category": "Món chính",
+    "keywords": [
+      "mì udon sốt kem",
+      "mì udon sốt đậu hũ",
+      "cách làm mì udon eat clean",
+      "mì trộn ức gà sốt kem"
+    ],
+    "servings": "1 người ăn",
+    "prepTime": "10 phút",
+    "cookTime": "10 phút",
+    "ingredients": [
+      "100g mì udon tươi",
+      "100g đậu hũ non",
+      "100g ức gà băm nhuyễn",
+      "1/2 muỗng canh sốt mayonnaise",
+      "1 muỗng cà phê sa tế tôm",
+      "1 muỗng cà phê ớt bột",
+      "1 muỗng cà phê dầu hào",
+      "1/2 muỗng cà phê hạt nêm",
+      "Tỏi băm, xíu muối, dầu ăn"
+    ],
+    "steps": [
+      {
+        "title": "Làm sốt kem đậu hũ",
+        "description": "Hấp sơ đậu hũ non khoảng 2 phút. Cho đậu hũ vào cối cùng 1/2 muỗng mayonnaise, một chút xíu muối và một ít nước lọc rồi xay thật nhuyễn mịn thành hỗn hợp kem sánh đặc."
+      },
+      {
+        "title": "Xào ức gà cay",
+        "description": "Làm nóng chảo với chút dầu ăn, phi thơm tỏi băm. Cho ức gà xay vào xào săn, nêm hạt nêm, dầu hào, sa tế tôm và ớt bột, đảo đều tay cho ngấm vị và thịt chín hoàn toàn."
+      },
+      {
+        "title": "Trộn mì và hoàn thiện",
+        "description": "Trụng mì udon qua nước sôi 1-2 phút cho mềm rồi vớt ra tô. Múc ức gà xào cay lên mặt, sau đó rưới đều phần sốt kem đậu hũ lên trên, trộn đều và thưởng thức."
+      }
+    ],
+    "tips": [
+      "Hấp đậu hũ trước khi xay giúp khử mùi tanh đậu nành và giúp sốt giữ được kết cấu mịn màng, sánh đẹp.",
+      "Thêm sa tế tôm giúp cân bằng độ béo ngậy của sốt kem, tạo vị cay nhẹ cực kỳ kích thích vị giác."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-01"
   }
 ]
