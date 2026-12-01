@@ -5264,5 +5264,50 @@
     ],
     "published": true,
     "updatedAt": "2026-12-01"
+  },
+  {
+    "slug": "chao-yen-mach-thit-bo-nam-rom-nhanh-gon",
+    "videoId": "w2sbu7aLdNM",
+    "title": "Cháo Yến Mạch Thịt Bò Nấm Rơm Nhanh Gọn",
+    "excerpt": "Cháo yến mạch kết hợp cùng thịt bò băm ngọt mềm, nấm rơm giòn ngọt và trứng gà béo bùi. Món ăn nhẹ bụng, giàu dinh dưỡng và chế biến chỉ mất chưa đầy 15 phút.",
+    "coverImage": "https://i.ytimg.com/vi/w2sbu7aLdNM/hqdefault.jpg",
+    "category": "Món nước",
+    "keywords": [
+      "cách nấu cháo yến mạch",
+      "cháo yến mạch thịt bò",
+      "món ăn giảm cân dễ làm"
+    ],
+    "servings": "1 người ăn",
+    "prepTime": "10 phút",
+    "cookTime": "10 phút",
+    "ingredients": [
+      "25g yến mạch cán dẹt (ngâm nở)",
+      "50g thịt bò băm",
+      "80g nấm rơm tươi (bổ đôi)",
+      "1 quả trứng gà",
+      "1 củ hành tím băm nhỏ",
+      "Gia vị: Nước mắm, hạt nêm, tiêu xay",
+      "Hành lá cắt nhỏ"
+    ],
+    "steps": [
+      {
+        "title": "Sơ chế và xào nhân",
+        "description": "Phi thơm hành tím trong nồi với chút dầu ăn, cho thịt bò băm và nấm rơm vào xào chín. Nêm nếm một chút hạt nêm, bột ngọt, nước mắm cho ngấm vị rồi múc riêng ra đĩa."
+      },
+      {
+        "title": "Nấu cháo yến mạch",
+        "description": "Cho phần yến mạch đã ngâm nở cùng lượng nước vừa đủ vào nồi, đun sôi và khuấy đều tay trên lửa vừa đến khi yến mạch nở mềm và sánh đặc."
+      },
+      {
+        "title": "Hoàn thiện món ăn",
+        "description": "Trút phần thịt bò và nấm rơm vào nồi cháo đảo đều. Đập trực tiếp 1 quả trứng gà vào nồi, khuấy nhẹ cho trứng chín tới rồi tắt bếp. Múc ra tô và rắc thêm hành lá, tiêu xay thưởng thức."
+      }
+    ],
+    "tips": [
+      "Ngâm yến mạch trước với nước ấm khoảng 10-15 phút để cháo nhanh nhừ và tiết kiệm thời gian nấu.",
+      "Không nên đun trứng quá kỹ để giữ được độ mềm béo tự nhiên cho tô cháo."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-01"
   }
 ]
