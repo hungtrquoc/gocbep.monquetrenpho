@@ -5309,5 +5309,53 @@
     ],
     "published": true,
     "updatedAt": "2026-12-01"
+  },
+  {
+    "slug": "ca-loc-chien-sot-xi-dau-gion-tan",
+    "videoId": "3Vapc4J-hok",
+    "title": "Cá Lóc Chiên Sốt Xì Dầu Giòn Tan",
+    "excerpt": "Cá lóc chiên sốt xì dầu với lớp da giòn rụm, gừng chiên thơm nức hòa quyện cùng nước sốt mặn ngọt cực kỳ bắt vị.",
+    "coverImage": "https://i.ytimg.com/vi/3Vapc4J-hok/hqdefault.jpg",
+    "category": "Món chính",
+    "keywords": [
+      "cá lóc chiên xì dầu",
+      "cách làm cá lóc chiên sốt xì dầu",
+      "cá chiên giòn sốt xì dầu"
+    ],
+    "servings": "3-4 người ăn",
+    "prepTime": "15 phút",
+    "cookTime": "20 phút",
+    "ingredients": [
+      "1 con cá lóc (khoảng 800g - 1kg)",
+      "1 củ gừng tươi gọt vỏ, thái sợi mỏng",
+      "3 muỗng canh xì dầu (nước tương)",
+      "1 muỗng canh đường",
+      "1 muỗng canh tỏi phi vàng",
+      "Dầu ăn để chiên",
+      "Rau ngò rí trang trí"
+    ],
+    "steps": [
+      {
+        "title": "Sơ chế cá và gừng",
+        "description": "Cá lóc đánh vảy, làm sạch ruột, xát muối khử tanh rồi khứa vảy rồng hai bên thân. Gừng cạo vỏ, rửa sạch và thái sợi mỏng ráo nước."
+      },
+      {
+        "title": "Chiên cá giòn hai lần",
+        "description": "Đun nóng nhiều dầu, cho cá vào chiên ngập dầu trên lửa lớn đến khi săn lại thì vớt ra, sau đó thả vào chiên lần hai cho đến khi lớp da ngoài vàng giòn rụm đều hai mặt."
+      },
+      {
+        "title": "Chiên gừng",
+        "description": "Thả sợi gừng vào chảo dầu nóng, đảo nhanh tay đến khi gừng ngả màu vàng giòn đẹp mắt thì vớt ra để ráo dầu."
+      },
+      {
+        "title": "Hoàn thiện món ăn",
+        "description": "Gắp cá ra đĩa sâu lòng, rải gừng chiên lên trên thân cá, rưới đều nước sốt xì dầu tỏi phi xung quanh và trang trí thêm ngò rí tươi."
+      }
+    ],
+    "tips": [
+      "Kỹ thuật chiên cá hai lần lửa giúp lớp da giữ độ giòn tan lâu hơn mà không bị ngấm nhiều dầu."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-01"
   }
 ]
