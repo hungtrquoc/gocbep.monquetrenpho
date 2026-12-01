@@ -3367,5 +3367,55 @@
     ],
     "published": true,
     "updatedAt": "2026-12-01"
+  },
+  {
+    "slug": "vit-kho-gung-dam-vi-cay-nong-cho-ngay-se-lanh",
+    "videoId": "_OwiLAy-8wo",
+    "title": "Vịt Kho Gừng Đậm Vị Cay Nồng Cho Ngày Se Lạnh",
+    "excerpt": "Món vịt kho gừng với miếng thịt mềm béo quyện cùng sốt kho sánh đậm và gừng sợi cay thơm nồng ấm. Món ăn cực kỳ đưa cơm và hoàn hảo cho bữa cơm sum họp gia đình ngày mưa.",
+    "coverImage": "https://i.ytimg.com/vi/_OwiLAy-8wo/hqdefault.jpg",
+    "category": "Món chính",
+    "keywords": [
+      "vịt kho gừng",
+      "cách làm vịt kho gừng",
+      "món ngon từ vịt"
+    ],
+    "servings": "3-4 người ăn",
+    "prepTime": "15 phút",
+    "cookTime": "25 phút",
+    "ingredients": [
+      "600g thịt vịt, rửa sạch chặt miếng vừa ăn",
+      "1 củ gừng tươi, gọt vỏ thái sợi",
+      "3 củ hành tím, bóc vỏ băm nhỏ",
+      "2-3 quả ớt tươi",
+      "2 muỗng canh nước mắm",
+      "1 muỗng canh xì dầu",
+      "1 muỗng canh đường",
+      "1 muỗng cà phê hạt nêm",
+      "1 chén nước lọc"
+    ],
+    "steps": [
+      {
+        "title": "Xào săn thịt vịt",
+        "description": "Bắc chảo lên bếp, phi thơm hành tím với chút dầu ăn. Cho thịt vịt vào đảo đều tay trên lửa vừa đến khi thịt săn lại."
+      },
+      {
+        "title": "Nêm gia vị",
+        "description": "Thêm đường, hạt nêm, nước mắm và xì dầu vào đảo đều cho thịt ngấm đều gia vị."
+      },
+      {
+        "title": "Kho thịt với gừng",
+        "description": "Đổ nước lọc xâm xấp mặt thịt, rải đều gừng thái sợi và ớt tươi lên trên. Đậy nắp chảo và kho lửa nhỏ liu riu."
+      },
+      {
+        "title": "Hoàn thiện món ăn",
+        "description": "Kho đến khi nước sốt cạn dần và sánh keo lại quanh từng miếng vịt thì tắt bếp, múc ra đĩa ăn kèm cơm nóng."
+      }
+    ],
+    "tips": [
+      "Nên bóp thịt vịt với gừng giã nát và một chút rượu trắng trước khi nấu để khử sạch mùi hôi lông đặc trưng."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-01"
   }
 ]
