@@ -6897,5 +6897,59 @@
     ],
     "published": true,
     "updatedAt": "2026-12-01"
+  },
+  {
+    "slug": "cha-tom-rau-cu-ap-chao-thanh-ngot",
+    "videoId": "qeEPen8SJL0",
+    "title": "Chả Tôm Rau Củ Áp Chảo Thanh Ngọt",
+    "excerpt": "Chả tôm rau củ áp chảo kết hợp vị ngọt tự nhiên của tôm cùng bắp ngọt và nấm giòn sần sật, vừa ngon miệng vừa bổ dưỡng cho cả nhà.",
+    "coverImage": "https://i.ytimg.com/vi/qeEPen8SJL0/hqdefault.jpg",
+    "category": "Món chính",
+    "keywords": [
+      "cách làm chả tôm",
+      "chả tôm rau củ",
+      "món ngon từ tôm",
+      "chả tôm áp chảo"
+    ],
+    "servings": "2-3 người ăn",
+    "prepTime": "15 phút",
+    "cookTime": "10 phút",
+    "ingredients": [
+      "150g tôm tươi bóc vỏ",
+      "20g cà rốt xắt hạt lựu",
+      "10g bắp ngọt tách hạt",
+      "20g nấm đùi gà xắt hạt lựu",
+      "5g hành lá cắt nhỏ",
+      "1 quả trứng gà",
+      "5g bột bắp",
+      "1 thìa cà phê hạt nêm",
+      "1/2 thìa cà phê tiêu xay",
+      "Dầu ăn áp chảo",
+      "1 hộp sữa chua không đường và 1 thìa tương ớt (làm sốt)"
+    ],
+    "steps": [
+      {
+        "title": "Sơ chế và xay tôm",
+        "description": "Tôm rửa sạch, rút chỉ lưng rồi cho vào cối xay nhuyễn hoặc dùng dao băm nhỏ."
+      },
+      {
+        "title": "Trộn hỗn hợp chả",
+        "description": "Cho tôm xay vào tô cùng cà rốt, bắp ngọt, nấm đùi gà, hành lá, đập 1 quả trứng, thêm bột bắp, hạt nêm và tiêu rồi trộn đều cho quyện vào nhau."
+      },
+      {
+        "title": "Áp chảo chả tôm",
+        "description": "Làm nóng chảo với chút dầu ăn, múc từng thìa hỗn hợp tạo hình viên dẹt tròn, áp chảo với lửa vừa đến khi hai mặt chín vàng đều."
+      },
+      {
+        "title": "Pha sốt và thưởng thức",
+        "description": "Khuấy đều sữa chua với tương ớt làm nước sốt chấm chua ngọt nhẹ, chấm kèm miếng chả nóng hổi."
+      }
+    ],
+    "tips": [
+      "Không nên xay tôm quá nhuyễn nát như giò sống để khi ăn vẫn cảm nhận được độ dai ngọt tự nhiên của thịt tôm.",
+      "Rau củ cắt hạt lựu nhỏ giúp chả dễ kết dính và nhanh chín đều hơn khi áp chảo."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-01"
   }
 ]
