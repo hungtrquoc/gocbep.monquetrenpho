@@ -3816,5 +3816,56 @@
     ],
     "published": true,
     "updatedAt": "2026-12-01"
+  },
+  {
+    "slug": "ca-chep-om-dua-cai-nau-com-me-nhanh-gon",
+    "videoId": "9f7wZLNNb6k",
+    "title": "Cá Chép Om Dưa Cải Nấu Cơm Mẻ Nhanh Gọn",
+    "excerpt": "Cá chép om dưa chua thanh, thơm ngát mùi thì là và tóp mỡ béo ngậy. Công thức chế biến siêu nhanh gọn, dễ làm cho bữa ăn gia đình thêm hấp dẫn.",
+    "coverImage": "https://i.ytimg.com/vi/9f7wZLNNb6k/hqdefault.jpg",
+    "category": "Món nước",
+    "keywords": [
+      "cá chép om dưa",
+      "cách làm cá chép om dưa",
+      "cá om dưa cơm mẻ"
+    ],
+    "servings": "3-4 người ăn",
+    "prepTime": "15 phút",
+    "cookTime": "20 phút",
+    "ingredients": [
+      "1 con cá chép khoảng 1 - 1.2kg (làm sạch)",
+      "300g dưa cải chua",
+      "200g thịt ba chỉ",
+      "2 quả cà chua",
+      "1 củ hành tây nhỏ, 1/2 củ cà rốt",
+      "Hành lá, rau thì là, ớt tươi",
+      "3 muỗng canh cơm mẻ chua",
+      "1 muỗng cà phê bột nghệ",
+      "Gia vị: hạt nêm, nước mắm, muối"
+    ],
+    "steps": [
+      {
+        "title": "Sơ chế cá và rau củ",
+        "description": "Cá chép làm sạch, khứa nhẹ trên thân rồi rưới nước sôi đều hai mặt để khử tanh. Cà chua bổ múi cau, hành tây cắt mỏng, cà rốt bào sợi, hành lá và thì là cắt khúc."
+      },
+      {
+        "title": "Làm tóp mỡ",
+        "description": "Thịt ba chỉ thái miếng vừa ăn, cho lên chảo rán đến khi săn giòn và ra bớt mỡ thì vớt phần tóp mỡ ra để riêng."
+      },
+      {
+        "title": "Pha nước mẻ nghệ và xào dưa",
+        "description": "Hòa tan cơm mẻ cùng chút bột nghệ. Cho cà chua vào chảo mỡ xào chín mềm, thêm dưa chua vào đảo đều, nêm hạt nêm rồi trút chén nước mẻ vào đun sôi vài phút."
+      },
+      {
+        "title": "Om cá hoàn tất",
+        "description": "Đổ phần dưa và nước om vào nồi lẩu, đặt cá chép vào giữa, phủ đầy hành lá, thì là, cà rốt bào và tóp mỡ lên trên. Đậy nắp đun sôi liu riu cho cá chín đều và thưởng thức."
+      }
+    ],
+    "tips": [
+      "Dội nước sôi lên thân cá giúp loại bỏ chất nhớt và mùi tanh của cá đồng cực kỳ hiệu quả.",
+      "Nên cho nhiều thì là và hành lá ở bước cuối để nước om dậy mùi thơm đặc trưng."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-01"
   }
 ]
