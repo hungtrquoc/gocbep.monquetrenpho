@@ -2949,5 +2949,56 @@
     ],
     "published": true,
     "updatedAt": "2026-12-01"
+  },
+  {
+    "slug": "tom-kho-sot-chua-ngot-dam-vi-nhanh-gon",
+    "videoId": "6fyXLHv3jjI",
+    "title": "Tôm Khô Sốt Chua Ngọt Đậm Vị Nhanh Gọn",
+    "excerpt": "Tôm khô sốt chua ngọt là món ngon siêu tốc, giải pháp cứu cánh cho những ngày bận rộn. Từng con tôm dẻo bùi ngấm sốt me óng ả cực kỳ đưa cơm.",
+    "coverImage": "https://i.ytimg.com/vi/6fyXLHv3jjI/hqdefault.jpg",
+    "category": "Món chính",
+    "keywords": [
+      "cách làm tôm khô sốt chua ngọt",
+      "tôm khô rim chua ngọt",
+      "món ngon từ tôm khô"
+    ],
+    "servings": "2-3 người ăn",
+    "prepTime": "10 phút",
+    "cookTime": "10 phút",
+    "ingredients": [
+      "150g tôm khô, ngâm nước ấm cho mềm",
+      "2.5 muỗng canh nước mắm",
+      "1 muỗng canh đường",
+      "1 muỗng canh tương ớt",
+      "1 muỗng canh dầu hào",
+      "1 muỗng canh tương cà",
+      "1/2 muỗng cà phê bột ngọt",
+      "5 muỗng canh nước cốt me",
+      "3 muỗng canh nước lọc",
+      "Hành tím, ớt tươi, hành lá cắt nhỏ"
+    ],
+    "steps": [
+      {
+        "title": "Pha nước sốt",
+        "description": "Cho nước mắm, đường, tương ớt, dầu hào, tương cà, bột ngọt, cốt me và nước lọc vào chén, khuấy đều cho tan."
+      },
+      {
+        "title": "Xào tôm khô",
+        "description": "Phi thơm hành tím với chút dầu ăn, cho tôm khô và ớt cắt lát vào đảo săn thơm."
+      },
+      {
+        "title": "Rim sốt chua ngọt",
+        "description": "Đổ chén nước sốt vào chảo tôm, đun lửa vừa đến khi sốt keo lại và bám đều quanh tôm thì tắt bếp."
+      },
+      {
+        "title": "Hoàn thiện",
+        "description": "Múc tôm khô sốt chua ngọt ra đĩa, rắc hành lá cắt nhỏ lên trên và dùng nóng với cơm."
+      }
+    ],
+    "tips": [
+      "Nên chọn loại tôm khô đất ngọt thịt và ngâm nước ấm khoảng 10-15 phút để tôm mềm dai vừa phải."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-01"
   }
 ]
