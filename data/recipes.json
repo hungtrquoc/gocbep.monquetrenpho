@@ -6182,5 +6182,59 @@
     ],
     "published": true,
     "updatedAt": "2026-12-01"
+  },
+  {
+    "slug": "kimbap-bap-cai-trung-khong-tinh-bot",
+    "videoId": "p-6bUIekarc",
+    "title": "Kimbap Bắp Cải Trứng Không Tinh Bột",
+    "excerpt": "Kimbap bắp cải trứng là lựa chọn thanh đạm hoàn hảo cho bữa ăn nhẹ nhàng mà không lo dư thừa năng lượng. Vỏ trứng bắp cải mềm bùi ôm trọn nhân ức gà rau củ giòn ngọt cực kỳ bắt miệng.",
+    "coverImage": "https://i.ytimg.com/vi/p-6bUIekarc/hqdefault.jpg",
+    "category": "Bánh & Ăn vặt",
+    "keywords": [
+      "kimbap bắp cải",
+      "cách làm kimbap giảm cân",
+      "kimbap không cơm"
+    ],
+    "servings": "2 người ăn",
+    "prepTime": "15 phút",
+    "cookTime": "15 phút",
+    "ingredients": [
+      "150g bắp cải trắng bào sợi",
+      "3 quả trứng gà",
+      "120g ức gà fillet",
+      "50g giò lụa cắt sợi",
+      "1 củ cà rốt, 1 quả dưa leo cắt sợi",
+      "2 lá rong biển cuộn cơm",
+      "4 miếng bánh tráng dẻo",
+      "Gia vị: dầu hào, hạt nêm, tiêu xay, sốt mayonnaise, tương ớt"
+    ],
+    "steps": [
+      {
+        "title": "Sơ chế và ướp nguyên liệu",
+        "description": "Ức gà ướp cùng 1 thìa cà phê dầu hào, 1/2 thìa cà phê hạt nêm. Bắp cải bào sợi mỏng, trần nhanh qua nước sôi rồi vớt ra để ráo."
+      },
+      {
+        "title": "Làm vỏ trứng bắp cải",
+        "description": "Đánh tan 3 quả trứng gà cùng chút gia vị, đổ vào tô bắp cải trộn đều. Cho vào chảo chống dính áp chảo chín vàng đều hai mặt thành lớp mỏng."
+      },
+      {
+        "title": "Áp chảo nhân thịt và rau",
+        "description": "Áp chảo ức gà chín vàng hai mặt, thêm xíu nước đậy nắp để thịt mềm không bị khô, sau đó xé hoặc cắt sợi. Xào nhanh cà rốt trên chảo cho vừa chín tới."
+      },
+      {
+        "title": "Cuộn kimbap",
+        "description": "Trải bánh tráng đã thấm ẩm lên thớt, đặt lá rong biển lên trên. Cho lớp trứng bắp cải, xếp đều dưa leo, cà rốt, giò lụa và ức gà rồi cuộn chặt tay."
+      },
+      {
+        "title": "Hoàn thiện",
+        "description": "Thoa xíu dầu mè lên dao rồi cắt kimbap thành từng khoanh vừa ăn. Xếp ra đĩa, rắc thêm mè rang và thưởng thức cùng sốt tương ớt pha mayonnaise."
+      }
+    ],
+    "tips": [
+      "Lót thêm lớp bánh tráng dẻo dưới lá rong biển sẽ giúp kimbap giữ phom tròn đẹp và không bị rách khi cuộn.",
+      "Bắp cải nên vắt thật ráo nước sau khi trần để khi trộn trứng áp chảo không bị ra nước làm nhão vỏ."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-01"
   }
 ]
