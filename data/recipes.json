@@ -3867,5 +3867,49 @@
     ],
     "published": true,
     "updatedAt": "2026-12-01"
+  },
+  {
+    "slug": "chan-gio-ham-mang-kho-bang-noi-dien",
+    "videoId": "OsPyH1dNqUA",
+    "title": "Chân Giò Hầm Măng Khô Bằng Nồi Điện",
+    "excerpt": "Chân giò hầm măng khô thơm nức với lớp da heo mềm béo, măng giòn ngọt ngấm trọn vị nước dùng. Món canh hầm quen thuộc dễ nấu bằng nồi điện tiện lợi.",
+    "coverImage": "https://i.ytimg.com/vi/OsPyH1dNqUA/hqdefault.jpg",
+    "category": "Món nước",
+    "keywords": [
+      "chân giò hầm măng",
+      "măng khô hầm giò heo",
+      "cách hầm chân giò bằng nồi điện"
+    ],
+    "servings": "4-5 người ăn",
+    "prepTime": "30 phút",
+    "cookTime": "60 phút",
+    "ingredients": [
+      "800g chân giò heo, làm sạch và chặt khoanh",
+      "150g măng khô ngâm nở, luộc kỹ và xé sợi",
+      "1 củ hành tím băm",
+      "2 thìa canh nước mắm",
+      "1 thìa cà phê hạt nêm",
+      "1 thìa cà phê tiêu xay",
+      "Hành lá cắt nhỏ"
+    ],
+    "steps": [
+      {
+        "title": "Sơ chế nguyên liệu",
+        "description": "Chân giò heo chần qua nước sôi rồi rửa sạch. Măng khô ngâm mềm, luộc qua vài lần nước rồi xé sợi vừa ăn."
+      },
+      {
+        "title": "Hầm chân giò và măng",
+        "description": "Xếp chân giò và măng khô vào nồi điện, nêm nếm gia vị vừa ăn rồi chọn chế độ nấu canh/hầm trong khoảng 60 phút."
+      },
+      {
+        "title": "Hoàn thiện món ăn",
+        "description": "Múc chân giò và măng ra bát lớn, chan nước hầm nóng hổi lên trên và rắc thêm chút hành lá cắt nhỏ."
+      }
+    ],
+    "tips": [
+      "Nên luộc măng khô từ 2-3 lần nước để loại bỏ hoàn toàn vị chát và giúp măng mềm ngon hơn."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-01"
   }
 ]
