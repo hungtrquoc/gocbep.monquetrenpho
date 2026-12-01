@@ -3312,5 +3312,60 @@
     ],
     "published": true,
     "updatedAt": "2026-12-01"
+  },
+  {
+    "slug": "tai-heo-ngam-chua-ngot-gion-rum",
+    "videoId": "DciugWNUDDA",
+    "title": "Tai Heo Ngâm Chua Ngọt Giòn Rụm",
+    "excerpt": "Tai heo ngâm chua ngọt giòn sần sật kết hợp cùng rau củ thanh mát là món chống ngấy tuyệt vời cho bữa ăn gia đình. Cách làm đơn giản, tai heo trắng trong và thấm vị chua ngọt hài hòa.",
+    "coverImage": "https://i.ytimg.com/vi/DciugWNUDDA/hqdefault.jpg",
+    "category": "Món chính",
+    "keywords": [
+      "tai heo ngâm chua ngọt",
+      "cách làm tai heo ngâm giấm",
+      "món ngon ngày tết"
+    ],
+    "servings": "4-5 người ăn",
+    "prepTime": "30 phút",
+    "cookTime": "35 phút",
+    "ingredients": [
+      "2 cái tai heo tươi sạch",
+      "1 củ cà rốt",
+      "1 củ cải trắng",
+      "50g rau tiến vua khô",
+      "Tỏi, ớt xiêm, hành tím, sả, gừng",
+      "2 tô nước lọc",
+      "2 tô giấm gạo",
+      "1 kg đường cát",
+      "Muối hạt, chanh hoặc quất (tắc)"
+    ],
+    "steps": [
+      {
+        "title": "Sơ chế và luộc tai heo",
+        "description": "Chà xát tai heo với muối và nước cốt chanh/tắc, cạo rửa sạch. Luộc tai heo cùng sả cây, gừng và hành tím trong khoảng 30 phút cho chín tới. Vớt ra ngâm ngay vào âu nước đá lạnh."
+      },
+      {
+        "title": "Nấu nước giấm đường",
+        "description": "Hòa tan 2 tô nước, 2 tô giấm và 1kg đường trong nồi, đun sôi rồi tắt bếp, để thật nguội."
+      },
+      {
+        "title": "Sơ chế rau củ",
+        "description": "Rau tiến vua ngâm nở, cắt khúc. Cà rốt và củ cải cắt lát tỉa sợi, bóp với 1 muỗng canh muối trong 30 phút rồi rửa sạch lại, vắt ráo."
+      },
+      {
+        "title": "Làm sạch mỡ tai heo và phơi ráo",
+        "description": "Thái mỏng tai heo, bóp đều với nửa chén đường và 1 muỗng canh muối rồi rửa sạch 3-4 lần nước cho hết nhờn. Đem tai heo và rau củ phơi nắng nhẹ khoảng 1 tiếng cho ráo mặt."
+      },
+      {
+        "title": "Ngâm tai heo",
+        "description": "Trộn đều tai heo, rau củ, tỏi, hành tím và ớt. Xếp vào hũ thủy tinh sạch rồi rót ngập nước giấm đường đã nguội. Đậy kín nắp, sau 2-3 ngày là dùng được."
+      }
+    ],
+    "tips": [
+      "Bóp tai heo đã thái lát với đường và muối giúp khử sạch mỡ thừa, khi ngâm nước giấm không bị váng mỡ và tai trong giòn hơn.",
+      "Nước giấm đường bắt buộc phải để nguội hoàn toàn mới chan vào hũ để tránh làm hỏng và nổi bọt."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-01"
   }
 ]
