@@ -2192,5 +2192,54 @@
     ],
     "published": true,
     "updatedAt": "2026-12-01"
+  },
+  {
+    "slug": "canh-cua-rau-day-mong-toi-muop-huong",
+    "videoId": "Dc0cZO17aEI",
+    "title": "Canh Cua Rau Đay Mồng Tơi Mướp Hương",
+    "excerpt": "Món canh cua rau đay mồng tơi mướp ngọt mát với bí quyết đun lửa liu riu giúp thịt cua đóng mảng dày hấp dẫn. Món canh thanh nhiệt giải ngấy cực kỳ đưa cơm ngày nắng hè.",
+    "coverImage": "https://i.ytimg.com/vi/Dc0cZO17aEI/hqdefault.jpg",
+    "category": "Món nước",
+    "keywords": [
+      "canh cua rau đay",
+      "canh cua mồng tơi mướp",
+      "cách nấu canh cua đóng tảng"
+    ],
+    "servings": "3-4 người ăn",
+    "prepTime": "20 phút",
+    "cookTime": "15 phút",
+    "ingredients": [
+      "500g cua đồng xay sẵn kèm gạch",
+      "1 bó rau đay",
+      "1 bó rau mồng tơi",
+      "1 quả mướp hương vừa",
+      "2 củ hành khô băm nhỏ",
+      "1 thìa canh nước mắm truyền thống",
+      "Gia vị: hạt nêm, bột canh, mì chính, dầu ăn"
+    ],
+    "steps": [
+      {
+        "title": "Lọc nước cua",
+        "description": "Hòa thịt cua xay với nước lọc, bóp kỹ rồi gạn qua rây lọc từ 2-3 lần để lấy sạch phần thịt và loại bỏ vụn vỏ cua."
+      },
+      {
+        "title": "Sơ chế rau củ",
+        "description": "Rau đay và mồng tơi nhặt ngọn non, rửa sạch, thái nhỏ. Mướp nạo vỏ, rửa sạch và thái miếng chéo vừa ăn."
+      },
+      {
+        "title": "Chưng gạch cua",
+        "description": "Phi thơm hành khô băm với dầu ăn, trút gạch cua vào đảo đều ở lửa nhỏ, nêm thêm chút nước mắm cho thơm rồi múc ra bát riêng."
+      },
+      {
+        "title": "Nấu canh hoàn thành",
+        "description": "Khuấy nhẹ nước cua với chút bột canh rồi đun lửa vừa. Khi nổi váng thịt thì hạ nhỏ lửa, gạt nhẹ váng cua sang bên rồi cho gạch, rau và mướp vào nấu sôi bùng lại là hoàn tất."
+      }
+    ],
+    "tips": [
+      "Khuấy nhẹ nước cua theo một chiều trước khi đun giúp thịt cua dễ kết tảng nổi lên.",
+      "Không đun lửa lớn khi nước sôi trào để tránh làm vỡ vụn mảng thịt cua."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-01"
   }
 ]
