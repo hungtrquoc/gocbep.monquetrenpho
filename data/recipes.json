@@ -3767,5 +3767,54 @@
     ],
     "published": true,
     "updatedAt": "2026-12-01"
+  },
+  {
+    "slug": "canh-moc-nau-chua-thanh-mat-doi-vi",
+    "videoId": "W5kXuQG2jZs",
+    "title": "Canh Mọc Nấu Chua Thanh Mát Đổi Vị",
+    "excerpt": "Canh mọc nấu chua kết hợp vị ngọt giòn từ viên mọc mộc nhĩ cùng vị chua thanh dịu của sấu và dứa. Món canh hoàn hảo giúp bữa cơm ngày nắng thêm phần ngon miệng và dễ trôi cơm.",
+    "coverImage": "https://i.ytimg.com/vi/W5kXuQG2jZs/hqdefault.jpg",
+    "category": "Món nước",
+    "keywords": [
+      "canh mọc nấu chua",
+      "cách nấu canh chua mọc",
+      "canh chua sấu thịt băm"
+    ],
+    "servings": "3-4 người ăn",
+    "prepTime": "15 phút",
+    "cookTime": "15 phút",
+    "ingredients": [
+      "500g giò sống (hoặc thịt băm)",
+      "3 tai mộc nhĩ, 5 tai nấm hương khô",
+      "2 quả cà chua, 1/4 quả dứa",
+      "4-5 quả sấu tươi",
+      "100g đậu bắp, 100g giá đỗ",
+      "Hành khô, hành lá, mùi tàu",
+      "Gia vị: Nước mắm, bột nêm, hạt tiêu, dầu ăn"
+    ],
+    "steps": [
+      {
+        "title": "Sơ chế và làm mọc",
+        "description": "Mộc nhĩ, nấm hương ngâm nở mềm rồi băm nhỏ. Trộn đều cùng giò sống, hành khô băm, nước mắm, tiêu và dầu ăn rồi để thấm 10 phút."
+      },
+      {
+        "title": "Chuẩn bị rau củ",
+        "description": "Cà chua bổ múi cau, dứa cắt lát tam giác, đậu bắp cắt vát xéo, giá đỗ rửa sạch để ráo."
+      },
+      {
+        "title": "Nấu canh và thả mọc",
+        "description": "Phi thơm hành, xào cà chua và dứa cho mềm thơm rồi thêm nước cùng quả sấu vào đun sôi. Dùng thìa sắn từng viên mọc thả vào đun khoảng 8-10 phút cho mọc chín nổi lên."
+      },
+      {
+        "title": "Hoàn thiện món canh",
+        "description": "Cho đậu bắp và giá đỗ vào đun thêm 1-2 phút, dầm sấu lấy độ chua vừa ý, nêm nếm lại gia vị rồi rắc hành lá mùi tàu thái nhỏ và tắt bếp."
+      }
+    ],
+    "tips": [
+      "Dùng sấu tươi tạo vị chua thanh nhẹ và nước canh trong hơn so với dùng me hay giấm.",
+      "Quết giò sống thật kỹ với nấm hương sẽ giúp viên mọc giòn dai và thơm đậm đà."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-01"
   }
 ]
