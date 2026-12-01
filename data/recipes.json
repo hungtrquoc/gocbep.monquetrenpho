@@ -4930,5 +4930,56 @@
     ],
     "published": true,
     "updatedAt": "2026-12-01"
+  },
+  {
+    "slug": "goi-cuon-bun-gao-lut-thit-luoc-thanh-mat",
+    "videoId": "eJzbDdnsal0",
+    "title": "Gỏi Cuốn Bún Gạo Lứt Thịt Luộc Thanh Mát",
+    "excerpt": "Gỏi cuốn bún gạo lứt kết hợp thịt luộc, trứng rán và rau củ tươi mát chấm cùng mắm nêm thơm lừng. Món ăn thanh đạm, giàu dinh dưỡng và cực kỳ nhanh gọn cho bữa ăn nhẹ nhàng.",
+    "coverImage": "https://i.ytimg.com/vi/eJzbDdnsal0/hqdefault.jpg",
+    "category": "Gỏi & Nộm",
+    "keywords": [
+      "gỏi cuốn bún gạo lứt",
+      "cách làm gỏi cuốn eat clean",
+      "gỏi cuốn thịt luộc mắm nêm",
+      "thực đơn giảm cân heathy"
+    ],
+    "servings": "2 người ăn",
+    "prepTime": "10 phút",
+    "cookTime": "15 phút",
+    "ingredients": [
+      "150g thịt nạc heo (hoặc nạc thăn)",
+      "2 quả trứng gà",
+      "100g bún gạo lứt khô",
+      "1 củ dưa leo",
+      "100g xà lách và rau húng quế",
+      "1 xấp bánh tráng cuốn",
+      "1 chai mắm nêm pha sẵn kèm dứa",
+      "Gia vị: tiêu xay, muối"
+    ],
+    "steps": [
+      {
+        "title": "Luộc thịt và tráng trứng",
+        "description": "Luộc chín miếng thịt heo trong nước sôi có nêm chút muối, sau đó vớt ra để nguội thái lát mỏng. Đánh tan trứng với xíu tiêu rồi đem tráng mỏng trên chảo chống dính, cắt thành từng sợi vừa ăn."
+      },
+      {
+        "title": "Trụng bún và chuẩn bị rau",
+        "description": "Nấu sôi nước rồi cho bún gạo lứt vào trụng chín mềm trong khoảng 3-4 phút, vớt ra xả nước mát để ráo. Dưa leo rửa sạch, gọt vỏ rồi cắt thanh mỏng dài. Rau thơm và xà lách rửa sạch, để ráo."
+      },
+      {
+        "title": "Cuốn bánh tráng",
+        "description": "Làm ẩm bánh tráng nếu cần, xếp lần lượt xà lách, rau thơm, dưa leo, một ít bún gạo lứt, thịt luộc và trứng sợi lên trên, sau đó gấp mép và cuộn tròn thật chặt tay."
+      },
+      {
+        "title": "Thưởng thức",
+        "description": "Rót mắm nêm pha sẵn ra chén, chấm cuốn gỏi ngập sốt và thưởng thức ngay khi còn tươi ngon."
+      }
+    ],
+    "tips": [
+      "Sau khi luộc bún gạo lứt xong nên xả ngay qua nước lọc mát để sợi bún tơi xốp, không bị dính vào nhau khi cuốn.",
+      "Chọn mắm nêm loại pha sẵn có vị thơm ngọt dịu của dứa sẽ giúp cân bằng hương vị món cuốn cực kỳ ngon miệng."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-01"
   }
 ]
