@@ -5075,5 +5075,55 @@
     ],
     "published": true,
     "updatedAt": "2026-12-01"
+  },
+  {
+    "slug": "uc-ga-vien-bap-chien-gion-lanh-manh",
+    "videoId": "VPRS43zD7vw",
+    "title": "Ức Gà Viên Bắp Chiên Giòn Lành Mạnh",
+    "excerpt": "Ức gà viên bắp chiên bằng nồi chiên không dầu mang đến hương vị thơm lừng, vỏ ngoài vàng giòn mà bên trong vẫn mềm ngọt mọng nước.",
+    "coverImage": "https://i.ytimg.com/vi/VPRS43zD7vw/hqdefault.jpg",
+    "category": "Bánh & Ăn vặt",
+    "keywords": [
+      "ức gà viên chiên",
+      "ức gà nướng bắp",
+      "món ngon eat clean",
+      "nồi chiên không dầu"
+    ],
+    "servings": "2 người ăn",
+    "prepTime": "10 phút",
+    "cookTime": "20 phút",
+    "ingredients": [
+      "200g ức gà xay nhuyễn",
+      "100g bắp Mỹ (ngô ngọt) tách hạt",
+      "1 thìa cà phê hạt nêm",
+      "1/2 thìa cà phê tiêu xay",
+      "1 thìa cà phê đường la hán quả (hoặc đường ăn kiêng)",
+      "Dầu ăn dạng xịt",
+      "Tương ớt và dưa leo ăn kèm"
+    ],
+    "steps": [
+      {
+        "title": "Trộn nguyên liệu",
+        "description": "Cho ức gà xay vào tô cùng bắp ngọt, hạt nêm, tiêu xay và đường ăn kiêng, trộn đều cho hỗn hợp kết dính và ngấm gia vị."
+      },
+      {
+        "title": "Tạo hình và chuẩn bị nướng",
+        "description": "Lót khay giấy bạc, xịt một lớp dầu ăn mỏng. Dùng tay vo hỗn hợp thịt thành các viên tròn hơi dẹt rồi xếp đều lên khay."
+      },
+      {
+        "title": "Nướng chín bằng nồi chiên không dầu",
+        "description": "Cho vào nồi chiên không dầu nướng ở nhiệt độ 180 độ C trong 12 phút. Sau đó mở ra lật mặt viên gà và nướng tiếp 8 phút ở cùng nhiệt độ đến khi chín vàng."
+      },
+      {
+        "title": "Hoàn thiện và thưởng thức",
+        "description": "Gắp ức gà viên ra đĩa, dùng kèm dưa leo thái sợi và chấm tương ớt cay nhẹ."
+      }
+    ],
+    "tips": [
+      "Việc thêm hạt bắp ngọt giúp tạo độ ẩm tự nhiên, giúp ức gà không bị khô khi nướng nhiệt độ cao.",
+      "Nên xịt một lớp dầu ăn mỏng để bề mặt viên thịt lên màu vàng đẹp mắt hơn."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-01"
   }
 ]
