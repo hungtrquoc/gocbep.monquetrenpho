@@ -3630,5 +3630,55 @@
     ],
     "published": true,
     "updatedAt": "2026-12-01"
+  },
+  {
+    "slug": "bap-gio-u-muoi-hoa-tieu-gion-ngon-chuan-vi",
+    "videoId": "6ro60eOO9C8",
+    "title": "Bắp Giò Ủ Muối Hoa Tiêu Giòn Ngon Chuẩn Vị",
+    "excerpt": "Bắp giò ủ muối thảo mộc với lớp da vàng ươm bắt mắt, phần thịt chắc ngọt thơm lừng hương thảo mộc và giòn sần sật cực kỳ đưa miệng.",
+    "coverImage": "https://i.ytimg.com/vi/6ro60eOO9C8/hqdefault.jpg",
+    "category": "Món chính",
+    "keywords": [
+      "bắp giò ủ muối",
+      "cách làm bắp giò ủ muối",
+      "tai heo ủ muối",
+      "thịt ủ muối hoa tiêu"
+    ],
+    "servings": "4-5 người ăn",
+    "prepTime": "15 phút (ủ 6 tiếng)",
+    "cookTime": "45 phút",
+    "ingredients": [
+      "1kg bắp giò heo rút xương (cuộn tròn định hình bằng chỉ)",
+      "1 cái tai heo (khoảng 400g, làm sạch)",
+      "1 hũ gia vị ủ muối thảo mộc (330g)",
+      "4 lít nước lọc",
+      "Rau xà lách, rau thơm, dưa leo, cà rốt, xoài xanh",
+      "Bánh tráng cuốn mè đen",
+      "Sốt chấm ớt chua cay ngọt"
+    ],
+    "steps": [
+      {
+        "title": "Pha nước ngâm ủ",
+        "description": "Cho khoảng 4 lít nước lọc vào âu lớn, trút toàn bộ hũ gia vị ủ muối thảo mộc và gói dầu tạo màu vàng vào, khuấy đều cho tan hoàn toàn."
+      },
+      {
+        "title": "Ngâm thịt",
+        "description": "Thả bắp giò đã cuộn chỉ và tai heo vào âu nước gia vị, đảm bảo ngập hoàn toàn. Ngâm ủ từ 3 đến 6 tiếng để thịt ngấm đều vị thảo mộc và lên màu vàng đẹp."
+      },
+      {
+        "title": "Luộc và ủ chín",
+        "description": "Xếp bắp giò và tai heo vào nồi, đổ toàn bộ nước ngâm ủ vào đun sôi. Khi nước sôi, hạ lửa nhỏ luộc liu riu khoảng 15-30 phút rồi tắt bếp, đậy vung ủ tiếp 30 phút cho thịt chín thấu."
+      },
+      {
+        "title": "Làm lạnh và thưởng thức",
+        "description": "Vớt thịt ra để thật ráo nước và nguội hẳn. Cho vào ngăn mát tủ lạnh khoảng 4-6 tiếng để phần da và gân săn lại giòn sần sật. Cắt lát mỏng vừa ăn, cuốn cùng rau sống, xoài xanh và chấm sốt chua cay."
+      }
+    ],
+    "tips": [
+      "Bắt buộc phải để thịt vào ngăn mát tủ lạnh đủ thời gian trước khi cắt để miếng bắp giò săn chắc, không bị rời rạc và da giữ được độ giòn tối đa.",
+      "Khi luộc không nên để lửa quá to làm vỡ da hoặc trôi mất lớp màu vàng óng tự nhiên bên ngoài."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-01"
   }
 ]
