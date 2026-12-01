@@ -5931,5 +5931,55 @@
     ],
     "published": true,
     "updatedAt": "2026-12-01"
+  },
+  {
+    "slug": "com-chien-yen-mach-tom-rau-cu-thanh-nhe",
+    "videoId": "XUQZi44FjVQ",
+    "title": "Cơm Chiên Yến Mạch Tôm Rau Củ Thanh Nhẹ",
+    "excerpt": "Món cơm chiên yến mạch kết hợp tôm tươi và rau củ đầy màu sắc, mang lại cảm giác quen thuộc như đĩa cơm chiên ngày bé nhưng lành mạnh và no lâu hơn.",
+    "coverImage": "https://i.ytimg.com/vi/XUQZi44FjVQ/hqdefault.jpg",
+    "category": "Món chính",
+    "keywords": [
+      "cách làm cơm chiên yến mạch",
+      "cơm chiên giảm cân",
+      "món ngon eat clean",
+      "yến mạch xào tôm"
+    ],
+    "servings": "1 người ăn",
+    "prepTime": "5 phút",
+    "cookTime": "10 phút",
+    "ingredients": [
+      "30g yến mạch cán dẹt",
+      "1 quả trứng gà",
+      "100g tôm tươi (bóc vỏ, cắt hạt lựu)",
+      "50g rau củ hỗn hợp (bắp ngọt, cà rốt, đậu Hà Lan)",
+      "1 tép tỏi băm nhỏ",
+      "Hành lá cắt nhỏ, tiêu xay",
+      "Gia vị: hạt nêm, dầu hào, bột ngọt, đường ăn kiêng, dầu xịt ăn kiêng"
+    ],
+    "steps": [
+      {
+        "title": "Ngâm yến mạch với trứng",
+        "description": "Cho yến mạch vào tô, đập quả trứng gà vào khuấy đều rồi để khoảng 3-5 phút cho yến mạch ngấm trứng và nở mềm."
+      },
+      {
+        "title": "Xào tôm và rau củ",
+        "description": "Xịt chút dầu ăn vào chảo, phi thơm tỏi băm. Cho tôm cắt nhỏ vào xào săn, nêm hạt nêm, dầu hào, đường rồi trút rau củ vào đảo đều trong 2 phút."
+      },
+      {
+        "title": "Chiên yến mạch",
+        "description": "Đổ phần yến mạch đã trộn trứng vào chảo, đảo đều tay liên tục trên lửa vừa khoảng 3 phút cho yến mạch rút nước và khô ráo lại."
+      },
+      {
+        "title": "Hoàn thiện món ăn",
+        "description": "Rắc thêm hành lá cắt nhỏ và tiêu xay lên trên, đảo nhẹ rồi tắt bếp, múc ra đĩa thưởng thức khi còn nóng."
+      }
+    ],
+    "tips": [
+      "Nên dùng yến mạch cán dẹt để khi chiên hạt có độ tơi xốp giống hạt cơm nhất.",
+      "Đảo đều tay trên lửa vừa để yến mạch khô ráo mà không bị khét dưới đáy chảo."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-01"
   }
 ]
