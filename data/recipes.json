@@ -5125,5 +5125,41 @@
     ],
     "published": true,
     "updatedAt": "2026-12-01"
+  },
+  {
+    "slug": "goc-vuon-binh-yen-voi-hoa-muoi-gio-ruc-ro",
+    "videoId": "cKbo-Y3DfQg",
+    "title": "Góc Vườn Bình Yên Với Hoa Mười Giờ Rực Rỡ",
+    "excerpt": "Ngắm nhìn những bông hoa mười giờ nở rộ trước ngõ mang lại cảm giác bình yên và gợi nhắc ký ức ngọt ngào bên mẹ.",
+    "coverImage": "https://i.ytimg.com/vi/cKbo-Y3DfQg/hqdefault.jpg",
+    "category": "Bánh & Ăn vặt",
+    "keywords": [
+      "hoa mười giờ",
+      "góc vườn nhà",
+      "hoa đẹp trước ngõ"
+    ],
+    "servings": "Không gian thư giãn",
+    "prepTime": "5 phút",
+    "cookTime": "10 phút",
+    "ingredients": [
+      "Khóm hoa mười giờ nhiều màu",
+      "Ánh nắng ban mai",
+      "Một chút bình yên đầu ngày"
+    ],
+    "steps": [
+      {
+        "title": "Dạo quanh khu vườn",
+        "description": "Tận hưởng không khí trong lành và ngắm nhìn những bông hoa rực rỡ dưới nắng."
+      },
+      {
+        "title": "Thư giãn tinh thần",
+        "description": "Lưu lại những khoảnh khắc nhẹ nhàng để nạp lại năng lượng cho ngày mới."
+      }
+    ],
+    "tips": [
+      "Tưới nước nhẹ vào sáng sớm để hoa tươi lâu và bung nở đều đẹp hơn."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-01"
   }
 ]
