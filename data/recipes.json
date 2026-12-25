@@ -9654,5 +9654,55 @@
     ],
     "published": true,
     "updatedAt": "2026-12-25"
+  },
+  {
+    "slug": "ga-kho-muoi-ot-vang-uom-san-chac",
+    "videoId": "jxVE9V25cgI",
+    "title": "Gà Kho Muối Ớt Vàng Ươm Săn Chắc",
+    "excerpt": "Gà kho muối ớt không cần dùng nước mắm nhưng vẫn dậy mùi thơm lừng nhờ hỗn hợp muối hột, tỏi ớt giã tay. Miếng gà săn bóng, vàng ươm màu nghệ và cay nhẹ, ăn cùng cơm trắng và dưa leo rất bắt vị.",
+    "coverImage": "https://i.ytimg.com/vi/jxVE9V25cgI/hqdefault.jpg",
+    "category": "Món chính",
+    "keywords": [
+      "cách làm gà kho muối ớt",
+      "gà kho muối ớt không cần nước mắm",
+      "gà ram muối ớt"
+    ],
+    "servings": "2-3 người ăn",
+    "prepTime": "15 phút",
+    "cookTime": "15 phút",
+    "ingredients": [
+      "1 con gà nhỏ (khoảng 800g), làm sạch, cắt miếng vừa ăn",
+      "3 tép tỏi, bóc vỏ",
+      "5 trái ớt đỏ",
+      "1 muỗng cà phê muối hột",
+      "1 muỗng cà phê bột ngọt",
+      "1/2 muỗng cà phê bột nghệ",
+      "2 muỗng cà phê đường",
+      "Dưa leo cắt lát ăn kèm (tuỳ thích)"
+    ],
+    "steps": [
+      {
+        "title": "Cắt gà gọn lẹ",
+        "description": "Dùng kéo nhà bếp cắt trực tiếp con gà thành từng miếng vừa ăn ngay trong thau để tiết kiệm thời gian và không cần dùng dao thớt."
+      },
+      {
+        "title": "Giã muối ớt",
+        "description": "Cho muối hột, 3 tép tỏi, 5 trái ớt đỏ và 1 muỗng cà phê bột ngọt vào cối rồi giã cho thật nhuyễn."
+      },
+      {
+        "title": "Trộn ướp gà",
+        "description": "Trút toàn bộ hỗn hợp muối tỏi ớt vừa giã vào thau thịt gà, dùng muỗng trộn đều để từng miếng gà áo gia vị."
+      },
+      {
+        "title": "Kho gà vàng bóng",
+        "description": "Cho gà vào chảo đảo đều trên bếp tới khi thịt săn lại, rắc thêm ít bột nghệ tạo màu vàng rồi rưới đều 2 muỗng cà phê đường. Hạ lửa nhỏ đảo thêm 10 phút cho thịt săn bóng rồi tắt bếp, dọn ăn cùng cơm trắng và dưa leo."
+      }
+    ],
+    "tips": [
+      "Dùng kéo nhà bếp cắt gà ngay trong thau giúp việc sơ chế nhanh gọn và sạch sẽ hơn.",
+      "Chỉ thêm bột nghệ và đường khi thịt gà đã săn lại để gà lên màu vàng đẹp mà không bị khét."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-25"
   }
 ]
