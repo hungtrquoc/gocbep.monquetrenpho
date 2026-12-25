@@ -8966,5 +8966,58 @@
     ],
     "published": true,
     "updatedAt": "2026-12-25"
+  },
+  {
+    "slug": "canh-rau-ngot-vien-tom-thit-thanh-ngot-de-lam",
+    "videoId": "mzJ-UONUodw",
+    "title": "Canh Rau Ngót Viên Tôm Thịt Thanh Ngọt Dễ Làm",
+    "excerpt": "Canh rau ngót viên tôm thịt là món canh giải nhiệt quen thuộc với phần nước dùng ngọt tự nhiên từ tôm thịt hòa cùng lá rau ngót xanh mềm. Chỉ mất ít phút chuẩn bị, bạn đã có ngay tô canh thanh mát cho bữa cơm gia đình thêm nhẹ bụng.",
+    "coverImage": "https://i.ytimg.com/vi/mzJ-UONUodw/hqdefault.jpg",
+    "category": "Món nước",
+    "keywords": [
+      "canh rau ngót tôm thịt",
+      "cách nấu canh rau ngót",
+      "canh mọc tôm thịt",
+      "món canh giải nhiệt"
+    ],
+    "servings": "3-4 người ăn",
+    "prepTime": "15 phút",
+    "cookTime": "15 phút",
+    "ingredients": [
+      "300g rau ngót tươi, tuốt lá rửa sạch",
+      "200g tôm tươi, bóc vỏ băm nhuyễn hoặc quết dẻo",
+      "150g thịt heo xay",
+      "1 lít nước lọc",
+      "1,5 muỗng cà phê hạt nêm",
+      "1/2 muỗng cà phê tiêu xay"
+    ],
+    "steps": [
+      {
+        "title": "Trộn mọc tôm thịt",
+        "description": "Cho tôm băm quết và thịt heo xay vào tô hoặc nồi, nêm thêm hạt nêm cùng tiêu xay rồi trộn đều tay đến khi hỗn hợp quyện dẻo."
+      },
+      {
+        "title": "Vo viên mọc",
+        "description": "Đeo găng tay thực phẩm, lấy từng phần hỗn hợp tôm thịt vo thành những viên tròn nhỏ vừa ăn và xếp gọn ra đĩa."
+      },
+      {
+        "title": "Nấu chín viên mọc",
+        "description": "Đun sôi nước trên bếp rồi nhẹ nhàng thả từng viên mọc tôm thịt vào nấu đến khi mọc nổi lên, chín đều và tiết ra vị ngọt thanh cho nước dùng."
+      },
+      {
+        "title": "Vò rau ngót",
+        "description": "Dùng tay vò nhẹ lá rau ngót đã rửa sạch trong rổ để lá hơi dập mềm, giúp rau nhanh chín và nước canh thêm ngọt."
+      },
+      {
+        "title": "Nấu canh và hoàn thành",
+        "description": "Thả rau ngót vào nồi canh đang sôi, dùng đũa đảo đều khoảng 1 đến 2 phút cho rau chín xanh rồi múc ra tô dùng nóng."
+      }
+    ],
+    "tips": [
+      "Vò nhẹ lá rau ngót trước khi nấu giúp lá mềm nhanh, giữ màu xanh đẹp và hòa vị ngọt vào nước canh tốt hơn.",
+      "Quết kỹ phần tôm trước khi trộn cùng thịt xay sẽ giúp viên mọc dai giòn tự nhiên, không bị bở khi nấu sôi."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-25"
   }
 ]
