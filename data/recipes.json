@@ -10399,5 +10399,55 @@
     ],
     "published": true,
     "updatedAt": "2026-12-25"
+  },
+  {
+    "slug": "che-ngo-bot-san-day-cot-dua-mat-lanh",
+    "videoId": "Bj6uwZT4KTE",
+    "title": "Chè Ngô Bột Sắn Dây Cốt Dừa Mát Lạnh",
+    "excerpt": "Chè ngô bột sắn dây sánh mịn, giữ trọn vị ngọt thanh tự nhiên từ bắp ngô tươi hòa quyện cùng nước cốt dừa béo ngậy. Chỉ với vài bước đơn giản tại nhà, bạn đã có ngay món tráng miệng giải nhiệt cực kỳ hấp dẫn.",
+    "coverImage": "https://i.ytimg.com/vi/Bj6uwZT4KTE/hqdefault.jpg",
+    "category": "Tráng miệng",
+    "keywords": [
+      "cách làm chè ngô",
+      "chè ngô bột sắn dây",
+      "chè ngô nước cốt dừa"
+    ],
+    "servings": "2-3 người ăn",
+    "prepTime": "10 phút",
+    "cookTime": "15 phút",
+    "ingredients": [
+      "1 bắp ngô ngọt",
+      "30g bột sắn dây",
+      "150ml nước cốt dừa",
+      "50g đường cát trắng (điều chỉnh theo khẩu vị)",
+      "2 thìa canh sữa đặc",
+      "600ml nước lọc",
+      "Đá viên (tùy chọn khi ăn lạnh)"
+    ],
+    "steps": [
+      {
+        "title": "Sơ chế ngô ngọt",
+        "description": "Cắt bắp ngô thành từng khúc ngắn vừa tay rồi dùng dao gọt tách lấy hết phần hạt ngô, giữ lại phần lõi ngô để nấu nước dùng."
+      },
+      {
+        "title": "Luộc ngô và nêm đường",
+        "description": "Cho hạt ngô cùng phần lõi vào nồi nước đun sôi, hớt sạch bọt để nước chè được trong. Khi hạt ngô chín chuyển màu trong thì vớt bỏ lõi ra ngoài và thêm đường vào khuấy tan."
+      },
+      {
+        "title": "Tạo độ sánh với bột sắn dây",
+        "description": "Hòa tan bột sắn dây với nước lọc cho tan hoàn toàn, sau đó vừa từ từ đổ vào nồi chè vừa khuấy đều tay để chè sánh mịn và không bị vón cục, rồi đổ ra tô chờ nguội."
+      },
+      {
+        "title": "Nấu nước cốt dừa và thưởng thức",
+        "description": "Đun sôi nước cốt dừa cùng sữa đặc và khuấy đều cho hỗn hợp béo thơm. Múc chè ngô ra bát hoặc ly, chan nước cốt dừa lên trên và thêm đá viên để thưởng thức."
+      }
+    ],
+    "tips": [
+      "Giữ lại lõi ngô luộc cùng hạt giúp nước chè có vị ngọt thanh tự nhiên hơn.",
+      "Hớt bọt kỹ trong lúc luộc ngô sẽ giúp nồi chè trong và đẹp mắt.",
+      "Khuấy đều tay liên tục khi đổ bột sắn dây vào nồi để tránh bị vón cục."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-25"
   }
 ]
