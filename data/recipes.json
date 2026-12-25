@@ -10294,5 +10294,56 @@
     ],
     "published": true,
     "updatedAt": "2026-12-25"
+  },
+  {
+    "slug": "thach-cuon-cam-sua-tuoi-mat-lanh-gion-tan",
+    "videoId": "_vD6ldMQIGk",
+    "title": "Thạch Cuốn Cam Sữa Tươi Mát Lạnh Giòn Tan",
+    "excerpt": "Thạch cuốn cam là món tráng miệng vừa đẹp mắt vừa giải nhiệt cực tốt với lớp thạch sữa béo nhẹ bao quanh múi cam tươi mọng nước. Cách làm không cần khuôn cầu kỳ, chỉ cần tận dụng chai nhựa có sẵn là thành phẩm đã tròn đều hấp dẫn.",
+    "coverImage": "https://i.ytimg.com/vi/_vD6ldMQIGk/hqdefault.jpg",
+    "category": "Tráng miệng",
+    "keywords": [
+      "cách làm thạch cuốn cam",
+      "thạch rau câu cam sữa tươi",
+      "món tráng miệng mát lạnh"
+    ],
+    "servings": "3-4 người ăn",
+    "prepTime": "15 phút",
+    "cookTime": "10 phút",
+    "ingredients": [
+      "3 quả cam tươi (chọn quả tròn đều, vỏ mỏng)",
+      "360ml sữa tươi",
+      "150ml nước lọc",
+      "2 thìa canh đường",
+      "1/2 gói bột thạch rau câu"
+    ],
+    "steps": [
+      {
+        "title": "Sơ chế và xiên cam",
+        "description": "Cam lột sạch vỏ và lớp xơ trắng bên ngoài, giữ nguyên từng quả tròn. Dùng một chiếc đũa sạch xiên qua tâm 3 quả cam rồi đặt đứng vào trong vỏ chai nhựa đã cắt bỏ phần đầu."
+      },
+      {
+        "title": "Pha hỗn hợp sữa",
+        "description": "Cho khoảng 360ml sữa tươi, 150ml nước lọc và 2 thìa canh đường vào tô, khuấy đều cho đường tan."
+      },
+      {
+        "title": "Nấu thạch rau câu",
+        "description": "Đổ hỗn hợp sữa vào nồi đặt lên bếp đun nhẹ, sau đó cho 1/2 gói bột thạch rau câu vào và khuấy đều tay cho bột tan hoàn toàn."
+      },
+      {
+        "title": "Đổ khuôn và làm lạnh",
+        "description": "Từ từ rót hỗn hợp thạch sữa vào chai nhựa chứa cam sao cho ngập kín phần cam. Đem cất vào ngăn mát tủ lạnh khoảng 2 tiếng cho khối thạch đông hẳn."
+      },
+      {
+        "title": "Cắt khoanh và trình bày",
+        "description": "Tách bỏ vỏ chai nhựa, dùng dao cắt khối thạch thành từng khoanh tròn vừa ăn rồi xếp ra đĩa và thưởng thức lạnh."
+      }
+    ],
+    "tips": [
+      "Nên bóc sạch lớp xơ trắng quanh quả cam để lát cắt lên màu đẹp mắt và tránh bị vị đắng nhẹ.",
+      "Cố định cây đũa thẳng ngay giữa lòng chai trước khi rót thạch để múi cam nằm cân đối chính giữa khoanh thạch."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-25"
   }
 ]
