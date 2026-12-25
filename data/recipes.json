@@ -10935,5 +10935,53 @@
     ],
     "published": true,
     "updatedAt": "2026-12-25"
+  },
+  {
+    "slug": "thit-ba-chi-chien-gion-ao-trung-bot-don-gian",
+    "videoId": "tPp4mmEvoZE",
+    "title": "Thịt Ba Chỉ Chiên Giòn Áo Trứng Bột Đơn Giản",
+    "excerpt": "Thịt ba chỉ chiên giòn theo cách chần nước sôi trước rồi áo trứng và bột chiên giòn mang lại lớp vỏ vàng rụm mà phần thịt bên trong vẫn giữ được độ mềm mọng. Không cần tẩm ướp cầu kỳ, chỉ vài bước gọn lẹ là có ngay đĩa thịt chiên thơm lừng ăn kèm rau sống và hai loại nước chấm bắt vị.",
+    "coverImage": "https://i.ytimg.com/vi/tPp4mmEvoZE/hqdefault.jpg",
+    "category": "Món chính",
+    "keywords": [
+      "thịt ba chỉ chiên giòn",
+      "cách làm thịt ba chỉ chiên giòn",
+      "ba chỉ chiên bột"
+    ],
+    "servings": "2-3 người ăn",
+    "prepTime": "10 phút",
+    "cookTime": "15 phút",
+    "ingredients": [
+      "500g thịt ba chỉ, cắt miếng vừa ăn",
+      "1 quả trứng gà",
+      "1 thìa canh đầy bột chiên giòn",
+      "Dầu ăn (để chiên)",
+      "Xà lách và dưa leo thái lát (ăn kèm)",
+      "Nước mắm tỏi ớt, tương cà và sốt mayonnaise (chấm kèm)"
+    ],
+    "steps": [
+      {
+        "title": "Chần thịt ba chỉ với nước sôi",
+        "description": "Cho thịt ba chỉ đã cắt miếng vào tô, đổ nước sôi vào chần nhanh và đảo đều bằng đũa cho thịt săn lại rồi vớt ra để ráo."
+      },
+      {
+        "title": "Áo trứng gà và bột chiên giòn",
+        "description": "Đập 1 quả trứng gà vào tô thịt đã ráo nước, trộn đều để trứng bám quanh từng miếng thịt, sau đó cho thêm 1 thìa bột chiên giòn vào đảo đều lần nữa."
+      },
+      {
+        "title": "Chiên thịt vàng giòn",
+        "description": "Làm nóng dầu ăn trong chảo, gắp từng miếng thịt thả vào chiên ở lửa vừa, lật đều các mặt đến khi thịt chuyển màu vàng giòn đẹp mắt thì gắp ra."
+      },
+      {
+        "title": "Trình bày và thưởng thức",
+        "description": "Xếp xà lách và dưa leo thái lát lên đĩa, đặt thịt chiên giòn lên trên và thưởng thức cùng nước mắm tỏi ớt hoặc sốt mayonnaise trộn tương cà."
+      }
+    ],
+    "tips": [
+      "Chần nhanh thịt qua nước sôi trước khi trộn trứng giúp miếng thịt săn chắc, sạch mùi và giữ được độ mềm bên trong khi chiên.",
+      "Chiên ở lửa vừa và đợi một mặt vàng giòn rồi mới lật để lớp áo trứng bột bám chắc, không bị bong."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-25"
   }
 ]
