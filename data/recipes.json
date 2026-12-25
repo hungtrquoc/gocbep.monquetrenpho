@@ -7440,5 +7440,52 @@
     ],
     "published": true,
     "updatedAt": "2026-12-25"
+  },
+  {
+    "slug": "banh-tiramisu-healthy-tu-dau-hu-non",
+    "videoId": "O2CYuSVhXCE",
+    "title": "Bánh Tiramisu Healthy Từ Đậu Hũ Non",
+    "excerpt": "Bánh tiramisu healthy biến tấu từ đậu hũ non, chuối và bánh mì nguyên cám vừa béo thơm vừa thanh mát, rất thích hợp cho những ai thích đồ ngọt nhưng ngại tăng cân.",
+    "coverImage": "https://i.ytimg.com/vi/O2CYuSVhXCE/hqdefault.jpg",
+    "category": "Bánh & Ăn vặt",
+    "keywords": [
+      "cách làm tiramisu healthy",
+      "bánh tiramisu đậu hũ",
+      "tiramisu giảm cân",
+      "món ăn vặt healthy"
+    ],
+    "servings": "3-4 người ăn",
+    "prepTime": "15 phút",
+    "cookTime": "5 phút",
+    "ingredients": [
+      "300g đậu hũ non",
+      "1 quả chuối chín",
+      "1 hũ sữa chua ít đường",
+      "3 miếng phô mai con bò cười",
+      "1 thìa cà phê vani",
+      "3-4 lát bánh mì nguyên cám",
+      "100ml cà phê đen có đường",
+      "Bột cacao nguyên chất"
+    ],
+    "steps": [
+      {
+        "title": "Xay hỗn hợp kem",
+        "description": "Cho đậu hũ non, chuối cắt khúc, sữa chua, phô mai và chút vani vào máy xay thật nhuyễn mịn, sau đó trút vào túi bắt kem."
+      },
+      {
+        "title": "Nhúng bánh mì và xếp lớp",
+        "description": "Nhúng từng lát bánh mì nguyên cám qua đĩa cà phê đen cho thấm đều, đặt một lớp bánh vào đáy hộp rồi phủ đều một lớp kem lên trên."
+      },
+      {
+        "title": "Hoàn thiện và làm lạnh",
+        "description": "Lặp lại các lớp bánh và kem cho đến khi đầy hộp, làm phẳng mặt trên rồi cất vào ngăn mát tủ lạnh 2-3 tiếng. Trước khi thưởng thức, rây một lớp bột cacao phủ kín bề mặt."
+      }
+    ],
+    "tips": [
+      "Nhúng bánh mì thật nhanh tay qua cà phê để bánh không bị nhũn nát.",
+      "Chọn chuối thật chín để phần kem có độ ngọt tự nhiên mà không cần thêm nhiều đường."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-25"
   }
 ]
