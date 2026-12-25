@@ -10777,5 +10777,55 @@
     ],
     "published": true,
     "updatedAt": "2026-12-25"
+  },
+  {
+    "slug": "mi-tom-up-rau-muong-tom-tuoi-dai-ngon",
+    "videoId": "dz1SzhdBHCY",
+    "title": "Mì Tôm Úp Rau Muống Tôm Tươi Dai Ngon",
+    "excerpt": "Mì tôm úp rau muống kết hợp cùng tôm tươi chắc thịt mang đến bữa ăn nhanh gọn nhưng vẫn tròn vị hấp dẫn. Chỉ mất vài phút chế nước sôi và đậy nắp, bạn đã có ngay tô mì nóng hổi với sợi mì dai giòn quyện nước dùng cay thơm.",
+    "coverImage": "https://i.ytimg.com/vi/dz1SzhdBHCY/hqdefault.jpg",
+    "category": "Món nước",
+    "keywords": [
+      "cách làm mì tôm úp",
+      "mì tôm rau muống",
+      "mì gói tôm tươi"
+    ],
+    "servings": "1 người ăn",
+    "prepTime": "5 phút",
+    "cookTime": "5 phút",
+    "ingredients": [
+      "1 vắt mì tôm (hoặc mì gói yêu thích)",
+      "2 con tôm lớn đã làm chín",
+      "50g rau muống bào sợi",
+      "2 nhánh hành lá, cắt khúc",
+      "1 trái ớt đỏ, cắt lát",
+      "1 muỗng canh sa tế hoặc gói gia vị mì",
+      "400ml nước sôi",
+      "2 muỗng canh nước chấm muối ớt đỏ (để chấm tôm)"
+    ],
+    "steps": [
+      {
+        "title": "Xếp rau và mì vào tô",
+        "description": "Cho rau muống bào sợi xuống đáy tô, đặt vắt mì tôm lên trên rồi thêm hành lá cắt khúc, ớt cắt lát cùng phần sốt gia vị."
+      },
+      {
+        "title": "Chế nước sôi và đậy nắp",
+        "description": "Rót nước sôi từ ấm vào ngập mặt mì và rau, sau đó đậy kín nắp tô lại để mì chín mềm và rau vừa tới."
+      },
+      {
+        "title": "Thêm tôm và trộn đều",
+        "description": "Mở nắp tô khi mì vừa chín tới, thêm tôm lớn vào rồi dùng đũa trộn đều cho sợi mì tơi bóng và thấm gia vị."
+      },
+      {
+        "title": "Thưởng thức cùng nước chấm",
+        "description": "Lột vỏ tôm và chấm cùng chén nước sốt muối ớt đỏ cay thơm, dùng nóng ngay khi sợi mì còn giữ được độ dai giòn."
+      }
+    ],
+    "tips": [
+      "Lót rau muống ở dưới vắt mì giúp rau chín giòn nhờ hơi nóng mà không bị nát.",
+      "Không ủ mì quá lâu sau khi chế nước sôi để sợi mì giữ được độ dai ngon."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-25"
   }
 ]
