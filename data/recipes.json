@@ -8347,5 +8347,60 @@
     ],
     "published": true,
     "updatedAt": "2026-12-25"
+  },
+  {
+    "slug": "pho-bo-tai-lan-nau-nhanh-thom-lung",
+    "videoId": "zCCKdOScmfs",
+    "title": "Phở Bò Tái Lăn Nấu Nhanh Thơm Lừng",
+    "excerpt": "Phở bò tái lăn với thịt bò xào tỏi thơm lừng, mềm ngọt quyện cùng nước dùng nóng hổi cực kỳ bắt vị. Nhờ cách nấu tinh gọn, bạn chỉ mất ít phút chuẩn bị là đã có ngay tô phở ngon miệng tại nhà cho bữa sáng hay bữa tối đổi vị.",
+    "coverImage": "https://i.ytimg.com/vi/zCCKdOScmfs/hqdefault.jpg",
+    "category": "Món nước",
+    "keywords": [
+      "cách nấu phở bò tái lăn",
+      "phở bò tái lăn tại nhà",
+      "phở bò nấu nhanh"
+    ],
+    "servings": "2-3 người ăn",
+    "prepTime": "10 phút",
+    "cookTime": "15 phút",
+    "ingredients": [
+      "300g thịt bò tươi",
+      "400g bánh phở tươi",
+      "1 vá lớn nước cốt phở bò cô đặc (khoảng 100ml)",
+      "1,2 lít nước lọc",
+      "1 nắm hành lá và ngò rí",
+      "3 tép tỏi băm nhuyễn",
+      "1 muỗng canh dầu ăn",
+      "1/2 muỗng cà phê tiêu xay",
+      "Tỏi ngâm thái lát và ớt tươi (ăn kèm)"
+    ],
+    "steps": [
+      {
+        "title": "Sơ chế và ướp thịt bò",
+        "description": "Thái thịt bò thành từng lát mỏng vừa ăn rồi cho vào tô. Thêm tỏi băm, một chút dầu ăn và tiêu xay vào trộn đều để thịt thấm gia vị và giữ được độ mềm."
+      },
+      {
+        "title": "Chuẩn bị hành ngò",
+        "description": "Hành lá rửa sạch, chẻ phần đầu hành và cắt khúc vừa ăn. Ngò rí nhặt sạch rồi thái nhỏ để riêng."
+      },
+      {
+        "title": "Pha và nấu nước dùng phở",
+        "description": "Đun sôi nước trong nồi, sau đó múc nước cốt phở bò cô đặc cho vào khuấy đều đến khi hòa tan hoàn toàn, đun sôi lăn tăn để nước dùng dậy hương thơm."
+      },
+      {
+        "title": "Xào thịt bò tái lăn",
+        "description": "Làm nóng chảo trên bếp, trút phần thịt bò đã ướp vào đảo nhanh tay trên lửa lớn cho thịt vừa chín tái, săn mềm và thơm mùi tỏi."
+      },
+      {
+        "title": "Hoàn thành tô phở",
+        "description": "Cho bánh phở vào tô, rắc hành lá và ngò rí lên trên rồi xếp thịt bò tái lăn phủ mặt. Chan ngập nước dùng phở đang sôi nóng hổi, thêm vài lát tỏi và ớt tươi rồi thưởng thức."
+      }
+    ],
+    "tips": [
+      "Ướp thịt bò với một ít dầu ăn trước khi xào giúp thịt mềm mọng và không bị khô khi đảo trên lửa lớn.",
+      "Xào thịt bò thật nhanh trên lửa lớn để giữ trọn vị ngọt tự nhiên và mùi thơm đặc trưng của món tái lăn."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-25"
   }
 ]
