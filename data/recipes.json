@@ -8188,5 +8188,61 @@
     ],
     "published": true,
     "updatedAt": "2026-12-25"
+  },
+  {
+    "slug": "com-tron-ca-hoi-gao-lut-thanh-mat-nhanh-gon",
+    "videoId": "buQ771wlST4",
+    "title": "Cơm Trộn Cá Hồi Gạo Lứt Thanh Mát Nhanh Gọn",
+    "excerpt": "Cơm trộn cá hồi gạo lứt kết hợp cá hồi áp chảo béo thơm, trứng ốp la cùng rau củ giòn mát và xoài xanh chua nhẹ. Chỉ một tô gọn gàng khoảng 500 kcal mà đủ chất, cực kỳ hợp cho bữa ăn nhẹ bụng hằng ngày.",
+    "coverImage": "https://i.ytimg.com/vi/buQ771wlST4/hqdefault.jpg",
+    "category": "Món chính",
+    "keywords": [
+      "cách làm cơm trộn cá hồi",
+      "cơm trộn cá hồi gạo lứt",
+      "cơm trộn cá hồi 500 kcal"
+    ],
+    "servings": "1 người ăn",
+    "prepTime": "15 phút",
+    "cookTime": "15 phút",
+    "ingredients": [
+      "100g cơm gạo lứt chín",
+      "80g phi lê cá hồi áp chảo",
+      "50g trứng gà (1 quả, ốp la)",
+      "100g dưa leo, bào sợi",
+      "50g xoài xanh ương, bào sợi",
+      "50g rau cải, luộc chín",
+      "50g cà rốt, thái sợi luộc chín",
+      "10ml xì dầu",
+      "5g tương ớt",
+      "5g tương cà",
+      "1ml dầu mè",
+      "1/2 quả chanh, vắt lấy nước cốt",
+      "Một ít mè đen hoặc rong biển vụn rắc mặt (tuỳ thích)"
+    ],
+    "steps": [
+      {
+        "title": "Sơ chế và xếp rau củ",
+        "description": "Cho lần lượt dưa leo bào sợi, xoài xanh ương bào sợi, rau cải luộc chín và cà rốt thái sợi luộc vào một tô lớn."
+      },
+      {
+        "title": "Xếp cơm, cá hồi và trứng",
+        "description": "Bới phần cơm gạo lứt chín vào giữa tô rau củ, sau đó đặt miếng cá hồi áp chảo chín vàng cùng quả trứng gà ốp la lên trên."
+      },
+      {
+        "title": "Pha và rưới nước sốt",
+        "description": "Trộn đều tương ớt, tương cà, dầu mè, xì dầu và nước cốt chanh rồi rưới lên khắp bề mặt tô cơm, rắc thêm chút mè đen hoặc rong biển vụn nếu thích."
+      },
+      {
+        "title": "Trộn đều và thưởng thức",
+        "description": "Dùng thìa và đũa đảo nhanh, đều tay cho phần nước sốt áo đều từng hạt cơm gạo lứt, thịt cá hồi và rau củ giòn mát rồi dùng ngay."
+      }
+    ],
+    "tips": [
+      "Nên chọn xoài xanh hơi ương để có độ giòn sần sật và vị chua thanh nhẹ, giúp cân bằng vị béo của cá hồi và trứng ốp la.",
+      "Áp chảo cá hồi vừa chín tới để phần thịt cá vẫn giữ được độ mềm ngọt tự nhiên khi trộn chung với cơm.",
+      "Chỉ rưới sốt và trộn đều ngay trước khi ăn để dưa leo và xoài xanh không bị ra nước, giữ trọn độ tươi giòn."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-25"
   }
 ]
