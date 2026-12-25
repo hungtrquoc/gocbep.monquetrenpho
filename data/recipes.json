@@ -9119,5 +9119,57 @@
     ],
     "published": true,
     "updatedAt": "2026-12-25"
+  },
+  {
+    "slug": "bap-chien-gion-lac-pho-mai-vang-rum",
+    "videoId": "3Q0Hne-Ba0s",
+    "title": "Bắp Chiên Giòn Lắc Phô Mai Vàng Rụm",
+    "excerpt": "Bắp chiên giòn lắc phô mai có lớp vỏ ngoài giòn rụm hòa cùng vị mặn ngọt béo thơm của bột phô mai, bên trong hạt bắp vẫn giữ được độ ngọt mọng nước. Chỉ với vài bước đơn giản tại nhà là có ngay rổ ăn vặt hấp dẫn cho cả gia đình.",
+    "coverImage": "https://i.ytimg.com/vi/3Q0Hne-Ba0s/hqdefault.jpg",
+    "category": "Bánh & Ăn vặt",
+    "keywords": [
+      "cách làm bắp chiên phô mai",
+      "bắp chiên giòn lắc phô mai",
+      "món ăn vặt từ bắp"
+    ],
+    "servings": "3-4 người ăn",
+    "prepTime": "15 phút",
+    "cookTime": "15 phút",
+    "ingredients": [
+      "3 trái bắp ngọt (bắp Mỹ)",
+      "150g bột chiên giòn",
+      "30g bột phô mai lắc",
+      "Dầu ăn (lượng vừa đủ để chiên ngập bắp)",
+      "Nước sạch (để trụng bắp)"
+    ],
+    "steps": [
+      {
+        "title": "Tách hạt bắp",
+        "description": "Bẻ đôi 3 trái bắp ngọt cho dễ cầm rồi tách dọc theo từng hàng để hạt bắp nguyên vẹn, không bị nát."
+      },
+      {
+        "title": "Trụng sơ hạt bắp",
+        "description": "Cho toàn bộ hạt bắp vào nồi nước đang sôi trụng nhanh rồi vớt ra tô để ráo bớt nước."
+      },
+      {
+        "title": "Áo bột chiên giòn",
+        "description": "Rắc bột chiên giòn trực tiếp vào tô bắp khi hạt còn hơi ẩm, trộn đều tay để bột bám phủ một lớp mỏng quanh từng hạt."
+      },
+      {
+        "title": "Chiên bắp vàng giòn",
+        "description": "Đun nóng dầu ăn rồi thả bắp đã áo bột vào chiên, dùng đũa đảo nhẹ tay cho tới khi hạt bắp phồng vàng giòn thì vớt ra rổ có lót giấy thấm dầu."
+      },
+      {
+        "title": "Lắc bột phô mai",
+        "description": "Rắc bột phô mai đều lên mặt bắp khi còn ấm nóng rồi xóc đều trong giấy để bột phô mai bám phủ khắp từng hạt."
+      }
+    ],
+    "tips": [
+      "Trụng sơ bắp rồi để hạt còn hơi ẩm sẽ giúp bột chiên giòn khô bám đều quanh từng hạt mà không cần pha bột nước.",
+      "Dùng đũa đảo nhẹ tay trong lúc chiên để các hạt bắp tách rời, chín vàng đều và không bị vón cục.",
+      "Rắc và xóc bột phô mai ngay khi bắp vừa ráo dầu còn ấm để lớp phô mai bám dính thơm ngon nhất."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-25"
   }
 ]
