@@ -11834,5 +11834,54 @@
     ],
     "published": true,
     "updatedAt": "2026-12-25"
+  },
+  {
+    "slug": "trung-hap-nuoc-tuong-min-muot-tan-nhe",
+    "videoId": "R1sP_xrMr-s",
+    "title": "Trứng Hấp Nước Tương Mịn Mướt Tan Nhẹ",
+    "excerpt": "Trứng hấp nước tương có bề mặt vàng bóng, mịn mướt như tàu hũ non và dậy mùi thơm nhẹ của ngò rí. Chỉ với vài nguyên liệu quen thuộc, bạn đã có ngay một món ăn thanh nhẹ, béo bùi rất hợp để ăn cùng cơm nóng.",
+    "coverImage": "https://i.ytimg.com/vi/R1sP_xrMr-s/hqdefault.jpg",
+    "category": "Món chính",
+    "keywords": [
+      "cách làm trứng hấp nước tương",
+      "trứng hấp mịn không rỗ",
+      "trứng hấp kiểu Nhật",
+      "món ngon từ trứng"
+    ],
+    "servings": "2 người ăn",
+    "prepTime": "5 phút",
+    "cookTime": "12 phút",
+    "ingredients": [
+      "3 quả trứng gà",
+      "150ml nước lọc ấm",
+      "2 muỗng canh nước tương",
+      "1 muỗng cà phê dầu mè thơm",
+      "1 ít ngò rí tươi, rửa sạch",
+      "1/4 muỗng cà phê muối"
+    ],
+    "steps": [
+      {
+        "title": "Đánh và lọc trứng",
+        "description": "Đập trứng gà vào tô, thêm muối rồi khuấy nhẹ nhàng theo một chiều cho tan đều. Pha thêm nước lọc ấm rồi lọc hỗn hợp qua rây mịn để loại bỏ bọt khí và phần lợn cợn."
+      },
+      {
+        "title": "Hấp trứng lửa nhỏ",
+        "description": "Đổ trứng đã lọc vào tô chịu nhiệt, bọc kín miệng tô bằng màng bọc thực phẩm hoặc đậy đĩa lên trên để tránh hơi nước nhỏ xuống. Hấp cách thủy trên lửa nhỏ khoảng 10-12 phút cho đến khi trứng vừa chín tới."
+      },
+      {
+        "title": "Khía mặt và rưới nước tương",
+        "description": "Lấy tô trứng ra, dùng dao nhỏ khía nhẹ các đường caro trên bề mặt. Rưới đều nước tương cùng vài giọt dầu mè để gia vị thấm vào từng kẽ trứng."
+      },
+      {
+        "title": "Trang trí và thưởng thức",
+        "description": "Đặt vài nhánh ngò rí tươi lên trên cho dậy mùi thơm. Dùng thìa xắn từng miếng trứng mềm mịn để thưởng thức ngay khi còn nóng."
+      }
+    ],
+    "tips": [
+      "Lọc trứng qua rây và bọc kín mặt tô khi hấp lửa nhỏ giúp mặt trứng láng mịn, không bị rỗ.",
+      "Dùng nước ấm pha với trứng sẽ giúp trứng chín đều từ trong ra ngoài nhanh hơn."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-25"
   }
 ]
