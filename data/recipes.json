@@ -8402,5 +8402,54 @@
     ],
     "published": true,
     "updatedAt": "2026-12-25"
+  },
+  {
+    "slug": "chao-ngao-noi-com-dien-sanh-min-hanh-phi-gion",
+    "videoId": "m1WlqgJCS2Y",
+    "title": "Cháo Ngao Nồi Cơm Điện Sánh Mịn Hành Phi Giòn",
+    "excerpt": "Cháo ngao nấu bằng nồi cơm điện vừa nhanh gọn vừa giữ được độ sánh mịn tự nhiên của hạt gạo. Thịt ngao xào thơm cùng hành tím và hành phi giòn tạo nên tô cháo nóng hổi ngọt thanh.",
+    "coverImage": "https://i.ytimg.com/vi/m1WlqgJCS2Y/hqdefault.jpg",
+    "category": "Món nước",
+    "keywords": [
+      "cách nấu cháo ngao",
+      "cháo ngao nồi cơm điện",
+      "cháo ngao hành phi"
+    ],
+    "servings": "2 người ăn",
+    "prepTime": "15 phút",
+    "cookTime": "30 phút",
+    "ingredients": [
+      "500g ngao tươi, rửa sạch",
+      "100g gạo tẻ",
+      "3 củ hành tím, thái lát",
+      "2 nhánh hành lá, cắt nhỏ",
+      "2 muỗng canh hành phi giòn",
+      "1 muỗng canh dầu ăn",
+      "Gia vị thông dụng (muối, hạt nêm)"
+    ],
+    "steps": [
+      {
+        "title": "Luộc ngao lấy nước dùng",
+        "description": "Đun sôi nồi nước rồi cho ngao vào luộc đến khi ngao mở hết miệng. Vớt ngao ra tách lấy phần thịt và giữ lại nước luộc ngao đã lắng cặn."
+      },
+      {
+        "title": "Nấu cháo bằng nồi cơm điện",
+        "description": "Cho gạo đã vo vào lòng nồi cơm điện, đổ phần nước luộc ngao vào rồi chọn chế độ nấu cháo để ninh cho hạt gạo nở nhừ, sánh mịn."
+      },
+      {
+        "title": "Xào thơm thịt ngao",
+        "description": "Bắc chảo với chút dầu ăn, phi thơm hành tím thái lát rồi cho thịt ngao vào đảo đều đến khi săn thơm."
+      },
+      {
+        "title": "Hoàn thành món ăn",
+        "description": "Múc cháo nóng ra tô, xếp thịt ngao xào lên trên rồi rắc thêm hành lá cắt nhỏ và hành phi giòn trước khi thưởng thức."
+      }
+    ],
+    "tips": [
+      "Dùng chính nước luộc ngao để nấu cháo giúp món ăn ngọt thanh tự nhiên mà không cần nêm nhiều gia vị.",
+      "Xào riêng thịt ngao với hành tím rồi cho lên mặt tô giúp ngao không bị dai và giữ trọn mùi thơm."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-25"
   }
 ]
