@@ -11664,5 +11664,57 @@
     ],
     "published": true,
     "updatedAt": "2026-12-25"
+  },
+  {
+    "slug": "mam-com-3-mon-ngay-tet-banh-tet-chien-dau-hu-va-bo-xao",
+    "videoId": "kTDM44eljHQ",
+    "title": "Mâm Cơm 3 Món Ngày Tết: Bánh Tét Chiên, Đậu Hũ Và Bò Xào",
+    "excerpt": "Mâm cơm ba món gồm bánh tét chiên giòn, đậu hũ chiên vàng và thịt bò xào rau củ mang đến bữa ăn tròn vị cho những ngày sum họp dịp lễ hay cuối tuần. Chỉ với một chiếc chảo inox và các bước nấu nhanh gọn, bạn đã hoàn thiện xong bữa cơm đủ món cho cả nhà.",
+    "coverImage": "https://i.ytimg.com/vi/kTDM44eljHQ/hqdefault.jpg",
+    "category": "Món chính",
+    "keywords": [
+      "mâm cơm ngày Tết",
+      "bò xào bông cải cà rốt",
+      "bánh tét chiên giòn",
+      "đậu hũ chiên vàng"
+    ],
+    "servings": "3-4 người ăn",
+    "prepTime": "15 phút",
+    "cookTime": "25 phút",
+    "ingredients": [
+      "1/2 đòn bánh tét, cắt khoanh dày vừa ăn",
+      "2 bìa đậu hũ trắng, cắt khối vuông",
+      "200g thịt bò thăn, thái lát mỏng",
+      "1/2 cây bông cải xanh, cắt miếng vừa ăn",
+      "1/2 củ cà rốt, thái lát mỏng",
+      "100g nấm linh chi trắng, cắt bỏ gốc",
+      "3 tép tỏi, băm nhỏ",
+      "3 muỗng canh dầu ăn",
+      "Gia vị: hạt nêm, tiêu xay, dầu hào vừa khẩu vị"
+    ],
+    "steps": [
+      {
+        "title": "Chiên bánh tét giòn",
+        "description": "Đun nóng dầu ăn trong chảo, xếp các khoanh bánh tét vào chiên ở lửa vừa cho đến khi vàng giòn đều hai mặt rồi gắp ra rổ lưới cho ráo dầu."
+      },
+      {
+        "title": "Chiên đậu hũ vàng",
+        "description": "Làm nóng kỹ chiếc chảo sạch rồi mới cho dầu ăn vào, thả từng miếng đậu hũ trắng vào chiên và trở đều các mặt đến khi vàng giòn rồi gắp ra đĩa."
+      },
+      {
+        "title": "Xào sơ thịt bò",
+        "description": "Phi thơm tỏi băm trong chảo, cho thịt bò thái lát vào đảo nhanh tay cho vừa chín tới rồi trút riêng ra đĩa để giữ độ mềm ngọt."
+      },
+      {
+        "title": "Xào rau củ và hoàn thành",
+        "description": "Cho bông cải xanh, cà rốt và nấm linh chi trắng vào chảo đảo đều, tiếp theo trút phần thịt bò đã xào vào đảo chung, nêm nếm gia vị vừa miệng rồi bày ra đĩa dùng kèm bánh tét chiên và đậu hũ."
+      }
+    ],
+    "tips": [
+      "Làm nóng chảo inox đủ độ trước khi cho dầu ăn sẽ giúp chiên bánh tét và đậu hũ không bị dính đáy chảo.",
+      "Xào thịt bò riêng cho vừa chín tới rồi mới trộn chung với rau củ giúp thịt mềm, không bị dai."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-25"
   }
 ]
