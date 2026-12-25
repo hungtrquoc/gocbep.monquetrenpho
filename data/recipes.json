@@ -11145,5 +11145,57 @@
     ],
     "published": true,
     "updatedAt": "2026-12-25"
+  },
+  {
+    "slug": "sup-ga-ngo-nam-sanh-min-thanh-ngot-de-lam-tai-nha",
+    "videoId": "2NLJOkh3AwQ",
+    "title": "Súp Gà Ngô Nấm Sánh Mịn Thanh Ngọt Dễ Làm Tại Nhà",
+    "excerpt": "Súp gà ngô nấm là món khai vị quen thuộc với độ sánh mịn mượt mà cùng vị ngọt tự nhiên từ thịt gà và rau củ. Chỉ với vài bước đơn giản, bạn đã có ngay tô súp nóng hổi, đầy ắp nhân ngon miệng cho cả gia đình.",
+    "coverImage": "https://i.ytimg.com/vi/2NLJOkh3AwQ/hqdefault.jpg",
+    "category": "Món nước",
+    "keywords": [
+      "cách làm súp gà",
+      "súp gà ngô nấm",
+      "súp gà trứng"
+    ],
+    "servings": "3-4 người ăn",
+    "prepTime": "15 phút",
+    "cookTime": "15 phút",
+    "ingredients": [
+      "300g ức gà luộc chín, xé sợi nhỏ",
+      "1 lít nước dùng gà",
+      "100g bắp ngọt tách hạt",
+      "100g nấm thái hạt lựu nhỏ",
+      "1/2 củ cà rốt thái hạt lựu nhỏ",
+      "1 quả trứng gà đánh tan",
+      "2 thìa canh bột năng hòa tan với 4 thìa canh nước",
+      "1 ít rau mùi (ngò rí) thái nhỏ",
+      "Gia vị: muối, hạt nêm, tiêu xay vừa ăn"
+    ],
+    "steps": [
+      {
+        "title": "Sơ chế nguyên liệu",
+        "description": "Thịt ức gà luộc chín xé thành sợi nhỏ vừa ăn. Bắp ngọt tách hạt, nấm và cà rốt rửa sạch thái hạt lựu nhỏ, trứng gà đập ra chén đánh tan đều."
+      },
+      {
+        "title": "Nấu rau củ với nước dùng",
+        "description": "Đun sôi nồi nước dùng gà trên bếp rồi cho bắp ngọt, nấm và cà rốt vào nấu cùng. Khi nước sôi bùng lại, dùng muôi hớt sạch lớp bọt để nước súp trong hơn."
+      },
+      {
+        "title": "Cho thịt gà và tạo độ sánh",
+        "description": "Thả phần thịt gà xé vào nồi súp đang sôi. Hòa tan bột năng với nước lọc rồi rót từ từ vào nồi, khuấy đều tay cho nước súp sánh mịn."
+      },
+      {
+        "title": "Tạo vân trứng và hoàn thành",
+        "description": "Rót chén trứng gà đánh tan vào nồi theo vòng tròn, dùng đũa khuấy nhẹ để tạo vân trứng tơ đẹp mắt. Rắc thêm rau mùi thái nhỏ và tiêu xay rồi múc ra tô thưởng thức."
+      }
+    ],
+    "tips": [
+      "Hớt bọt kỹ sau khi cho nấm và rau củ giúp nồi súp trong và giữ được vị ngọt thanh tự nhiên.",
+      "Hòa tan kỹ bột năng với nước nguội và đổ từ từ kết hợp khuấy đều để súp sánh mượt, không bị vón cục.",
+      "Rót trứng nhẹ tay theo một chiều khi nước súp sôi lăn tăn để tạo vân trứng mỏng đẹp."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-25"
   }
 ]
