@@ -10082,5 +10082,58 @@
     ],
     "published": true,
     "updatedAt": "2026-12-25"
+  },
+  {
+    "slug": "ca-kho-thit-ba-chi-mem-thom-dua-com",
+    "videoId": "3-ArVZIwfcE",
+    "title": "Cá Kho Thịt Ba Chỉ Mềm Thơm Đưa Cơm",
+    "excerpt": "Cá kho thịt ba chỉ được ướp và kho gọn trong một chiếc chảo nên tiết kiệm tối đa thời gian nấu nướng. Từng lát cá thấm vị quyện cùng thịt ba chỉ béo mềm và nước kho sánh vàng cực kỳ bắt cơm. Công thức đơn giản, ít bước, ai cũng có thể vào bếp làm ngay cho bữa cơm gia đình.",
+    "coverImage": "https://i.ytimg.com/vi/3-ArVZIwfcE/hqdefault.jpg",
+    "category": "Món chính",
+    "keywords": [
+      "cách làm cá kho thịt ba chỉ",
+      "cá kho thịt ba chỉ",
+      "món kho đưa cơm"
+    ],
+    "servings": "3-4 người ăn",
+    "prepTime": "10 phút",
+    "cookTime": "20 phút",
+    "ingredients": [
+      "500g cá cắt khoanh (cá hú hoặc cá ba sa)",
+      "200g thịt ba chỉ, cắt miếng vừa ăn",
+      "2 củ hành tím, 3 tép tỏi băm nhỏ",
+      "3-4 trái ớt tươi",
+      "3 muỗng canh nước mắm",
+      "1.5 muỗng canh đường",
+      "1 muỗng canh nước màu",
+      "1 muỗng canh dầu ăn",
+      "1/2 muỗng cà phê hạt nêm",
+      "1/2 muỗng cà phê tiêu xay",
+      "150ml nước lọc"
+    ],
+    "steps": [
+      {
+        "title": "Ướp cá và thịt trong chảo",
+        "description": "Xếp cá cắt khoanh và thịt ba chỉ vào chảo. Thêm hành tỏi băm, đường, hạt nêm, nước mắm, dầu ăn và nước màu rồi đeo bao tay trộn đều cho cá và thịt thấm gia vị."
+      },
+      {
+        "title": "Trở mặt cá và thêm nước",
+        "description": "Bắc chảo lên bếp đun lửa vừa cho gia vị sôi nhẹ, dùng đũa trở nhẹ từng lát cá để thấm đều hai mặt. Đổ nước lọc vào ngang nửa mặt cá rồi cho thêm ớt trái."
+      },
+      {
+        "title": "Đậy nắp kho liu riu",
+        "description": "Đậy nắp chảo và kho ở lửa vừa để cá và thịt ba chỉ chín mềm. Khi nước kho bắt đầu rút bớt, mở nắp tiếp tục đun cho nước sánh lại."
+      },
+      {
+        "title": "Rắc tiêu và hoàn thành",
+        "description": "Rắc tiêu xay lên bề mặt, đun thêm một lát cho nước kho sánh vàng óng rồi tắt bếp. Múc cá và thịt ra tô cơm nóng, chan thêm nước kho và thưởng thức."
+      }
+    ],
+    "tips": [
+      "Ướp và kho trực tiếp trong cùng một chiếc chảo giúp tiết kiệm thời gian sơ chế và hạn chế rửa nhiều dụng cụ.",
+      "Trở cá nhẹ tay khi mới bắc lên bếp để lát cá giữ nguyên hình dáng, không bị nát."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-25"
   }
 ]
