@@ -10449,5 +10449,61 @@
     ],
     "published": true,
     "updatedAt": "2026-12-25"
+  },
+  {
+    "slug": "com-tron-thap-cam-va-bo-ham-noi-com-dien",
+    "videoId": "ZGVOQ0Xg8Vo",
+    "title": "Cơm Trộn Thập Cẩm Và Bò Hầm Nồi Cơm Điện",
+    "excerpt": "Cơm trộn thập cẩm kết hợp cùng bò hầm khoai tây cà rốt chỉ với một chiếc nồi cơm điện tiện lợi. Hạt cơm tơi dẻo quyện vị ngọt từ rau củ và thịt bò hầm mềm tan ăn kèm bánh mì cực kỳ bắt vị.",
+    "coverImage": "https://i.ytimg.com/vi/ZGVOQ0Xg8Vo/hqdefault.jpg",
+    "category": "Món chính",
+    "keywords": [
+      "cơm trộn thập cẩm",
+      "bò hầm nồi cơm điện",
+      "món ngon nồi cơm điện"
+    ],
+    "servings": "3-4 người ăn",
+    "prepTime": "15 phút",
+    "cookTime": "45 phút",
+    "ingredients": [
+      "2 chén gạo tẻ",
+      "300g thịt bò cắt khúc (đã ướp sẵn gia vị)",
+      "150g thịt nguội, cắt hạt lựu",
+      "1 trái bắp ngọt, tách hạt",
+      "100g đậu Hà Lan",
+      "2 củ cà rốt, một phần cắt hạt lựu và một phần cắt khúc",
+      "2 củ khoai tây, gọt vỏ và cắt khúc",
+      "5 tai nấm hương tươi, bỏ chân và cắt lát",
+      "2 muỗng canh nước sốt tương pha",
+      "Hành phi giòn và hành lá cắt nhỏ"
+    ],
+    "steps": [
+      {
+        "title": "Sơ chế nguyên liệu",
+        "description": "Cắt hạt lựu phần cà rốt và thịt nguội cho món cơm trộn, tách hạt bắp ngọt, bỏ chân nấm hương tươi và cắt lát. Cà rốt và khoai tây còn lại cắt khúc vừa ăn để hầm bò."
+      },
+      {
+        "title": "Vo gạo và xếp nhân cơm trộn",
+        "description": "Cho gạo vào lòng nồi cơm điện và vo sạch với nước. Xếp lần lượt đậu Hà Lan, bắp ngọt, cà rốt, nấm hương và thịt nguội lên trên bề mặt gạo."
+      },
+      {
+        "title": "Nấu cơm trộn thập cẩm",
+        "description": "Chan phần nước sốt tương pha lên trên nhân, châm thêm lượng nước vừa đủ rồi bật nút nấu cơm. Khi cơm chín, mở nắp trộn đều cho hạt cơm tơi dẻo và rắc hành phi giòn lên trên."
+      },
+      {
+        "title": "Hầm bò khoai tây cà rốt",
+        "description": "Cho thịt bò đã ướp vào lòng nồi, thêm cà rốt, khoai tây cắt khúc và đổ nước vừa ngập nguyên liệu. Đậy nắp và chọn chế độ hầm cho đến khi thịt bò mềm tan."
+      },
+      {
+        "title": "Hoàn thành và thưởng thức",
+        "description": "Mở nắp nồi bò hầm, rắc hành lá cắt nhỏ vào rồi múc ra tô dùng nóng kèm bánh mì."
+      }
+    ],
+    "tips": [
+      "Canh nước nấu cơm trộn ít hơn nấu cơm trắng một chút vì rau củ và nấm tươi sẽ tiết thêm nước khi chín.",
+      "Chọn phần thịt bò có xen chút gân hoặc mỡ như nạm bò để hầm bằng nồi cơm điện nhanh mềm tan mà không bị khô."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-25"
   }
 ]
