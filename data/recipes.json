@@ -7925,5 +7925,57 @@
     ],
     "published": true,
     "updatedAt": "2026-12-25"
+  },
+  {
+    "slug": "ba-chi-chao-rieng-la-moc-mat-gion-rum",
+    "videoId": "E7B2gvYKUw4",
+    "title": "Ba Chỉ Chao Riềng Lá Móc Mật Giòn Rụm",
+    "excerpt": "Ba chỉ chao riềng giòn rụm bên ngoài, mềm ngọt bên trong với lớp áo riềng sả thơm lừng. Kết hợp thêm lá móc mật chiên giòn giúp món ăn dậy mùi hấp dẫn, rất bắt cơm cho bữa tối gia đình.",
+    "coverImage": "https://i.ytimg.com/vi/E7B2gvYKUw4/hqdefault.jpg",
+    "category": "Món chính",
+    "keywords": [
+      "ba chỉ chao riềng",
+      "cách làm thịt ba chỉ chao riềng",
+      "ba chỉ chiên riềng sả"
+    ],
+    "servings": "3-4 người ăn",
+    "prepTime": "15 phút",
+    "cookTime": "15 phút",
+    "ingredients": [
+      "500g thịt ba chỉ, cắt miếng vừa ăn",
+      "100g riềng tươi xay nhuyễn",
+      "3 nhánh sả, thái lát mỏng",
+      "1 nắm lá móc mật tươi",
+      "2 trái ớt đỏ, thái lát",
+      "3 muỗng canh bột chiên giòn",
+      "1 muỗng cà phê hạt nêm",
+      "1 muỗng cà phê đường",
+      "1/2 muỗng cà phê tiêu xay",
+      "Dầu ăn (để chiên ngập dầu)"
+    ],
+    "steps": [
+      {
+        "title": "Sơ chế nguyên liệu",
+        "description": "Thái thịt ba chỉ thành miếng vừa ăn và cho vào tô. Sả và ớt rửa sạch rồi thái lát mỏng; lá móc mật nhặt sạch, để ráo."
+      },
+      {
+        "title": "Ướp thịt cùng gia vị và bột",
+        "description": "Cho sả thái lát, ớt, hạt nêm, đường, tiêu xay, bột chiên giòn và riềng xay lên tô thịt, sau đó trộn sơ cho các nguyên liệu quyện vào nhau."
+      },
+      {
+        "title": "Bóp trộn cùng lá móc mật",
+        "description": "Cho nắm lá móc mật tươi vào tô thịt, đeo bao tay rồi bóp trộn thật đều để từng miếng thịt thấm gia vị và áo đều riềng sả."
+      },
+      {
+        "title": "Chiên giòn thịt ba chỉ",
+        "description": "Làm nóng dầu ăn trong nồi, múc từng vá thịt cùng lá móc mật thả vào chiên ngập dầu. Đảo nhẹ tay đến khi thịt và lá chuyển màu vàng giòn thì gắp ra đĩa."
+      }
+    ],
+    "tips": [
+      "Dùng bột chiên giòn áo ngoài giúp riềng sả bám chặt vào miếng thịt và tạo lớp vỏ giòn lâu sau khi chiên.",
+      "Trộn lá móc mật tươi vào bóp cùng thịt trước khi chiên để tinh dầu lá thấm đều vào thịt và lá khi chiên lên cũng giòn thơm."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-25"
   }
 ]
