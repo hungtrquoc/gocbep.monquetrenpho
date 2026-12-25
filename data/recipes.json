@@ -10243,5 +10243,56 @@
     ],
     "published": true,
     "updatedAt": "2026-12-25"
+  },
+  {
+    "slug": "bun-tron-nuoc-tuong-toi-ot-dau-hu-tom-cha",
+    "videoId": "cPxH8EVdeWE",
+    "title": "Bún Trộn Nước Tương Tỏi Ớt Đậu Hũ Tôm Chả",
+    "excerpt": "Bún trộn nước tương tỏi ớt mát lành với đậu hũ chiên giòn, tôm ngọt thịt và chả lụa thơm bùi. Chỉ vài bước đơn giản, không cần pha xốt cầu kỳ, bạn đã có ngay tô bún trộn hấp dẫn cho bữa ăn nhanh gọn.",
+    "coverImage": "https://i.ytimg.com/vi/cPxH8EVdeWE/hqdefault.jpg",
+    "category": "Món nước",
+    "keywords": [
+      "cách làm bún trộn nước tương",
+      "bún trộn đậu hũ chiên",
+      "bún trộn thập cẩm đơn giản"
+    ],
+    "servings": "2 người ăn",
+    "prepTime": "10 phút",
+    "cookTime": "10 phút",
+    "ingredients": [
+      "300g bún tươi",
+      "2 miếng đậu hũ trắng",
+      "100g tôm tươi, luộc chín bóc vỏ",
+      "100g chả lụa, cắt lát vừa ăn",
+      "1/2 trái dưa leo, bào sợi",
+      "1 ít rau xà lách và rau thơm, rửa sạch cắt nhỏ",
+      "2 muỗng canh đậu phộng rang giã dập",
+      "4-5 muỗng canh nước tương tỏi ớt pha sẵn",
+      "Dầu ăn để chiên đậu hũ"
+    ],
+    "steps": [
+      {
+        "title": "Chiên vàng đậu hũ",
+        "description": "Làm nóng dầu ăn trong chảo, cho từng miếng đậu hũ trắng vào chiên ở lửa vừa và lật đều đến khi vàng giòn các mặt, gắp ra để ráo dầu."
+      },
+      {
+        "title": "Chuẩn bị nước tương trộn",
+        "description": "Rót nước tương tỏi ớt pha sẵn ra chén để dùng trực tiếp mà không mất thời gian băm tỏi ớt hay pha chế nhiều gia vị."
+      },
+      {
+        "title": "Xếp bún và topping ra tô",
+        "description": "Cho bún tươi vào tô cùng rau xà lách, dưa leo bào sợi, đậu hũ chiên, tôm luộc và chả lụa cắt lát."
+      },
+      {
+        "title": "Rưới xốt và trộn đều",
+        "description": "Rưới đều nước tương tỏi ớt lên khắp mặt tô bún, thêm chút đậu phộng rang rồi trộn đều cho sợi bún thấm xốt và thưởng thức."
+      }
+    ],
+    "tips": [
+      "Đợi dầu thật nóng mới thả đậu hũ vào để miếng đậu không bị dính chảo và giữ được độ giòn bên ngoài.",
+      "Trộn bún ngay trước khi ăn để rau dưa và đậu hũ chiên giữ được độ tươi giòn."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-25"
   }
 ]
