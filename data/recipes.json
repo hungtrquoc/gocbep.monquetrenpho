@@ -11401,5 +11401,56 @@
     ],
     "published": true,
     "updatedAt": "2026-12-25"
+  },
+  {
+    "slug": "bau-xao-tom-tuoi-gion-ngot-thanh-mat",
+    "videoId": "iCAdwENglQU",
+    "title": "Bầu Xào Tôm Tươi Giòn Ngọt Thanh Mát",
+    "excerpt": "Bầu xào tôm tươi là món xào dân dã nhưng lúc nào cũng chiều lòng cả nhà nhờ vị ngọt thanh của bầu non quyện cùng tôm giòn sần sật. Chỉ vài bước sơ chế gọn nhẹ và xào nhanh tay, bạn đã có ngay đĩa rau xào xanh mướt, thơm mùi hành tiêu cho bữa cơm gia đình.",
+    "coverImage": "https://i.ytimg.com/vi/iCAdwENglQU/hqdefault.jpg",
+    "category": "Món chính",
+    "keywords": [
+      "cách làm bầu xào tôm tươi",
+      "bầu xào tôm giòn ngọt",
+      "món xào cơm nhà"
+    ],
+    "servings": "2-3 người ăn",
+    "prepTime": "10 phút",
+    "cookTime": "10 phút",
+    "ingredients": [
+      "1 quả bầu non (khoảng 400g)",
+      "200g tôm tươi",
+      "2 củ hành khô",
+      "3 tép tỏi",
+      "2 nhánh hành lá",
+      "1 thìa cà phê bột nêm",
+      "1/2 thìa cà phê tiêu xay",
+      "1 thìa nước mắm",
+      "2 thìa dầu ăn"
+    ],
+    "steps": [
+      {
+        "title": "Sơ chế bầu và hành tỏi",
+        "description": "Bầu gọt sạch vỏ, rửa lại với nước rồi cắt thành từng miếng bán nguyệt vừa ăn. Hành khô và tỏi bóc vỏ, cho vào máy xay nhuyễn hoặc băm nhỏ; hành lá rửa sạch rồi thái khúc ngắn."
+      },
+      {
+        "title": "Sơ chế và ướp tôm",
+        "description": "Tôm tươi rửa sạch, bóc bỏ vỏ và phần đầu. Cho tôm vào tô ướp cùng 1 thìa cà phê bột nêm, 1/2 thìa cà phê tiêu xay, 1 thìa nước mắm và một ít hành tỏi băm nhuyễn cho thấm vị."
+      },
+      {
+        "title": "Phi thơm hành tỏi và xào tôm",
+        "description": "Làm nóng chảo với dầu ăn, cho phần hành tỏi còn lại vào phi thơm vàng. Trút tôm đã ướp vào đảo đều tay cho tới khi thịt tôm săn lại và chuyển màu hồng cam."
+      },
+      {
+        "title": "Xào bầu cùng tôm và hoàn thiện",
+        "description": "Cho bầu đã cắt miếng vào chảo tôm, đảo đều cho bầu chín tới và giữ được màu xanh mướt. Cuối cùng rắc hành lá lên trên, đảo nhẹ thêm vài lượt rồi tắt bếp, múc ra đĩa."
+      }
+    ],
+    "tips": [
+      "Nên xào tôm săn lại trước rồi mới cho bầu vào đảo nhanh tay để bầu không bị chín nhũn hay ra nhiều nước.",
+      "Chọn quả bầu non vỏ xanh tươi, cầm chắc tay sẽ cho món xào giòn ngọt tự nhiên và ít hạt."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-25"
   }
 ]
