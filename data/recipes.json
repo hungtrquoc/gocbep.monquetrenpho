@@ -8708,5 +8708,57 @@
     ],
     "published": true,
     "updatedAt": "2026-12-25"
+  },
+  {
+    "slug": "lau-trung-vit-lon-chua-cay-kim-chi-thom-nuc",
+    "videoId": "L3P1Vl_-2eM",
+    "title": "Lẩu Trứng Vịt Lộn Chua Cay Kim Chi Thơm Nức",
+    "excerpt": "Lẩu trứng vịt lộn chua cay kết hợp vị chua giòn của kim chi và mùi thơm đặc trưng từ lá gừng, rau răm rất bắt vị. Món ăn nấu nhanh gọn ngay bằng nồi điện nhưng vẫn đủ sức làm ấm bụng cả nhà trong những ngày mưa.",
+    "coverImage": "https://i.ytimg.com/vi/L3P1Vl_-2eM/hqdefault.jpg",
+    "category": "Món nước",
+    "keywords": [
+      "cách làm lẩu trứng vịt lộn chua cay",
+      "lẩu trứng vịt lộn kim chi",
+      "lẩu vịt lộn tại nhà"
+    ],
+    "servings": "2-3 người ăn",
+    "prepTime": "15 phút",
+    "cookTime": "20 phút",
+    "ingredients": [
+      "7 quả trứng vịt lộn",
+      "150g kim chi cải thảo",
+      "150g nấm rơm",
+      "1/4 quả dứa (thơm), cắt lát",
+      "2 quả cà chua, bổ múi cau",
+      "1 nhánh gừng tươi, thái sợi",
+      "1 quả khổ qua (mướp đắng) và rau ăn kèm tùy thích",
+      "1 nắm rau răm, mùi tàu và vài lá gừng",
+      "1 thìa canh sa tế",
+      "1 gói muối chấm Hảo Hảo, 1 thìa nước cốt chanh, 1 thìa cà phê tiêu xay"
+    ],
+    "steps": [
+      {
+        "title": "Luộc sơ trứng vịt lộn",
+        "description": "Cho trứng vịt lộn vào nồi nước, đậy nắp luộc sơ đến khoảng 70% để phần lòng trứng định hình trước khi nấu lẩu."
+      },
+      {
+        "title": "Sơ chế rau nấm và gừng",
+        "description": "Thái sợi gừng tươi, cắt gọn nấm rơm, rửa sạch lá gừng, rau răm, mùi tàu cùng dứa và cà chua."
+      },
+      {
+        "title": "Nấu nước lẩu chua cay",
+        "description": "Phi thơm gừng thái sợi với chút dầu ăn, cho cà chua và dứa vào xào sơ rồi trút kim chi vào đảo đều, sau đó châm nước và thêm 1 thìa sa tế."
+      },
+      {
+        "title": "Thả trứng và pha muối chấm",
+        "description": "Khi nước lẩu sôi thì xé nhỏ nấm, bóc vỏ trứng vịt lộn thả vào nồi cùng rau răm, mùi tàu và lá gừng. Trộn muối Hảo Hảo với nước cốt chanh và tiêu xay để chấm kèm."
+      }
+    ],
+    "tips": [
+      "Luộc trứng đạt khoảng 70% trước khi bóc vào nồi giúp trứng giữ được độ béo mềm, không bị nát hoặc khô khi đun thêm.",
+      "Cho thêm lá gừng cùng rau răm và mùi tàu ở bước cuối giúp nước lẩu thơm dịu và cân bằng vị rất tốt."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-25"
   }
 ]
