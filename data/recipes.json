@@ -8296,5 +8296,56 @@
     ],
     "published": true,
     "updatedAt": "2026-12-25"
+  },
+  {
+    "slug": "canh-ca-nau-su-hao-thi-la-ngot-thanh",
+    "videoId": "ZmV3la-PBaA",
+    "title": "Canh Cá Nấu Su Hào Thì Là Ngọt Thanh",
+    "excerpt": "Canh cá nấu su hào thơm dịu mùi thì là với phần nước dùng đỏ au từ cà chua và thịt cá săn chắc không hề bị nát. Chỉ thêm một bước đun sôi nước riêng trước khi nấu, bạn đã có ngay tô canh ngọt thanh cho bữa cơm gia đình.",
+    "coverImage": "https://i.ytimg.com/vi/ZmV3la-PBaA/hqdefault.jpg",
+    "category": "Món nước",
+    "keywords": [
+      "canh cá nấu su hào",
+      "cách nấu canh cá không tanh",
+      "canh cá thì là"
+    ],
+    "servings": "3-4 người ăn",
+    "prepTime": "15 phút",
+    "cookTime": "20 phút",
+    "ingredients": [
+      "500g cá trắm hoặc cá chép, cắt khúc vừa ăn",
+      "1 củ su hào, gọt vỏ thái thanh vừa ăn",
+      "2 quả cà chua, bổ múi cau",
+      "2 củ hành tím, thái lát mỏng",
+      "1 nắm nhỏ hành lá và thì là, cắt nhỏ",
+      "1 lít nước lọc",
+      "2 thìa canh dầu ăn",
+      "Gia vị cơ bản: muối, nước mắm, hạt nêm (tùy khẩu vị)"
+    ],
+    "steps": [
+      {
+        "title": "Sơ chế nguyên liệu",
+        "description": "Rửa sạch các khúc cá rồi để ráo nước. Su hào gọt bỏ vỏ, thái thành những thanh dài vừa ăn; hành lá và thì là cắt khúc nhỏ; cà chua bổ múi cau."
+      },
+      {
+        "title": "Áp chảo sơ cá",
+        "description": "Làm nóng ít dầu ăn trên chảo, cho từng khúc cá vào áp chảo đến khi hai mặt vàng nhẹ rồi gắp cá xếp sang một chiếc nồi riêng."
+      },
+      {
+        "title": "Xào cà chua và đun nước dùng",
+        "description": "Dùng lại chiếc chảo vừa áp chảo cá để phi thơm hành tím thái lát, sau đó cho cà chua vào xào mềm. Chế nước vào chảo đun sôi lên để cà chua ra màu đẹp."
+      },
+      {
+        "title": "Nấu canh và hoàn thành",
+        "description": "Đổ phần nước cà chua đang sôi từ chảo vào nồi cá, hớt sạch bọt để nước canh trong. Cho su hào vào nấu chín vừa tới, nêm nếm lại rồi rắc hành lá, thì là vào là hoàn tất."
+      }
+    ],
+    "tips": [
+      "Áp chảo sơ cá trước khi nấu giúp miếng cá săn chắc, giữ nguyên khúc đẹp mắt và giảm mùi tanh.",
+      "Đun sôi nước cà chua trong chảo rồi mới đổ vào nồi cá giúp nước dùng ngọt thanh và không làm cá bị bở.",
+      "Chỉ thả hành lá và thì là vào ở bước cuối để rau giữ được màu xanh tươi và hương thơm tự nhiên."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-25"
   }
 ]
