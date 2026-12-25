@@ -7487,5 +7487,61 @@
     ],
     "published": true,
     "updatedAt": "2026-12-25"
+  },
+  {
+    "slug": "banh-troi-tau-nong-hoi-cho-ngay-gio-mua",
+    "videoId": "GrPPEiBvEuU",
+    "title": "Bánh Trôi Tàu Nóng Hổi Cho Ngày Gió Mùa",
+    "excerpt": "Bát bánh trôi tàu nóng hổi ngát thơm hương gừng và lá dứa, vỏ nếp mềm dẻo quyện nhân vừng đen bùi béo. Món quà vặt ngọt lành làm ấm lòng trong những ngày se lạnh.",
+    "coverImage": "https://i.ytimg.com/vi/GrPPEiBvEuU/hqdefault.jpg",
+    "category": "Bánh & Ăn vặt",
+    "keywords": [
+      "cách làm bánh trôi tàu",
+      "bánh trôi tàu vừng đen",
+      "chè trôi nước đường thốt nốt"
+    ],
+    "servings": "3-4 người ăn",
+    "prepTime": "30 phút",
+    "cookTime": "25 phút",
+    "ingredients": [
+      "400g bột gạo nếp",
+      "40g bột năng",
+      "100g đậu xanh bóc vỏ",
+      "50g vừng đen (mè đen)",
+      "80ml nước cốt dừa",
+      "50g đường cát trắng",
+      "2 viên đường thốt nốt",
+      "1 củ gừng thái sợi",
+      "1 bó lá dứa",
+      "Đậu phộng rang giã nhỏ, dừa nạo sợi ăn kèm"
+    ],
+    "steps": [
+      {
+        "title": "Làm nhân bánh",
+        "description": "Ngâm đậu xanh 2 tiếng rồi hấp chín. Vừng đen rửa sạch, rang thơm. Cho vừng đen, đậu xanh, 80ml nước cốt dừa và 50g đường vào máy xay nhuyễn mịn."
+      },
+      {
+        "title": "Nhào bột",
+        "description": "Trộn bột nếp với bột năng, rót từ từ nước nóng vào nhào đều tay đến khi thành khối bột dẻo mịn, không dính tay."
+      },
+      {
+        "title": "Nặn bánh",
+        "description": "Ngắt từng viên bột dàn mỏng, cho nhân vừng đen vào giữa rồi khéo léo bọc kín lại, vo tròn đều."
+      },
+      {
+        "title": "Luộc bánh",
+        "description": "Đun sôi nồi nước, thả từng viên bánh vào luộc đến khi bánh nổi lên thì đun thêm khoảng 5 phút. Vớt bánh ra ngâm vào bát nước lạnh."
+      },
+      {
+        "title": "Nấu nước đường gừng và hoàn thành",
+        "description": "Đun sôi 2 lít nước cùng đường thốt nốt, gừng sợi và lá dứa. Thả bánh vào nấu cho ngấm đường, thêm chút nước bột năng loãng tạo độ sánh nhẹ. Múc ra bát, thêm dừa nạo, đậu phộng rang và nước cốt dừa rồi thưởng thức."
+      }
+    ],
+    "tips": [
+      "Nhào bột bằng nước nóng già giúp bột nếp dẻo dai và dễ nặn mà không bị chảy sệ.",
+      "Bánh luộc chín vớt ngay vào nước lạnh giúp vỏ bánh săn lại, không bị dính vào nhau."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-25"
   }
 ]
