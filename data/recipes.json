@@ -10672,5 +10672,55 @@
     ],
     "published": true,
     "updatedAt": "2026-12-25"
+  },
+  {
+    "slug": "bach-tuoc-nuong-cay-sa-te-gion-san-sat",
+    "videoId": "AeXzaZMjdiU",
+    "title": "Bạch Tuộc Nướng Cay Sa Tế Giòn Sần Sật",
+    "excerpt": "Bạch tuộc nướng cay phủ lớp sốt sa tế đỏ cam bắt mắt, vừa mở lò đã dậy mùi thơm nức mũi. Từng miếng bạch tuộc giòn sần sật, cuốn cùng rau xanh tươi mát và chấm đẫm tương ớt cực kỳ bắt vị.",
+    "coverImage": "https://i.ytimg.com/vi/AeXzaZMjdiU/hqdefault.jpg",
+    "category": "Món chính",
+    "keywords": [
+      "cách làm bạch tuộc nướng cay",
+      "bạch tuộc nướng sa tế",
+      "bạch tuộc nướng nồi chiên không dầu"
+    ],
+    "servings": "2-3 người ăn",
+    "prepTime": "15 phút",
+    "cookTime": "22 phút",
+    "ingredients": [
+      "500g bạch tuộc tươi, làm sạch",
+      "2 muỗng canh sa tế tôm",
+      "2 muỗng canh tương ớt",
+      "1 muỗng canh nước tương",
+      "1 quả dưa leo, cắt lát mỏng",
+      "100g rau xà lách và rau sống ăn kèm",
+      "2-3 tép tỏi, cắt lát mỏng",
+      "Tương ớt (để chấm kèm)"
+    ],
+    "steps": [
+      {
+        "title": "Sơ chế và ướp bạch tuộc",
+        "description": "Cho bạch tuộc đã làm sạch vào tô, thêm nước tương, tương ớt và sa tế tôm rồi dùng tay trộn bóp đều để gia vị phủ kín từng tua bạch tuộc."
+      },
+      {
+        "title": "Nướng bạch tuộc",
+        "description": "Xếp bạch tuộc đã thấm gia vị lên khay lưới, cho vào nồi chiên không dầu nướng trong khoảng 22 phút đến khi bề mặt lên màu đỏ cam óng ánh và dậy mùi thơm."
+      },
+      {
+        "title": "Bày mẹt và cắt miếng vừa ăn",
+        "description": "Lót giấy nến lên mẹt tre, xếp sẵn dưa leo cắt lát, xà lách, tỏi lát và rau ăn kèm xung quanh rồi đặt bạch tuộc nướng lên, dùng kéo cắt thành từng miếng vừa gắp."
+      },
+      {
+        "title": "Thưởng thức cùng tương ớt",
+        "description": "Rót thêm chén tương ớt đặt giữa mẹt, gắp miếng bạch tuộc giòn sần sật chấm đẫm tương ớt hoặc cuốn cùng rau sống để thưởng thức ngay khi còn nóng."
+      }
+    ],
+    "tips": [
+      "Nên xoa bóp đều hỗn hợp sa tế và tương ớt quanh các kẽ tua để bạch tuộc lên màu đẹp và thấm vị hơn khi nướng.",
+      "Canh thời gian nướng khoảng 20-22 phút vừa đủ giúp bạch tuộc chín tới, giữ được độ giòn sần sật bên trong mà không bị dai."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-25"
   }
 ]
