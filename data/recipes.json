@@ -8451,5 +8451,57 @@
     ],
     "published": true,
     "updatedAt": "2026-12-25"
+  },
+  {
+    "slug": "goi-cuon-tom-thit-cham-mam-nem-gion-mat",
+    "videoId": "drRioePUHJQ",
+    "title": "Gỏi Cuốn Tôm Thịt Chấm Mắm Nêm Giòn Mát",
+    "excerpt": "Gỏi cuốn tôm thịt là món cuốn thanh mát, kết hợp hài hòa giữa tôm ngọt, thịt mềm, rau củ giòn sần sật và bún tươi. Chấm cùng chén mắm nêm thơm nồng giúp bữa ăn thêm lạ miệng và đỡ ngán.",
+    "coverImage": "https://i.ytimg.com/vi/drRioePUHJQ/hqdefault.jpg",
+    "category": "Gỏi & Nộm",
+    "keywords": [
+      "gỏi cuốn tôm thịt",
+      "cách làm gỏi cuốn mắm nêm",
+      "gỏi cuốn tại nhà"
+    ],
+    "servings": "2-3 người ăn",
+    "prepTime": "20 phút",
+    "cookTime": "15 phút",
+    "ingredients": [
+      "300g tôm tươi",
+      "300g thịt heo luộc (thịt đùi hoặc ba chỉ)",
+      "200g bún tươi",
+      "1 xấp bánh tráng cuốn gỏi",
+      "2 quả trứng gà (chiên mỏng cắt sợi)",
+      "1 củ cà rốt",
+      "1 quả dưa leo",
+      "1 cây xà lách tươi",
+      "2 nhánh sả, 1 củ gừng nhỏ",
+      "1 chai mắm nêm pha sẵn ăn liền"
+    ],
+    "steps": [
+      {
+        "title": "Luộc tôm và thịt với sả gừng",
+        "description": "Đun sôi nồi nước cùng vài nhánh sả đập dập và gừng thái lát, lần lượt cho tôm tươi và thịt heo vào luộc chín tới rồi vớt ra để ráo."
+      },
+      {
+        "title": "Sơ chế rau củ, thái thịt và bóc tôm",
+        "description": "Cà rốt gọt vỏ bào sợi nhỏ, dưa leo thái lát mỏng theo chiều dọc, xà lách rửa sạch để ráo nước. Thịt luộc để nguội rồi thái lát mỏng vừa ăn, tôm luộc bóc sạch vỏ."
+      },
+      {
+        "title": "Bày mẹt nguyên liệu và rót mắm nêm",
+        "description": "Xếp lần lượt cà rốt, dưa leo, xà lách, bún tươi, trứng chiên cắt sợi, thịt luộc và tôm lên mẹt cho gọn đẹp, rồi rót mắm nêm pha sẵn ra chén nhỏ đặt vào giữa."
+      },
+      {
+        "title": "Cuốn gỏi và thưởng thức",
+        "description": "Làm mềm bánh tráng, xếp rau xà lách, dưa leo, cà rốt, bún, thịt và tôm vào rồi cuộn chặt tay, chấm cùng chén mắm nêm."
+      }
+    ],
+    "tips": [
+      "Luộc tôm và thịt cùng sả đập dập và gừng lát giúp khử mùi tanh và giữ mùi thơm tự nhiên.",
+      "Đợi thịt luộc nguội bớt rồi mới thái lát mỏng để miếng thịt gọn đẹp, không bị nát khi cuốn."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-25"
   }
 ]
