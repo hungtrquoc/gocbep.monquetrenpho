@@ -8503,5 +8503,52 @@
     ],
     "published": true,
     "updatedAt": "2026-12-25"
+  },
+  {
+    "slug": "khoai-tay-chien-bot-gion-rum-chien-hai-lan",
+    "videoId": "nHf4NDNVHqQ",
+    "title": "Khoai Tây Chiên Bột Giòn Rụm Chiên Hai Lần",
+    "excerpt": "Khoai tây chiên bột với lớp vỏ vàng ruộm giòn tan bên ngoài, bên trong vẫn giữ trọn độ mềm bùi tự nhiên. Chỉ cần pha bột chiên giòn sánh mịn rồi chiên hai lần, từng thanh khoai để lâu vẫn giữ nguyên độ giòn hấp dẫn.",
+    "coverImage": "https://i.ytimg.com/vi/nHf4NDNVHqQ/hqdefault.jpg",
+    "category": "Bánh & Ăn vặt",
+    "keywords": [
+      "cách làm khoai tây chiên giòn",
+      "khoai tây chiên bột",
+      "khoai tây chiên 2 lần"
+    ],
+    "servings": "2-3 người ăn",
+    "prepTime": "10 phút",
+    "cookTime": "15 phút",
+    "ingredients": [
+      "3 củ khoai tây lớn (khoảng 500g), gọt sạch vỏ",
+      "1 gói bột chiên giòn rau củ (100g)",
+      "120ml nước lọc",
+      "Dầu ăn (đủ để chiên ngập khoai)",
+      "Tương ớt hoặc tương cà ăn kèm"
+    ],
+    "steps": [
+      {
+        "title": "Cắt khoai tây",
+        "description": "Khoai tây gọt sạch vỏ, rửa sạch rồi cắt thành từng lát dày đều nhau, sau đó thái thành các thanh dài vừa ăn."
+      },
+      {
+        "title": "Pha bột chiên giòn",
+        "description": "Đổ bột chiên giòn ra tô, thêm nước lọc từ từ và dùng phới lồng khuấy đều tay đến khi thu được hỗn hợp bột vàng sánh mịn."
+      },
+      {
+        "title": "Nhúng bột và chiên lần một",
+        "description": "Gắp từng thanh khoai tây nhúng vào tô bột cho áo đều một lớp mỏng, rồi thả vào chảo dầu nóng chiên đến khi khoai chín vàng nhẹ thì vớt ra rổ để ráo dầu và nguội bớt."
+      },
+      {
+        "title": "Chiên lần hai và thưởng thức",
+        "description": "Thả khoai đã nguội bớt trở lại chảo dầu nóng, chiên thêm lần hai đến khi lớp vỏ phồng vàng ruộm và giòn lâu, vớt ra cho ráo dầu rồi bày ra đĩa chấm cùng tương ớt."
+      }
+    ],
+    "tips": [
+      "Chiên khoai hai lần (vớt ra để nguội bớt rồi chiên lại) giúp lớp vỏ phồng giòn lâu và không bị ỉu nhanh.",
+      "Pha bột có độ sánh sệt vừa phải để bột bám đều quanh thanh khoai mà không bị chảy tuột hay quá dày."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-25"
   }
 ]
