@@ -9872,5 +9872,56 @@
     ],
     "published": true,
     "updatedAt": "2026-12-25"
+  },
+  {
+    "slug": "canh-bau-nau-tom-thanh-ngot-de-lam-tai-nha",
+    "videoId": "iUZZU5mxENg",
+    "title": "Canh Bầu Nấu Tôm Thanh Ngọt Dễ Làm Tại Nhà",
+    "excerpt": "Canh bầu nấu tôm với thịt tôm giã dai thơm và nước dùng nấu từ đầu tôm ngọt tự nhiên, kết hợp cùng bầu non bào sợi xanh mướt. Công thức nhanh gọn, thanh mát rất hợp cho bữa cơm gia đình.",
+    "coverImage": "https://i.ytimg.com/vi/iUZZU5mxENg/hqdefault.jpg",
+    "category": "Món nước",
+    "keywords": [
+      "cách nấu canh bầu nấu tôm",
+      "canh bầu nấu tôm",
+      "canh bầu tôm giã"
+    ],
+    "servings": "2-3 người ăn",
+    "prepTime": "10 phút",
+    "cookTime": "10 phút",
+    "ingredients": [
+      "1 trái bầu non (khoảng 300g), gọt vỏ và bào sợi",
+      "200g tôm tươi, bóc vỏ giữ lại đầu tôm",
+      "2 củ hành tím, thái lát mỏng",
+      "2 nhánh hành lá, tách riêng đầu hành và phần lá thái nhỏ",
+      "1 muỗng canh dầu ăn",
+      "1 lít nước lọc",
+      "1 muỗng cà phê hạt nêm",
+      "1/2 muỗng cà phê tiêu xay"
+    ],
+    "steps": [
+      {
+        "title": "Giã thịt tôm",
+        "description": "Cho thịt tôm đã bóc vỏ vào cối cùng đầu hành lá và một ít hạt nêm, sau đó giã nhuyễn để thịt tôm dẻo và thơm hơn."
+      },
+      {
+        "title": "Nấu nước dùng từ đầu tôm",
+        "description": "Phi thơm hành tím thái lát với dầu ăn, cho đầu tôm vào đảo đều và nêm thêm gia vị. Đổ nước lọc vào đun sôi lấy vị ngọt tự nhiên, rồi vớt bỏ phần đầu tôm."
+      },
+      {
+        "title": "Thả thịt tôm giã vào nấu",
+        "description": "Dùng muỗng múc từng phần thịt tôm giã thả nhẹ vào nồi nước dùng, rắc thêm chút tiêu xay và nấu cho tôm chín nổi lên."
+      },
+      {
+        "title": "Cho bầu vào và hoàn thành",
+        "description": "Khi nước sôi lại, thả bầu bào sợi cùng hành lá thái nhỏ vào nồi, nấu nhanh tay cho bầu vừa chín tới rồi múc canh ra tô thưởng thức."
+      }
+    ],
+    "tips": [
+      "Xào thơm đầu tôm rồi nấu lấy nước dùng trước khi vớt bỏ giúp nước canh ngọt thanh tự nhiên.",
+      "Giã nhuyễn thịt tôm cùng đầu hành lá giúp viên tôm có độ dai, thơm và không bị tanh.",
+      "Chỉ nấu nhanh sau khi cho bầu bào sợi vào để giữ được màu xanh mướt và độ giòn ngọt."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-25"
   }
 ]
