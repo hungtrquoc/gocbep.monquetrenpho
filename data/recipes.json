@@ -9506,5 +9506,57 @@
     ],
     "published": true,
     "updatedAt": "2026-12-25"
+  },
+  {
+    "slug": "bo-xao-rau-cu-mem-ngot-gion-ngon",
+    "videoId": "Ax45xZ4ifvQ",
+    "title": "Bò Xào Rau Củ Mềm Ngọt Giòn Ngon",
+    "excerpt": "Bò xào rau củ là món ăn nhanh gọn với thịt bò mềm mướt kết hợp cùng bông cải xanh, ớt chuông đỏ và rau cần tây giòn ngọt. Chỉ mất vài bước sơ chế và xào nhanh trên lửa lớn là bạn đã có ngay đĩa đồ ăn nóng hổi, bắt mắt cho bữa cơm gia đình.",
+    "coverImage": "https://i.ytimg.com/vi/Ax45xZ4ifvQ/hqdefault.jpg",
+    "category": "Món chính",
+    "keywords": [
+      "cách làm bò xào rau củ",
+      "bò xào bông cải ớt chuông",
+      "món xào nhanh gọn"
+    ],
+    "servings": "2-3 người ăn",
+    "prepTime": "10 phút",
+    "cookTime": "10 phút",
+    "ingredients": [
+      "300g thịt bò tươi, thái lát mỏng",
+      "1/2 bông cải xanh (súp lơ xanh), cắt miếng vừa ăn",
+      "1/2 quả ớt chuông đỏ, thái sợi dài",
+      "1 nắm nhỏ rau cần tây và hành lá, cắt khúc",
+      "3 tép tỏi, băm nhỏ",
+      "2 thìa canh nước mắm",
+      "2 thìa canh dầu ăn",
+      "1 thìa cà phê bột nêm",
+      "1/2 thìa cà phê bột ngọt",
+      "1/2 thìa cà phê tiêu xay"
+    ],
+    "steps": [
+      {
+        "title": "Sơ chế nguyên liệu",
+        "description": "Cắt bông cải xanh thành miếng vừa ăn, thái sợi ớt chuông đỏ, cắt khúc rau cần tây và băm nhỏ hành tỏi. Thịt bò rửa sạch, để ráo rồi thái lát mỏng vừa ăn."
+      },
+      {
+        "title": "Ướp thịt bò",
+        "description": "Cho thịt bò vào tô, ướp cùng 1 thìa bột nêm, chút bột ngọt, 2 thìa nước mắm, 2 thìa dầu ăn, tỏi băm và tiêu xay rồi trộn đều cho thịt thấm gia vị."
+      },
+      {
+        "title": "Xào thịt bò lửa lớn",
+        "description": "Làm nóng chảo, cho thịt bò đã ướp vào đảo nhanh tay trên lửa lớn cho đến khi thịt vừa săn tái."
+      },
+      {
+        "title": "Xào chung rau củ và hoàn thiện",
+        "description": "Cho bông cải xanh và ớt chuông đỏ vào đảo đều cùng thịt bò đến khi rau chín tới, nêm lại gia vị cho vừa miệng rồi thả rau cần tây vào đảo nhanh và tắt bếp."
+      }
+    ],
+    "tips": [
+      "Ướp thịt bò cùng một ít dầu ăn giúp thịt giữ được độ ẩm, khi xào lên mềm mượt và không bị khô.",
+      "Xào thịt bò nhanh tay trên lửa lớn và chỉ cho rau cần tây vào lúc gần tắt bếp để rau giữ được màu xanh tươi và độ giòn."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-25"
   }
 ]
