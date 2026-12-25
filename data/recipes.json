@@ -7543,5 +7543,58 @@
     ],
     "published": true,
     "updatedAt": "2026-12-25"
+  },
+  {
+    "slug": "banh-tep-chien-khoai-mon-gion-rum-beo-bui",
+    "videoId": "OqGKFxRuiJA",
+    "title": "Bánh Tép Chiên Khoai Môn Giòn Rụm Béo Bùi",
+    "excerpt": "Bánh tép chiên khoai môn giòn tan nóng hổi, vị ngọt tự nhiên của tép đồng hòa cùng khoai môn bùi béo. Cuốn cùng bánh tráng, rau rừng chấm nước mắm chua ngọt ăn hoài không thấy ngán.",
+    "coverImage": "https://i.ytimg.com/vi/OqGKFxRuiJA/hqdefault.jpg",
+    "category": "Bánh & Ăn vặt",
+    "keywords": [
+      "cách làm bánh tép chiên",
+      "bánh tép khoai môn",
+      "món ăn vặt dễ làm",
+      "tép chiên giòn"
+    ],
+    "servings": "3-4 người ăn",
+    "prepTime": "15 phút",
+    "cookTime": "20 phút",
+    "ingredients": [
+      "200g tép đồng tươi",
+      "200g khoai môn (củ môn)",
+      "80g bột chiên giòn",
+      "200ml nước lọc",
+      "1/2 muỗng cà phê hạt nêm",
+      "1/2 muỗng cà phê tiêu xay",
+      "2 nhánh hành lá cắt nhỏ",
+      "Dầu ăn để chiên",
+      "Rau sống ăn kèm: xà lách, tía tô, húng quế, dưa leo",
+      "Bánh tráng cuốn và nước mắm chua ngọt"
+    ],
+    "steps": [
+      {
+        "title": "Sơ chế nguyên liệu",
+        "description": "Tép đồng rửa nhiều lần với nước cho sạch cặn bẩn, để ráo. Khoai môn gọt vỏ, dùng dao bào thành từng sợi mỏng dài. Rau sống các loại nhặt rửa sạch, vẩy ráo."
+      },
+      {
+        "title": "Pha bột và trộn nguyên liệu",
+        "description": "Cho bột chiên giòn vào tô cùng 200ml nước, khuấy đều cho tan mịn. Nêm vào nửa muỗng cà phê hạt nêm, nửa muỗng tiêu. Tiếp theo cho tép đồng, khoai môn bào sợi và hành lá vào trộn đều cho bột áo quanh nguyên liệu."
+      },
+      {
+        "title": "Chiên bánh giòn",
+        "description": "Đặt chảo lên bếp, cho nhiều dầu ăn và đun nóng. Dùng muôi múc từng phần bột tép khoai cho vào chảo dầu, dàn mỏng vừa phải. Chiên lửa vừa đến khi viền bánh se lại và mặt dưới vàng giòn thì lật mặt chiên vàng đều hai mặt."
+      },
+      {
+        "title": "Hoàn thành và thưởng thức",
+        "description": "Gắp bánh ra đĩa có lót giấy thấm dầu. Dùng bánh tráng cuốn bánh tép chiên giòn cùng rau sống các loại, chấm nước mắm tỏi ớt chua ngọt."
+      }
+    ],
+    "tips": [
+      "Dàn mỏng bột khi cho vào chảo giúp bánh chín đều và giòn rụm từ trong ra ngoài.",
+      "Không nên cho quá nhiều nước bột, chỉ cần lớp bột vừa đủ kết dính tép và khoai để bánh giữ được độ xốp giòn lâu."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-25"
   }
 ]
