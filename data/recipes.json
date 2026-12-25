@@ -8867,5 +8867,54 @@
     ],
     "published": true,
     "updatedAt": "2026-12-25"
+  },
+  {
+    "slug": "cai-thia-xao-nam-mo-gion-ngot-xanh-muot",
+    "videoId": "HvPTgkNl1lo",
+    "title": "Cải Thìa Xào Nấm Mỡ Giòn Ngọt Xanh Mướt",
+    "excerpt": "Cải thìa xào nấm mỡ là món rau đơn giản nhưng luôn khiến mâm cơm gia đình thêm tròn vị. Nhờ bí quyết chần sơ cùng chút dầu ăn và muối, cọng cải giữ được màu xanh mướt, giòn ngọt tự nhiên quyện cùng nấm thơm mùi tỏi phi.",
+    "coverImage": "https://i.ytimg.com/vi/HvPTgkNl1lo/hqdefault.jpg",
+    "category": "Món chính",
+    "keywords": [
+      "cách làm cải thìa xào nấm",
+      "cải thìa xào nấm mỡ",
+      "món rau xào ngon"
+    ],
+    "servings": "2-3 người ăn",
+    "prepTime": "10 phút",
+    "cookTime": "10 phút",
+    "ingredients": [
+      "300g cải thìa tươi, rửa sạch",
+      "150g nấm mỡ nâu, rửa sạch",
+      "3 tép tỏi, băm nhỏ",
+      "1,5 muỗng canh dầu hào",
+      "1 muỗng canh nước tương",
+      "1/2 muỗng cà phê muối",
+      "2 muỗng canh dầu ăn"
+    ],
+    "steps": [
+      {
+        "title": "Sơ chế nguyên liệu",
+        "description": "Cải thìa nhặt bỏ phần gốc già, tách bẹ và rửa thật sạch với nước rồi để ráo. Nấm mỡ làm sạch phần chân nấm, sau đó thái lát mỏng vừa ăn."
+      },
+      {
+        "title": "Chần cải thìa và nấm",
+        "description": "Đun sôi một nồi nước, cho vào nửa muỗng cà phê muối cùng một ít dầu ăn. Thả cải thìa vào chần nhanh đến khi cải vừa xanh mướt thì vớt ra ngay, rồi tiếp tục chần sơ phần nấm mỡ và vớt ra để ráo."
+      },
+      {
+        "title": "Xào nấm với nước sốt",
+        "description": "Làm nóng chảo với dầu ăn, cho tỏi băm vào phi thơm. Đổ phần nấm đã chần vào đảo đều, sau đó rưới hỗn hợp dầu hào và nước tương vào xào cho nấm ngấm đều gia vị."
+      },
+      {
+        "title": "Hoàn thành món ăn",
+        "description": "Cho toàn bộ cải thìa đã chần vào chảo nấm, đảo nhanh tay để cải áo đều lớp sốt bóng đẹp mà vẫn giữ được độ giòn. Tắt bếp, xếp cải ra đĩa và rưới phần nấm sốt lên trên."
+      }
+    ],
+    "tips": [
+      "Thêm chút muối và dầu ăn vào nước sôi khi chần giúp cọng cải thìa bóng đẹp và giữ màu xanh tươi lâu hơn.",
+      "Chần nhanh và đảo cải trên lửa lớn giúp rau chín tới, không bị ra nước hay bị nhũn."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-25"
   }
 ]
