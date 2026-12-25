@@ -11779,5 +11779,60 @@
     ],
     "published": true,
     "updatedAt": "2026-12-25"
+  },
+  {
+    "slug": "da-heo-rim-nuoc-dua-gion-deo-bat-com",
+    "videoId": "lCWtzKf6toU",
+    "title": "Da Heo Rim Nước Dừa Giòn Dẻo Bắt Cơm",
+    "excerpt": "Da heo rim nước dừa mang màu nâu cánh gián óng ả cùng hương thơm nức mũi của tỏi phi và hành lá. Từng miếng da heo giòn dẻo thấm đều sốt mặn ngọt hài hòa, ăn kèm cơm trắng nóng hổi là hết ý.",
+    "coverImage": "https://i.ytimg.com/vi/lCWtzKf6toU/hqdefault.jpg",
+    "category": "Món chính",
+    "keywords": [
+      "cách làm da heo rim nước dừa",
+      "da heo khìa nước dừa",
+      "món ngon từ da heo"
+    ],
+    "servings": "2-3 người ăn",
+    "prepTime": "15 phút",
+    "cookTime": "20 phút",
+    "ingredients": [
+      "500g da heo tươi",
+      "1 trái dừa tươi (lấy nước)",
+      "3 nhánh sả đập dập",
+      "3 củ hành tím",
+      "3 tép tỏi băm",
+      "2 trái ớt băm",
+      "2 nhánh hành lá cắt nhỏ",
+      "2 muỗng canh mỡ heo (hoặc dầu ăn)",
+      "2 muỗng canh nước mắm",
+      "1 muỗng canh tương ớt",
+      "1,5 muỗng canh đường",
+      "1 muỗng cà phê hạt nêm",
+      "1 muỗng cà phê muối (để luộc da heo)"
+    ],
+    "steps": [
+      {
+        "title": "Luộc sơ và cắt da heo",
+        "description": "Đun sôi nồi nước với sả, hành tím và một ít muối, cho da heo vào luộc chín tới rồi vớt ra rổ để ráo nước, sau đó cắt thành từng miếng vuông vừa ăn."
+      },
+      {
+        "title": "Phi thơm tỏi ớt và đảo săn da heo",
+        "description": "Làm nóng chảo với chút mỡ heo, cho tỏi và ớt băm vào phi vàng thơm rồi trút phần da heo đã cắt vào đảo đều tay cho săn lại."
+      },
+      {
+        "title": "Nêm gia vị và rim nước dừa",
+        "description": "Nêm đường, hạt nêm, nước mắm và tương ớt vào chảo, đảo đều cho thấm gia vị rồi đổ nước dừa tươi vào rim trên lửa vừa đến khi nước sốt kẹo sệt và bám bóng quanh miếng da heo."
+      },
+      {
+        "title": "Hoàn thiện món ăn",
+        "description": "Rắc thêm hành lá cắt nhỏ lên trên, đảo nhẹ rồi múc ra ăn nóng cùng cơm trắng và dưa leo."
+      }
+    ],
+    "tips": [
+      "Luộc da heo cùng sả, hành tím và muối giúp khử mùi hôi hiệu quả và giúp miếng da thơm hơn.",
+      "Dùng nước dừa tươi để rim sẽ tạo màu cánh gián đẹp tự nhiên và vị ngọt thanh mà không cần thêm nước màu."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-25"
   }
 ]
