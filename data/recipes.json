@@ -8608,5 +8608,55 @@
     ],
     "published": true,
     "updatedAt": "2026-12-25"
+  },
+  {
+    "slug": "thit-ba-chi-cuon-la-chuoi-hap-thom-mem",
+    "videoId": "yD3YKsisq8M",
+    "title": "Thịt Ba Chỉ Cuộn Lá Chuối Hấp Thơm Mềm",
+    "excerpt": "Thịt ba chỉ cuộn lá chuối mang đến một cách chế biến mới lạ cho miếng thịt heo quen thuộc, thay vì luộc trần thông thường. Từng khoanh thịt mềm ngọt, thoang thoảng mùi lá chuối và hành tím, ăn kèm củ kiệu muối và rau sống rất bắt cơm.",
+    "coverImage": "https://i.ytimg.com/vi/yD3YKsisq8M/hqdefault.jpg",
+    "category": "Món chính",
+    "keywords": [
+      "thịt ba chỉ cuộn lá chuối",
+      "ba chỉ hấp lá chuối",
+      "món ngon từ thịt ba chỉ"
+    ],
+    "servings": "3-4 người ăn",
+    "prepTime": "20 phút",
+    "cookTime": "40 phút",
+    "ingredients": [
+      "800g thịt ba chỉ rút sườn (chọn miếng vuông vắn, còn da)",
+      "50g hành tím (cắt lát mỏng)",
+      "3-4 tàu lá chuối tươi",
+      "Dây lạt và dây buộc thực phẩm",
+      "3 muỗng canh nước tương",
+      "1 muỗng canh hạt nêm",
+      "1 muỗng cà phê tiêu xay",
+      "Ăn kèm: củ kiệu muối, rau sống, dưa leo, nước mắm tỏi ớt"
+    ],
+    "steps": [
+      {
+        "title": "Sơ chế và ướp thịt",
+        "description": "Rửa sạch miếng thịt ba chỉ, dùng dao khứa nhẹ vài đường trên mặt thịt để gia vị dễ thấm. Cho nước tương, hạt nêm, tiêu xay và hành tím cắt lát lên bề mặt rồi xoa đều tay khắp miếng thịt."
+      },
+      {
+        "title": "Chần lá chuối và cuộn thịt",
+        "description": "Nhúng nhanh lá chuối qua chảo nước nóng để lá mềm dẻo, không bị rách khi gói. Trải lá chuối ra, đặt miếng thịt đã ướp vào giữa rồi cuộn tròn thật chắc tay."
+      },
+      {
+        "title": "Buộc dây và hấp chín",
+        "description": "Dùng dây lạt và dây buộc cố định chặt dọc theo đòn thịt để giữ dáng tròn đều. Mang cuộn thịt đi hấp cách thủy khoảng 35-40 phút cho đến khi thịt chín mềm và quyện hương lá chuối."
+      },
+      {
+        "title": "Cắt khoanh và thưởng thức",
+        "description": "Khi thịt chín, cắt bỏ lớp dây buộc, mở lá chuối rồi thái thành từng khoanh tròn vừa ăn. Bày ra đĩa cùng rau sống, dưa leo, củ kiệu muối và chén nước mắm tỏi ớt."
+      }
+    ],
+    "tips": [
+      "Nên chọn miếng thịt ba chỉ dày đều, tỷ lệ nạc mỡ xen kẽ để khi cuộn tròn cắt ra khoanh thịt đẹp mắt và không bị khô.",
+      "Chần sơ lá chuối qua nước nóng trước khi gói giúp lá dai mềm, dễ siết chặt tay mà không bị gãy rách."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-25"
   }
 ]
