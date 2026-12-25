@@ -8916,5 +8916,55 @@
     ],
     "published": true,
     "updatedAt": "2026-12-25"
+  },
+  {
+    "slug": "ba-chi-lac-sa-tac-chien-gion-thom-lung",
+    "videoId": "VnzVBCOBkHQ",
+    "title": "Ba Chỉ Lắc Sả Tắc Chiên Giòn Thơm Lừng",
+    "excerpt": "Ba chỉ lắc sả tắc là món ăn chơi lẫn món mặn đưa cơm đều cuốn hút nhờ lớp thịt chiên vàng giòn quyện cùng sả tắc thơm nức. Chỉ với vài bước đơn giản tại nhà, bạn đã có ngay đĩa thịt giòn rụm, chua cay hài hòa.",
+    "coverImage": "https://i.ytimg.com/vi/VnzVBCOBkHQ/hqdefault.jpg",
+    "category": "Món chính",
+    "keywords": [
+      "cách làm ba chỉ lắc sả tắc",
+      "ba chỉ chiên sả tắc",
+      "thịt ba chỉ lắc sả tắc"
+    ],
+    "servings": "2-3 người ăn",
+    "prepTime": "15 phút",
+    "cookTime": "20 phút",
+    "ingredients": [
+      "500g thịt ba chỉ",
+      "3-4 cây sả, thái lát mỏng",
+      "5-6 quả tắc (quất), cắt lát mỏng bỏ hạt",
+      "2-3 quả ớt tươi, thái lát",
+      "4-5 lá chanh, thái sợi nhỏ",
+      "1-2 muỗng canh muối gia vị trộn gỏi/nộm",
+      "Dầu ăn để chiên thịt"
+    ],
+    "steps": [
+      {
+        "title": "Chiên giòn thịt ba chỉ",
+        "description": "Đun nóng dầu ăn trong chảo, thả nguyên miếng thịt ba chỉ vào chiên ở lửa vừa cho đến khi hai mặt vàng giòn đều rồi gắp ra cho ráo dầu."
+      },
+      {
+        "title": "Sơ chế sả tắc và thái thịt",
+        "description": "Thái lát mỏng sả, tắc, ớt và cắt sợi nhỏ lá chanh. Thịt ba chỉ sau khi chiên thì thái thành từng miếng vừa ăn."
+      },
+      {
+        "title": "Trộn thịt với sả tắc",
+        "description": "Cho thịt đã thái vào thau, trút thêm sả, tắc, ớt, lá chanh rồi rắc muối gia vị lên trên, đeo bao tay trộn thật đều cho thấm."
+      },
+      {
+        "title": "Trình bày ra đĩa",
+        "description": "Xếp ba chỉ lắc sả tắc ra đĩa và thưởng thức ngay khi thịt còn nóng giòn."
+      }
+    ],
+    "tips": [
+      "Chiên nguyên miếng thịt trước khi thái giúp bên trong mềm ngọt mà phần bì vẫn giòn rụm.",
+      "Loại bỏ hạt tắc khi cắt lát để món ăn có vị chua thơm dịu, không bị đắng.",
+      "Dùng muối gia vị khô thay cho nước mắm pha giúp thịt không bị ra nước và giữ độ giòn lâu."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-25"
   }
 ]
