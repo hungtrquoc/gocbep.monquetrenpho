@@ -10888,5 +10888,52 @@
     ],
     "published": true,
     "updatedAt": "2026-12-25"
+  },
+  {
+    "slug": "banh-tom-chien-gion-cuon-rau-song-cham-mam-chua-ngot",
+    "videoId": "rZnf2uwQCFc",
+    "title": "Bánh Tôm Chiên Giòn Cuốn Rau Sống Chấm Mắm Chua Ngọt",
+    "excerpt": "Bánh tôm chiên giòn với lớp vỏ vàng ươm ôm trọn con tôm tươi ngọt thịt luôn là món ăn vặt khiến nhiều người mê mẩn. Chỉ cần cắt miếng vừa ăn, cuốn cùng xà lách rau thơm và chấm ngập nước mắm chua ngọt là tròn vị cho bữa xế cuối tuần.",
+    "coverImage": "https://i.ytimg.com/vi/rZnf2uwQCFc/hqdefault.jpg",
+    "category": "Bánh & Ăn vặt",
+    "keywords": [
+      "bánh tôm chiên giòn",
+      "cách ăn bánh tôm",
+      "bánh tôm cuốn rau sống"
+    ],
+    "servings": "3-4 người ăn",
+    "prepTime": "10 phút",
+    "cookTime": "5 phút",
+    "ingredients": [
+      "1 đĩa bánh tôm chiên giòn (10-12 cái)",
+      "1 cây xà lách tươi, rửa sạch để ráo",
+      "1 nắm rau thơm (húng lủi, rau quế)",
+      "1 chén nước mắm chua ngọt pha tỏi ớt băm",
+      "50g đồ chua bào sợi"
+    ],
+    "steps": [
+      {
+        "title": "Bày bánh tôm và rau sống",
+        "description": "Xếp bánh tôm chiên vàng giòn ra đĩa lớn, chuẩn bị kèm xà lách, rau thơm rửa sạch và một chén nước mắm tỏi ớt chua ngọt có đồ chua."
+      },
+      {
+        "title": "Cắt nhỏ bánh tôm",
+        "description": "Dùng kéo cắt đôi từng chiếc bánh tôm để phần vỏ giòn tách nhẹ, giúp dễ cuốn và vừa miệng hơn khi ăn."
+      },
+      {
+        "title": "Cuốn cùng xà lách và rau thơm",
+        "description": "Đặt nửa miếng bánh tôm lên lá xà lách tươi, thêm vài lá rau thơm rồi cuộn gọn lại trong lòng bàn tay."
+      },
+      {
+        "title": "Chấm nước mắm và thưởng thức",
+        "description": "Nhúng ngập cuộn bánh tôm vào chén nước mắm tỏi ớt chua ngọt để thấm đều hương vị rồi thưởng thức ngay khi bánh còn giòn."
+      }
+    ],
+    "tips": [
+      "Cắt bánh tôm bằng kéo ngay trước khi ăn để giữ được độ giòn của lớp vỏ ngoài.",
+      "Cuốn kèm nhiều xà lách, rau thơm và đồ chua giúp món ăn thanh mát, đỡ ngấy dầu."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-25"
   }
 ]
