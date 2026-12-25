@@ -8029,5 +8029,60 @@
     ],
     "published": true,
     "updatedAt": "2026-12-25"
+  },
+  {
+    "slug": "oc-hap-sa-tac-chua-cay-gion-san-sat",
+    "videoId": "gbCk7iRs1kU",
+    "title": "Ốc Hấp Sả Tắc Chua Cay Giòn Sần Sật",
+    "excerpt": "Ốc hấp sả tắc là món ăn vặt quen thuộc với phần thịt ốc giòn sần sật hòa quyện cùng nước dùng chua cay thơm nức mùi sả và lá chanh. Công thức pha nước hấp từ sa tế, tương ớt và nước cốt tắc giúp khử mùi tanh mà vẫn giữ trọn độ ngọt tự nhiên của ốc. Cuối tuần rảnh rỗi, bạn hãy làm ngay một dĩa nóng hổi để cả nhà cùng thưởng thức nhé.",
+    "coverImage": "https://i.ytimg.com/vi/gbCk7iRs1kU/hqdefault.jpg",
+    "category": "Bánh & Ăn vặt",
+    "keywords": [
+      "cách làm ốc hấp sả tắc",
+      "ốc bươu hấp sả tắc",
+      "ốc hấp chua cay"
+    ],
+    "servings": "2-3 người ăn",
+    "prepTime": "20 phút",
+    "cookTime": "15 phút",
+    "ingredients": [
+      "1kg ốc bươu tươi, ngâm rửa sạch bùn nhớt",
+      "500ml nước lọc",
+      "3-4 cây sả, thái lát mỏng",
+      "1 củ gừng nhỏ, thái lát",
+      "2 củ hành tím, thái lát",
+      "2-3 quả ớt tươi, thái lát",
+      "5-7 lá chanh tươi",
+      "3 quả tắc, vắt lấy nước cốt",
+      "2 thìa nước mắm",
+      "2 thìa tương ớt",
+      "1-2 thìa đường",
+      "1 thìa hạt nêm",
+      "1 thìa sa tế"
+    ],
+    "steps": [
+      {
+        "title": "Sơ chế nguyên liệu",
+        "description": "Ngâm rửa ốc bươu cho sạch bùn nhớt rồi để ráo nước. Sả, gừng, hành tím và ớt đem thái lát mỏng; tắc vắt lấy nước cốt và bỏ hạt."
+      },
+      {
+        "title": "Nấu nước dùng sả tắc",
+        "description": "Cho 500ml nước vào chảo cùng sả, gừng và hành tím thái lát. Nêm 2 thìa nước mắm, 1 thìa hạt nêm, 1 thìa sa tế, 2 thìa tương ớt, 1-2 thìa đường cùng nước cốt 3 quả tắc rồi đun sôi."
+      },
+      {
+        "title": "Hấp ốc với lá chanh",
+        "description": "Thả ốc vào nồi nước dùng đang sôi, thêm ớt thái lát và lá chanh rồi nấu đến khi ốc vừa chín tới và thấm đều vị chua cay."
+      },
+      {
+        "title": "Trình bày món ăn",
+        "description": "Dùng vợt vớt ốc ra dĩa, sau đó chan phần nước dùng sả tắc nóng hổi lên trên và thưởng thức ngay."
+      }
+    ],
+    "tips": [
+      "Ngâm ốc trước với nước vo gạo hoặc nước sạch pha vài lát ớt để ốc nhả sạch bùn đất.",
+      "Không nên nấu ốc quá lâu sau khi ốc mở miệng để phần thịt giữ được độ giòn, không bị dai."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-25"
   }
 ]
