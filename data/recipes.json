@@ -7648,5 +7648,48 @@
     ],
     "published": true,
     "updatedAt": "2026-12-25"
+  },
+  {
+    "slug": "canh-ca-khoai-nau-ca-chua-nhanh-gon",
+    "videoId": "K9t8fNk_abo",
+    "title": "Canh Cá Khoai Nấu Cà Chua Nhanh Gọn",
+    "excerpt": "Canh cá khoai nấu cà chua ngọt thanh, thịt cá mềm tan tự nhiên kết hợp rau thì là thơm lừng. Món canh vừa bổ dưỡng vừa chỉ mất mười lăm phút chế biến cho bữa ăn gia đình.",
+    "coverImage": "https://i.ytimg.com/vi/K9t8fNk_abo/hqdefault.jpg",
+    "category": "Món nước",
+    "keywords": [
+      "cách nấu canh cá khoai",
+      "canh cá khoai cà chua",
+      "món canh cá thanh mát"
+    ],
+    "servings": "2-3 người ăn",
+    "prepTime": "10 phút",
+    "cookTime": "10 phút",
+    "ingredients": [
+      "400g cá khoai tươi, làm sạch ruột",
+      "2 quả cà chua chín, cắt múi cau",
+      "1 bó nhỏ thì là và hành lá",
+      "2 trái ớt chỉ thiên",
+      "1 củ tỏi băm nhỏ",
+      "Gia vị: nước mắm, muối, hạt nêm, tiêu xay"
+    ],
+    "steps": [
+      {
+        "title": "Sơ chế và ướp cá",
+        "description": "Cá khoai rửa sạch, cắt khúc vừa ăn. Ướp cá cùng một muỗng nước mắm, tiêu xay và ớt băm nhỏ trong khoảng 10 phút."
+      },
+      {
+        "title": "Nấu nước canh",
+        "description": "Phi thơm tỏi băm, cho cà chua vào xào mềm tạo màu rồi thêm nước lọc vào đun sôi, nêm gia vị vừa ăn."
+      },
+      {
+        "title": "Nấu cá và hoàn thiện",
+        "description": "Khi nước sôi bùng, thả nhẹ cá khoai vào nấu sôi lại khoảng 3-4 phút cho cá chín tới, thêm hành lá và thì là cắt khúc rồi tắt bếp."
+      }
+    ],
+    "tips": [
+      "Thịt cá khoai rất mềm nên không khuấy đảo nhiều khi nấu để miếng cá được nguyên vẹn."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-25"
   }
 ]
