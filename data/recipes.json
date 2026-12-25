@@ -11347,5 +11347,59 @@
     ],
     "published": true,
     "updatedAt": "2026-12-25"
+  },
+  {
+    "slug": "canh-suon-nau-sau-chua-thanh-giai-nhiet",
+    "videoId": "mRF-2uwgQLg",
+    "title": "Canh Sườn Nấu Sấu Chua Thanh Giải Nhiệt",
+    "excerpt": "Canh sườn nấu sấu có phần nước dùng trong veo, vị chua dịu từ sấu xanh hòa cùng sườn non hầm mềm ngọt thịt. Món canh thanh mát, dễ ăn, rất hợp cho những ngày thời tiết oi bức.",
+    "coverImage": "https://i.ytimg.com/vi/mRF-2uwgQLg/hqdefault.jpg",
+    "category": "Món nước",
+    "keywords": [
+      "canh sườn nấu sấu",
+      "cách nấu canh sườn chua",
+      "canh chua sườn non mùa hè"
+    ],
+    "servings": "3-4 người ăn",
+    "prepTime": "25 phút",
+    "cookTime": "35 phút",
+    "ingredients": [
+      "500g sườn non, chặt miếng vừa ăn",
+      "5-6 trái sấu xanh",
+      "3 quả cà chua, bổ múi cau",
+      "1 nhánh gừng nhỏ, đập dập",
+      "3 củ hành tím, thái mỏng và băm nhỏ",
+      "Hành lá, rau thơm, giá đỗ ăn kèm",
+      "2 thìa cà phê nước mắm",
+      "1.5 thìa cà phê muối",
+      "1/2 thìa cà phê hạt nêm",
+      "1/2 thìa cà phê hạt tiêu",
+      "1 thìa canh dầu ăn"
+    ],
+    "steps": [
+      {
+        "title": "Sơ chế và chần sườn",
+        "description": "Rửa sạch sườn non rồi cho vào nồi nước sôi cùng gừng đập dập để chần sơ, giúp loại bỏ mùi hôi. Vớt sườn ra rổ để thật ráo nước."
+      },
+      {
+        "title": "Ướp và hầm sườn",
+        "description": "Ướp sườn với 1 thìa cà phê muối, 1 thìa cà phê nước mắm, 1/2 thìa cà phê hạt nêm, 1/2 thìa cà phê hạt tiêu và hành tím trong khoảng 20 phút. Sau đó cho sườn vào nồi đảo săn rồi thêm nước, hầm tới khi sườn mềm."
+      },
+      {
+        "title": "Sơ chế rau củ và xào cà chua",
+        "description": "Rửa sạch sấu xanh, cà chua bổ múi cau, hành lá và rau thơm thái nhỏ. Phi thơm hành khô rồi cho một nửa phần cà chua vào xào cùng 1 thìa cà phê nước mắm và 1/2 thìa cà phê muối cho nhanh mềm và lên màu."
+      },
+      {
+        "title": "Luộc dầm sấu và hoàn thành",
+        "description": "Luộc sấu trong nước dùng tới khi chín mềm rồi vớt ra tô dầm nhẹ lấy nước chua. Trút phần cà chua xào vào nồi sườn, từ từ chế nước dầm sấu vào chỉnh vị chua vừa khẩu vị, rắc hành lá và rau thơm lên trên rồi múc ra tô."
+      }
+    ],
+    "tips": [
+      "Chần sơ sườn cùng gừng đập dập giúp nước canh trong veo và không bị hôi.",
+      "Xào trước một nửa cà chua với chút nước mắm và muối giúp cà nhanh mềm và tạo màu đẹp cho nước dùng.",
+      "Cho nước dầm sấu vào từ từ ở bước cuối để dễ cân chỉnh độ chua vừa miệng."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-25"
   }
 ]
