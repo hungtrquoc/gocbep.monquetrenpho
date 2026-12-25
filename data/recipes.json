@@ -7871,5 +7871,59 @@
     ],
     "published": true,
     "updatedAt": "2026-12-25"
+  },
+  {
+    "slug": "tom-cuon-khoai-tay-chien-gion-vang-uom",
+    "videoId": "qeiZeb_CJuY",
+    "title": "Tôm Cuộn Khoai Tây Chiên Giòn Vàng Ươm",
+    "excerpt": "Tôm cuộn khoai tây là món ăn vặt cực kỳ bắt mắt với lớp vỏ sợi khoai tây giòn rụm bên ngoài và phần thịt tôm ngọt mềm bên trong. Chỉ với vài nguyên liệu quen thuộc trong bếp, bạn đã có thể làm ngay đĩa tôm chiên thơm ngon cho cả nhà nhâm nhi.",
+    "coverImage": "https://i.ytimg.com/vi/qeiZeb_CJuY/hqdefault.jpg",
+    "category": "Bánh & Ăn vặt",
+    "keywords": [
+      "tôm cuộn khoai tây",
+      "cách làm tôm cuộn khoai tây",
+      "món ăn vặt chiên giòn"
+    ],
+    "servings": "2-3 người ăn",
+    "prepTime": "20 phút",
+    "cookTime": "15 phút",
+    "ingredients": [
+      "300g tôm tươi (khoảng 10 con, rửa sạch, rút chỉ, lột vỏ chừa đuôi)",
+      "600g khoai tây (chia làm 2 phần)",
+      "50g bột bắp (thêm một ít để áo ngoài nếu bột dính)",
+      "1 muỗng cà phê muối (và ít muối để ngâm sợi khoai)",
+      "1 muỗng cà phê đường",
+      "1/2 muỗng cà phê tiêu xay",
+      "Dầu ăn (để chiên)"
+    ],
+    "steps": [
+      {
+        "title": "Sơ chế và ướp tôm",
+        "description": "Tôm rửa sạch, rút chỉ lưng rồi lột bỏ đầu và vỏ, giữ nguyên phần đuôi. Xếp tôm ra đĩa, rắc thêm một ít muối và tiêu xay để ướp cho vừa vị."
+      },
+      {
+        "title": "Chuẩn bị khoai tây hai kiểu",
+        "description": "Gọt vỏ và cắt lát 600g khoai tây rồi chia thành hai phần. Một phần bào thành sợi dài mỏng và ngâm với nước muối cho mềm để dễ cuốn; phần còn lại đem luộc chín mềm."
+      },
+      {
+        "title": "Nghiền khoai và trộn bột",
+        "description": "Cho phần khoai tây đã luộc mềm vào tô, dùng nĩa nghiền thật nhuyễn. Thêm 50g bột bắp, 1 muỗng muối và 1 muỗng đường rồi trộn đều thành khối bột mịn."
+      },
+      {
+        "title": "Bọc tôm và quấn sợi khoai",
+        "description": "Nếu thấy bột hơi dính tay thì lăn qua một lớp bột mỏng bên ngoài, nặn dẹp từng phần rồi đặt tôm vào giữa bọc kín lại, chừa phần đuôi. Tiếp theo, dùng sợi khoai tây đã ngâm mềm quấn đều kín quanh thân tôm."
+      },
+      {
+        "title": "Chiên giòn và hoàn thành",
+        "description": "Làm nóng dầu ở lửa vừa, thả các cuốn tôm vào chiên đến khi lớp khoai tây vàng ruộm và giòn đều. Vớt ra đĩa lót giấy thấm dầu và thưởng thức nóng cùng tương ớt."
+      }
+    ],
+    "tips": [
+      "Ngâm sợi khoai tây với nước muối giúp sợi khoai mềm dẻo hơn, khi quấn quanh tôm sẽ dễ ôm sát và không bị gãy.",
+      "Chiên ở lửa vừa giúp lớp vỏ ngoài vàng giòn lâu mà phần tôm bên trong vẫn chín tới và giữ được độ ngọt.",
+      "Áo thêm một lớp bột mỏng lên tay hoặc bề mặt khay khi nặn nếu khối khoai nghiền còn hơi dính."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-25"
   }
 ]
