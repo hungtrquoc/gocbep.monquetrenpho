@@ -7596,5 +7596,57 @@
     ],
     "published": true,
     "updatedAt": "2026-12-25"
+  },
+  {
+    "slug": "ga-hap-mam-nhi-tieu-xanh-thom-lung",
+    "videoId": "dOHnTjuV0iI",
+    "title": "Gà Hấp Mắm Nhĩ Tiêu Xanh Thơm Lừng",
+    "excerpt": "Món gà hấp mắm nhĩ với lớp da vàng óng ả, thịt gà mềm ngọt thấm đẫm vị mặn ngọt cay nồng của tiêu xanh và nước mắm truyền thống, ăn cùng chén muối ớt chanh ngon khó cưỡng.",
+    "coverImage": "https://i.ytimg.com/vi/dOHnTjuV0iI/hqdefault.jpg",
+    "category": "Món chính",
+    "keywords": [
+      "gà hấp mắm nhĩ",
+      "cách làm gà hấp nước mắm",
+      "gà hấp tiêu xanh"
+    ],
+    "servings": "4 người ăn",
+    "prepTime": "20 phút",
+    "cookTime": "35 phút",
+    "ingredients": [
+      "1 con gà ta (khoảng 1.3 - 1.5kg), làm sạch",
+      "5 nhánh tiêu xanh",
+      "50ml nước mắm nhĩ ngon",
+      "2 thìa canh đường",
+      "1 thìa cà phê bột ngọt và hạt tiêu xay",
+      "2 quả ớt sừng băm nhỏ",
+      "1 bó hành lá",
+      "10 lá chanh",
+      "150g nấm đùi gà mini",
+      "Gia vị làm muối chấm: muối hạt, ớt, tiêu, chanh"
+    ],
+    "steps": [
+      {
+        "title": "Pha sốt ướp gà",
+        "description": "Cho đường, hạt tiêu xay, bột ớt, tiêu xanh, ớt sừng băm nhỏ cùng nước mắm nhĩ và chút nước lọc vào tô, khuấy đều cho tan."
+      },
+      {
+        "title": "Ướp gà",
+        "description": "Rưới phần nước sốt mắm nhĩ lên toàn bộ con gà, xoa bóp đều trong và ngoài. Nhồi hành lá, lá chanh và vài nhánh tiêu xanh vào bụng gà rồi để thấm khoảng 30 phút."
+      },
+      {
+        "title": "Hấp gà",
+        "description": "Rải một lớp hành lá dày dưới đáy chảo hoặc nồi, đặt gà lên trên, xếp nấm đùi gà xung quanh, thêm vài lá chanh và chùm tiêu xanh. Đậy nắp kín, đun lửa nhỏ khoảng 30-35 phút cho gà chín đều bằng hơi nước ngọt tiết ra."
+      },
+      {
+        "title": "Làm muối chấm và hoàn thành",
+        "description": "Giã nát muối hạt, ớt và hạt tiêu trong cối, thêm nước cốt chanh và lá chanh thái chỉ. Chặt hoặc xé gà ra đĩa, chấm cùng muối ớt hoặc rưới nước sốt gà lên thưởng thức."
+      }
+    ],
+    "tips": [
+      "Không cần thêm nước khi hấp vì hành lá, nấm và gà sẽ tự tiết ra nước ngọt tự nhiên.",
+      "Chọn gà ta chắc thịt sẽ giúp da gà giòn dai và không bị bở nát khi hấp lửa nhỏ."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-25"
   }
 ]
