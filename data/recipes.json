@@ -11883,5 +11883,55 @@
     ],
     "published": true,
     "updatedAt": "2026-12-25"
+  },
+  {
+    "slug": "mam-com-3-mon-tom-rim-thit-trung-cuon-me-xao-dau",
+    "videoId": "Q63vIKY0NiE",
+    "title": "Mâm Cơm 3 Món: Tôm Rim Thịt, Trứng Cuộn & Mề Xào Đậu",
+    "excerpt": "Tôm rim thịt ba chỉ bóng bẩy kết hợp cùng trứng cuộn mềm mướt và mề gà xào đậu cô ve xanh giòn tạo nên mâm cơm gia đình tròn vị. Cả ba món đều chế biến nhanh gọn trên cùng một chiếc chảo chỉ trong ít phút.",
+    "coverImage": "https://i.ytimg.com/vi/Q63vIKY0NiE/hqdefault.jpg",
+    "category": "Món chính",
+    "keywords": [
+      "tôm rim thịt ba chỉ",
+      "trứng cuộn",
+      "mề gà xào đậu cô ve",
+      "mâm cơm 3 món"
+    ],
+    "servings": "2-3 người ăn",
+    "prepTime": "15 phút",
+    "cookTime": "25 phút",
+    "ingredients": [
+      "250g thịt ba chỉ, thái miếng vừa ăn",
+      "200g tôm tươi, bóc vỏ bỏ đầu",
+      "200g mề gà, làm sạch và thái lát mỏng",
+      "200g đậu cô ve, tước xơ cắt khúc xéo",
+      "3 quả trứng gà, đánh tan",
+      "2 củ hành tím băm, 3 tép tỏi băm",
+      "Dầu ăn, nước mắm, đường, hạt nêm, tiêu xay vừa đủ"
+    ],
+    "steps": [
+      {
+        "title": "Chiên trứng cuộn",
+        "description": "Làm nóng chảo rồi đổ phần trứng gà đã đánh tan vào láng đều mặt chảo. Khi trứng vừa se mặt dưới, dùng đũa và muỗng nhẹ nhàng cuộn tròn lại thành cuộn vàng mịn rồi gắp ra đĩa."
+      },
+      {
+        "title": "Xào mề gà với đậu cô ve",
+        "description": "Cho một ít dầu ăn và tỏi băm vào phi thơm, sau đó cho mề gà vào đảo đều trên lửa vừa đến khi săn lại. Tiếp tục trút đậu cô ve vào xào nhanh tay cho đậu chín tới và giữ được màu xanh giòn."
+      },
+      {
+        "title": "Xào săn thịt ba chỉ và tôm",
+        "description": "Cho dầu ăn vào chảo, phi thơm hành tím băm rồi cho thịt ba chỉ vào đảo đều cho đến khi miếng thịt săn cạnh và hơi xém vàng. Kế đến trút phần tôm tươi vào đảo cùng để tôm săn lại."
+      },
+      {
+        "title": "Rim tôm thịt lên màu cánh gián",
+        "description": "Nêm gia vị rim vừa ăn rồi hạ lửa vừa, đun liu riu để tôm và thịt ngấm đều. Khi nước sốt sánh kẹo, từng miếng thịt và con tôm phủ lớp màu cánh gián bóng bẩy thì tắt bếp và trút ra đĩa."
+      }
+    ],
+    "tips": [
+      "Nên xào mề gà săn trước rồi mới cho đậu cô ve vào đảo nhanh tay để mề gà chín kỹ mà đậu vẫn giòn ngọt, không bị thâm.",
+      "Khi rim tôm thịt, giữ lửa vừa ở giai đoạn cuối giúp phần nước sốt kẹo đều và áo màu đẹp mà không bị cháy khét."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-25"
   }
 ]
