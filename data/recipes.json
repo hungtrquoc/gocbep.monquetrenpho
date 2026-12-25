@@ -8658,5 +8658,55 @@
     ],
     "published": true,
     "updatedAt": "2026-12-25"
+  },
+  {
+    "slug": "ngheu-hap-sa-ot-thom-lung-ngot-nuoc",
+    "videoId": "zQs0lvpKClw",
+    "title": "Nghêu Hấp Sả Ớt Thơm Lừng Ngọt Nước",
+    "excerpt": "Nghêu hấp sả ớt là món ăn quen thuộc nhưng luôn khiến cả nhà xuýt xoa nhờ phần thịt nghêu ngọt thanh quyện cùng mùi sả, lá chanh và vị cay nhẹ của ớt. Chỉ mất vài phút chế biến gọn lẹ, bạn đã có ngay một nồi nghêu nóng hổi thơm nức.",
+    "coverImage": "https://i.ytimg.com/vi/zQs0lvpKClw/hqdefault.jpg",
+    "category": "Món chính",
+    "keywords": [
+      "cách làm nghêu hấp sả ớt",
+      "nghêu hấp sả lá chanh",
+      "món ngon từ nghêu"
+    ],
+    "servings": "2-3 người ăn",
+    "prepTime": "15 phút",
+    "cookTime": "10 phút",
+    "ingredients": [
+      "500g nghêu tươi, ngâm rửa sạch cát",
+      "4-5 cây sả (nửa cắt khúc đập dập, nửa thái lát mỏng)",
+      "2 quả ớt sừng đỏ, thái lát",
+      "1 nắm nhỏ rau húng lủi",
+      "4-5 lá chanh",
+      "150ml nước lọc",
+      "1 thìa cà phê đường",
+      "1 thìa cà phê hạt nêm"
+    ],
+    "steps": [
+      {
+        "title": "Lót sả và xếp nghêu",
+        "description": "Xếp các khúc sả cây xuống đáy nồi để tạo lớp lót thơm và chống dính, sau đó đổ phần nghêu đã làm sạch lên trên."
+      },
+      {
+        "title": "Thêm sả ớt và rau thơm",
+        "description": "Rải đều sả thái lát, ớt đỏ cắt lát, rau húng lủi và lá chanh lên khắp mặt nghêu."
+      },
+      {
+        "title": "Nêm gia vị và chế nước",
+        "description": "Cho đường và hạt nêm vào nồi rồi rưới đều nước lọc lên trên."
+      },
+      {
+        "title": "Đậy nắp hấp chín",
+        "description": "Đậy kín nắp nồi, đun sôi trên lửa vừa đến khi toàn bộ nghêu mở miệng và nước dùng sôi đều là hoàn thành."
+      }
+    ],
+    "tips": [
+      "Nên ngâm nghêu trước với nước vo gạo hoặc nước có vài lát ớt khoảng 30 phút để nghêu nhả hết cát.",
+      "Không nên hấp quá lâu sau khi nghêu đã mở miệng vì thịt nghêu dễ bị teo và dai."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-25"
   }
 ]
