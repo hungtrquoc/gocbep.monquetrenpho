@@ -11197,5 +11197,53 @@
     ],
     "published": true,
     "updatedAt": "2026-12-25"
+  },
+  {
+    "slug": "xoi-lac-dua-soi-beo-bui-deo-thom-tai-nha",
+    "videoId": "8DAxNZU7rTY",
+    "title": "Xôi Lạc Dừa Sợi Béo Bùi Dẻo Thơm Tại Nhà",
+    "excerpt": "Xôi lạc dừa sợi chinh phục vị giác nhờ hạt nếp dẻo bóng, lạc đỏ bùi ngậy và những sợi dừa tươi giòn ngọt. Chỉ với vài nguyên liệu quen thuộc cùng chiếc xửng hấp, bạn đã có ngay món xôi thơm lừng cho bữa sáng hay bữa xế.",
+    "coverImage": "https://i.ytimg.com/vi/8DAxNZU7rTY/hqdefault.jpg",
+    "category": "Món chay",
+    "keywords": [
+      "cách làm xôi lạc",
+      "xôi lạc dừa sợi",
+      "xôi lạc hấp xửng"
+    ],
+    "servings": "2-3 người ăn",
+    "prepTime": "4 giờ 15 phút",
+    "cookTime": "35 phút",
+    "ingredients": [
+      "500g gạo nếp",
+      "200g lạc đỏ",
+      "100g dừa tươi nạo sợi",
+      "1/2 thìa cà phê muối",
+      "1 thìa canh muối vừng (tùy chọn)",
+      "2 lá chuối để lót xửng hấp"
+    ],
+    "steps": [
+      {
+        "title": "Ngâm gạo nếp và lạc đỏ",
+        "description": "Ngâm gạo nếp trong nước khoảng 4 tiếng và ngâm lạc đỏ khoảng 2-3 tiếng để hạt nở mềm đều trước khi nấu."
+      },
+      {
+        "title": "Vo sạch và trộn muối",
+        "description": "Vo sạch gạo nếp và lạc đỏ sau khi ngâm, để ráo nước rồi cho chung vào khay, rắc thêm muối và dùng tay trộn đều."
+      },
+      {
+        "title": "Hấp xôi với lá chuối",
+        "description": "Lót lá chuối vào xửng hấp, cho hỗn hợp gạo lạc vào, dùng đũa xăm vài lỗ nhỏ giúp hơi nước tỏa đều rồi đậy nắp hấp chín."
+      },
+      {
+        "title": "Trộn dừa sợi và thưởng thức",
+        "description": "Khi xôi đã chín dẻo, rải dừa nạo sợi lên mặt và đảo đều tay, sau đó múc ra chén rắc thêm chút muối vừng rồi thưởng thức."
+      }
+    ],
+    "tips": [
+      "Dùng đũa xăm vài lỗ trên mặt gạo trước khi đậy nắp giúp hơi nước lưu thông đều, hạt xôi chín dẻo và không bị sượng.",
+      "Chỉ rải dừa sợi vào trộn khi xôi vừa chín tới để giữ được độ giòn ngọt và mùi thơm tự nhiên của dừa."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-25"
   }
 ]
