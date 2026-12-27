@@ -12291,5 +12291,59 @@
     ],
     "published": true,
     "updatedAt": "2026-12-27"
+  },
+  {
+    "slug": "vit-om-dua-ngot-thanh-thom-mem-dua-com",
+    "videoId": "CREIAUkWFOc",
+    "title": "Vịt Om Dứa Ngọt Thanh Thơm Mềm Đưa Cơm",
+    "excerpt": "Vịt om dứa có thịt vịt mềm thơm hòa cùng vị chua ngọt tự nhiên của dứa và hương sả gừng dễ chịu. Công thức đơn giản, dễ nấu tại nhà cho bữa cơm gia đình thêm tròn vị.",
+    "coverImage": "https://i.ytimg.com/vi/CREIAUkWFOc/hqdefault.jpg",
+    "category": "Món chính",
+    "keywords": [
+      "cách làm vịt om dứa",
+      "vịt om dứa",
+      "vịt um dứa",
+      "món ngon từ thịt vịt"
+    ],
+    "servings": "3-4 người ăn",
+    "prepTime": "35 phút",
+    "cookTime": "35 phút",
+    "ingredients": [
+      "1kg thịt vịt, chặt miếng vừa ăn",
+      "1 quả dứa (thơm) chín vừa, gọt vỏ bỏ mắt",
+      "2 nhánh sả, thái lát mỏng",
+      "3 củ hành tím, thái lát",
+      "1 nhánh nhỏ gừng, thái lát",
+      "2 nhánh hành lá, cắt nhỏ",
+      "1 quả ớt đỏ, thái lát",
+      "800ml nước lọc",
+      "1 muỗng canh hạt nêm",
+      "1/2 muỗng cà phê bột ngọt",
+      "1/2 muỗng cà phê tiêu xay"
+    ],
+    "steps": [
+      {
+        "title": "Ướp thịt vịt",
+        "description": "Cho thịt vịt đã chặt miếng vào tô cùng hành tím, sả thái lát, hạt nêm, bột ngọt và tiêu xay. Trộn đều tay rồi ướp khoảng 30 phút cho thịt thấm gia vị."
+      },
+      {
+        "title": "Sơ chế và xay dứa",
+        "description": "Dứa gọt sạch, thái lát vừa ăn rồi chia làm hai phần. Giữ lại một nửa để xào cùng thịt vịt, nửa còn lại cho vào máy xay nhuyễn."
+      },
+      {
+        "title": "Đảo săn và hầm vịt",
+        "description": "Cho thịt vịt đã ướp vào nồi đảo săn cùng dứa thái lát và vài lát gừng. Đổ nước lọc vào xâm xấp mặt thịt, đậy nắp hầm khoảng 30 phút cho vịt chín mềm."
+      },
+      {
+        "title": "Thêm dứa xay và hoàn thiện",
+        "description": "Mở nắp, đổ phần dứa xay nhuyễn vào nấu sôi cho nước dùng sánh vàng và dậy mùi thơm. Rắc thêm hành lá, ớt đỏ thái lát rồi múc ra tô thưởng thức."
+      }
+    ],
+    "tips": [
+      "Chia đôi lượng dứa để một nửa thái lát xào trước và một nửa xay nhuyễn cho vào sau giúp thịt vịt nhanh mềm và nước dùng lên màu vàng tự nhiên.",
+      "Ướp kỹ thịt vịt với hành tím, sả và thêm vài lát gừng khi nấu giúp khử mùi hôi hiệu quả."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-27"
   }
 ]
