@@ -16368,5 +16368,63 @@
     ],
     "published": true,
     "updatedAt": "2026-12-27"
+  },
+  {
+    "slug": "canh-chua-ca-nau-dua-thi-la-thanh-mat-de-lam",
+    "videoId": "LL2ljKvK3ik",
+    "title": "Canh Chua Cá Nấu Dứa Thì Là Thanh Mát Dễ Làm",
+    "excerpt": "Canh chua cá nấu dứa có vị chua dịu từ nước mẻ hòa cùng vị ngọt tự nhiên của dứa, cà chua và cá chiên sơ săn chắc. Công thức gọn nhẹ, ít bước thực hiện, rất hợp để đổi vị cho bữa cơm hằng ngày.",
+    "coverImage": "https://i.ytimg.com/vi/LL2ljKvK3ik/hqdefault.jpg",
+    "category": "Món nước",
+    "keywords": [
+      "cách nấu canh chua cá",
+      "canh chua cá nấu dứa",
+      "canh cá thì là"
+    ],
+    "servings": "3-4 người ăn",
+    "prepTime": "15 phút",
+    "cookTime": "20 phút",
+    "ingredients": [
+      "500g cá cắt khoanh (cá basa hoặc cá trắm), làm sạch để ráo",
+      "1/2 quả dứa (thơm), gọt vỏ cắt miếng vừa ăn",
+      "2 quả cà chua, bổ múi cau",
+      "2 củ hành tím, thái lát mỏng",
+      "1 nắm thì là và hành lá, rửa sạch cắt nhỏ",
+      "1/2 chén nước cơm mẻ lọc",
+      "1 lít nước lọc",
+      "2 muỗng canh dầu ăn",
+      "1 muỗng canh nước mắm",
+      "1 muỗng cà phê muối",
+      "1 muỗng cà phê hạt nêm"
+    ],
+    "steps": [
+      {
+        "title": "Chiên sơ cá",
+        "description": "Làm nóng chảo với một ít dầu ăn, cho từng khoanh cá vào chiên sơ hai mặt cho thịt săn lại rồi gắp ra để riêng."
+      },
+      {
+        "title": "Xào cà chua và dứa",
+        "description": "Phi thơm hành tím thái lát, cho cà chua bổ múi cau và dứa cắt miếng vào đảo đều. Nêm thêm muối, hạt nêm và nước mắm để phần rau củ ngấm gia vị."
+      },
+      {
+        "title": "Nấu nước canh",
+        "description": "Đổ nước lọc vào chảo cà chua dứa vừa xào, đậy nắp và đun trên lửa vừa đến khi nước sôi đều."
+      },
+      {
+        "title": "Nấu cá với nước mẻ",
+        "description": "Thả cá đã chiên sơ vào nồi nước canh đang sôi, nêm lại gia vị cho vừa miệng rồi rưới nước mẻ lọc vào. Đậy nắp nấu thêm vài phút cho cá chín mềm."
+      },
+      {
+        "title": "Hoàn thiện món canh",
+        "description": "Mở nắp, rắc thì là và hành lá cắt nhỏ vào đảo nhẹ cho dậy mùi thơm rồi tắt bếp, múc ra tô dùng nóng."
+      }
+    ],
+    "tips": [
+      "Chiên sơ cá trước khi nấu giúp từng khoanh cá săn chắc, không bị vỡ nát và giảm hẳn mùi tanh.",
+      "Rưới nước mẻ vào khi nước canh đã sôi giúp vị chua thanh dịu và hòa quyện đều hơn.",
+      "Chỉ cho thì là và hành lá ở bước cuối trước khi tắt bếp để giữ được màu xanh tươi và hương thơm."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-27"
   }
 ]
