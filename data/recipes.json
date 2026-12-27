@@ -16426,5 +16426,53 @@
     ],
     "published": true,
     "updatedAt": "2026-12-27"
+  },
+  {
+    "slug": "che-hat-ke-bi-do-tao-do-ngot-bui",
+    "videoId": "YaG77VxGh8A",
+    "title": "Chè Hạt Kê Bí Đỏ Táo Đỏ Ngọt Bùi",
+    "excerpt": "Chè hạt kê bí đỏ táo đỏ mang sắc vàng óng bắt mắt với vị ngọt thanh từ đường nâu và độ bùi béo tự nhiên của bí đỏ. Chỉ vài bước nấu đơn giản cùng hạt kê nếp vàng dẻo thơm, bạn đã có ngay chén chè nóng hổi bổ dưỡng cho cả nhà thưởng thức vào những ngày se lạnh.",
+    "coverImage": "https://i.ytimg.com/vi/YaG77VxGh8A/hqdefault.jpg",
+    "category": "Tráng miệng",
+    "keywords": [
+      "cách nấu chè hạt kê bí đỏ",
+      "chè kê táo đỏ đường nâu",
+      "chè hạt kê nếp vàng",
+      "món chè nóng bổ dưỡng"
+    ],
+    "servings": "2-3 người ăn",
+    "prepTime": "15 phút",
+    "cookTime": "25 phút",
+    "ingredients": [
+      "150g hạt kê nếp vàng",
+      "200g bí đỏ (đã gọt vỏ)",
+      "10-12 quả táo đỏ khô",
+      "60g đường nâu (2 viên, cắt nhỏ)",
+      "900ml nước lọc"
+    ],
+    "steps": [
+      {
+        "title": "Sơ chế nguyên liệu",
+        "description": "Vo sạch hạt kê nếp vàng với nước rồi chắt ráo. Bí đỏ cắt thành từng miếng nhỏ vừa ăn để nhanh chín nhừ. Táo đỏ dùng kéo cắt đôi và tách bỏ phần hạt bên trong."
+      },
+      {
+        "title": "Nấu mềm hạt kê",
+        "description": "Cho hạt kê đã vo sạch vào nồi cùng lượng nước vừa đủ, khuấy đều rồi đậy nắp đun ở lửa vừa cho đến khi hạt kê nở bung và sánh lại."
+      },
+      {
+        "title": "Hầm cùng bí đỏ và táo đỏ",
+        "description": "Khi hạt kê đã nở mềm, trút phần bí đỏ cắt miếng và táo đỏ bỏ hạt vào nồi, đảo đều rồi tiếp tục đậy nắp hầm cho tới khi bí đỏ chín nhừ, hòa quyện vào chè."
+      },
+      {
+        "title": "Nêm đường nâu và hoàn thiện",
+        "description": "Cho đường nâu cắt nhỏ vào nồi sau cùng, khuấy đều nhẹ tay cho đường tan hết và chè chuyển màu vàng nâu óng ả. Múc chè ra chén và thưởng thức khi còn nóng."
+      }
+    ],
+    "tips": [
+      "Nên cho đường nâu vào sau cùng khi hạt kê và bí đỏ đã chín nhừ để hạt kê nở bung đều, không bị sượng.",
+      "Cắt đôi và bỏ hạt táo đỏ trước khi nấu giúp chè giữ được vị ngọt thanh, không bị lẫn vị nhẫn và dễ ăn hơn."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-27"
   }
 ]
