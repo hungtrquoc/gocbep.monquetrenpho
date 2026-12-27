@@ -18840,5 +18840,56 @@
     ],
     "published": true,
     "updatedAt": "2026-12-27"
+  },
+  {
+    "slug": "dua-gia-chua-ngot-gion-rum-an-kem-thit-luoc",
+    "videoId": "DqTXePcpzrw",
+    "title": "Dưa Giá Chua Ngọt Giòn Rụm Ăn Kèm Thịt Luộc",
+    "excerpt": "Dưa giá là món ăn kèm thanh mát với sự kết hợp của giá đỗ giòn sần sật, lá hẹ thơm nồng và cà rốt ngọt dịu. Chỉ mất vài phút trộn trực tiếp cùng nước giấm đường, bạn đã có ngay đĩa dưa chua ngọt giải ngán cực kỳ hợp cho bữa cơm gia đình.",
+    "coverImage": "https://i.ytimg.com/vi/DqTXePcpzrw/hqdefault.jpg",
+    "category": "Gỏi & Nộm",
+    "keywords": [
+      "cách làm dưa giá",
+      "dưa giá chua ngọt",
+      "dưa giá giòn rụm"
+    ],
+    "servings": "3-4 người ăn",
+    "prepTime": "10 phút",
+    "cookTime": "5 phút",
+    "ingredients": [
+      "300g giá đỗ tươi, rửa sạch để ráo",
+      "50g lá hẹ, cắt khúc vừa ăn",
+      "1 củ cà rốt nhỏ, bào sợi",
+      "2 củ hành tím, thái lát mỏng",
+      "1 quả ớt đỏ, cắt lát",
+      "3 muỗng canh đường cát trắng",
+      "3 muỗng canh giấm gạo",
+      "3 muỗng canh nước lọc",
+      "1/2 muỗng cà phê muối"
+    ],
+    "steps": [
+      {
+        "title": "Xếp rau củ vào tô",
+        "description": "Cho giá đỗ đã rửa sạch vào tô lớn, lần lượt xếp thêm lá hẹ cắt khúc, cà rốt bào sợi và gốc hẹ lên trên."
+      },
+      {
+        "title": "Thêm hành ớt và gia vị",
+        "description": "Rải đều ớt cắt lát và hành tím thái lát lên mặt, sau đó cho trực tiếp đường, giấm, nước lọc và muối vào tô."
+      },
+      {
+        "title": "Trộn đều dưa giá",
+        "description": "Đeo bao tay thực phẩm rồi đảo trộn nhẹ nhàng từ dưới lên trên để đường muối tan hết và thấm đều vào rau củ."
+      },
+      {
+        "title": "Bày đĩa thưởng thức",
+        "description": "Gắp dưa giá ra đĩa, có thể bày kèm cùng thịt ba chỉ luộc thái lát mỏng để ăn chung cho đỡ ngán."
+      }
+    ],
+    "tips": [
+      "Để giá đỗ và hẹ thật ráo nước trước khi trộn giúp dưa giữ được độ giòn lâu hơn.",
+      "Trộn nhẹ tay vừa phải để cọng giá không bị dập nát hay ra nhiều nước."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-27"
   }
 ]
