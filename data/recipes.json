@@ -14319,5 +14319,55 @@
     ],
     "published": true,
     "updatedAt": "2026-12-27"
+  },
+  {
+    "slug": "canh-bau-nau-tom-xanh-muot-ngot-nuoc",
+    "videoId": "cW3o7AkVKWE",
+    "title": "Canh Bầu Nấu Tôm Xanh Mướt Ngọt Nước",
+    "excerpt": "Canh bầu nấu tôm là món canh thanh mát dễ ăn với sợi bầu giòn ngọt và nước dùng trong veo dậy mùi hành tiêu. Chỉ cần mẹo nhỏ xào săn tôm trước rồi tận dụng chính chảo đó đun nước, tô canh sẽ thơm ngon hơn hẳn mà làm cực nhanh.",
+    "coverImage": "https://i.ytimg.com/vi/cW3o7AkVKWE/hqdefault.jpg",
+    "category": "Món nước",
+    "keywords": [
+      "cách nấu canh bầu nấu tôm",
+      "canh bầu tôm băm",
+      "món canh thanh mát"
+    ],
+    "servings": "3-4 người ăn",
+    "prepTime": "10 phút",
+    "cookTime": "10 phút",
+    "ingredients": [
+      "1 quả bầu non (khoảng 400g), gọt vỏ và bào sợi",
+      "150g tôm tươi, bóc vỏ và băm nhỏ",
+      "2 củ hành tím, băm nhỏ",
+      "2 nhánh hành lá, thái nhỏ",
+      "700ml nước lọc",
+      "1 muỗng canh dầu ăn",
+      "1 muỗng cà phê hạt nêm",
+      "1/2 muỗng cà phê tiêu xay"
+    ],
+    "steps": [
+      {
+        "title": "Phi hành và xào tôm",
+        "description": "Làm nóng chảo với một ít dầu ăn, cho hành tím băm vào phi thơm rồi trút tôm băm vào đảo đều đến khi tôm săn lại và chuyển màu đỏ cam."
+      },
+      {
+        "title": "Vớt tôm và đun sôi nước",
+        "description": "Múc tôm đã xào ra tô, giữ lại phần dầu tôm bám trong chảo rồi châm nước lọc vào đun sôi bùng lên."
+      },
+      {
+        "title": "Nấu bầu và nêm gia vị",
+        "description": "Cho toàn bộ bầu bào sợi vào nồi nước đang sôi, nêm thêm hạt nêm cho vừa khẩu vị gia đình."
+      },
+      {
+        "title": "Trút tôm và hoàn thành",
+        "description": "Khi bầu vừa chín tới vẫn còn xanh mướt, đổ tôm xào vào lại chảo, rắc hành lá và tiêu xay lên trên rồi tắt bếp."
+      }
+    ],
+    "tips": [
+      "Xào tôm với hành tím trước rồi vớt ra và đun nước ngay trong chảo đó để giữ trọn vị ngọt và hương thơm cho nước canh.",
+      "Không nên nấu bầu quá lâu sau khi trút lại tôm để sợi bầu giữ được màu xanh đẹp mắt và độ giòn ngọt tự nhiên."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-27"
   }
 ]
