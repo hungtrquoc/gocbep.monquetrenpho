@@ -18468,5 +18468,54 @@
     ],
     "published": true,
     "updatedAt": "2026-12-27"
+  },
+  {
+    "slug": "canh-bau-nau-moc-tom-thanh-mat-ngot-nuoc",
+    "videoId": "xB-Pjv3REbs",
+    "title": "Canh Bầu Nấu Mọc Tôm Thanh Mát Ngọt Nước",
+    "excerpt": "Canh bầu mọc tôm là món canh giải nhiệt quen thuộc nhưng lại gây bất ngờ bởi viên mọc dai giòn sần sật. Chỉ cần quết kỹ tôm băm với giò sống rồi nấu cùng bầu bằm sợi, bạn sẽ có ngay tô canh trong veo, ngọt thanh tự nhiên.",
+    "coverImage": "https://i.ytimg.com/vi/xB-Pjv3REbs/hqdefault.jpg",
+    "category": "Món nước",
+    "keywords": [
+      "canh bầu mọc tôm",
+      "cách nấu canh bầu",
+      "canh bầu viên tôm thịt"
+    ],
+    "servings": "3-4 người ăn",
+    "prepTime": "15 phút",
+    "cookTime": "15 phút",
+    "ingredients": [
+      "1 quả bầu non (khoảng 500g)",
+      "200g tôm tươi bóc vỏ",
+      "150g giò sống",
+      "2 nhánh hành lá, cắt nhỏ",
+      "1/2 thìa cà phê tiêu xay",
+      "1 lít nước lọc hoặc nước dùng",
+      "Muối, hạt nêm vừa ăn"
+    ],
+    "steps": [
+      {
+        "title": "Sơ chế bầu và tôm",
+        "description": "Bầu gọt sạch vỏ, dùng dao bằm dọc quanh thân bầu rồi xắt thành sợi dài vừa ăn. Tôm tươi bóc vỏ, rút chỉ lưng rồi băm nhuyễn trên thớt."
+      },
+      {
+        "title": "Trộn và quết mọc tôm",
+        "description": "Cho tôm băm vào tô cùng giò sống và tiêu xay, đeo găng tay trộn rồi quết thật đều đến khi hỗn hợp dẻo dính và quyện vào nhau."
+      },
+      {
+        "title": "Nấu mọc chín trước",
+        "description": "Đun sôi nước trong nồi trên bếp, lần lượt thả từng viên mọc tôm vào nấu ở lửa vừa đến khi mọc săn lại và nổi lên."
+      },
+      {
+        "title": "Nấu bầu và hoàn thành",
+        "description": "Cho bầu xắt sợi vào nồi nấu đến khi bầu chuyển màu xanh trong vừa chín tới, nêm lại gia vị cho vừa miệng, rắc hành lá cắt nhỏ rồi múc ra tô."
+      }
+    ],
+    "tips": [
+      "Quết kỹ tôm băm với giò sống trước khi nấu giúp viên mọc kết dính chắc, ăn dai giòn mà không bị bở.",
+      "Chỉ cho bầu vào khi mọc đã chín để bầu không bị nát và giữ được độ ngọt mát."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-27"
   }
 ]
