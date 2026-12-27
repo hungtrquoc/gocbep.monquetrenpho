@@ -15503,5 +15503,59 @@
     ],
     "published": true,
     "updatedAt": "2026-12-27"
+  },
+  {
+    "slug": "ca-trao-kho-top-mo-tieu-xanh-beo-bui-dua-com",
+    "videoId": "JXbwOkeJTMU",
+    "title": "Cá Tráo Kho Tóp Mỡ Tiêu Xanh Béo Bùi Đưa Cơm",
+    "excerpt": "Cá tráo kho tóp mỡ mang hương vị mặn mà hài hòa, thịt cá mềm ngọt quyện cùng tóp mỡ giòn béo và tiêu xanh cay nhẹ. Chỉ vài bước đơn giản ngay trên gian bếp quen, bạn đã có ngay nồi cá kho óng ả cho bữa cơm gia đình.",
+    "coverImage": "https://i.ytimg.com/vi/JXbwOkeJTMU/hqdefault.jpg",
+    "category": "Món chính",
+    "keywords": [
+      "cách làm cá tráo kho tóp mỡ",
+      "cá tráo kho tiêu xanh",
+      "cá kho tóp mỡ đưa cơm"
+    ],
+    "servings": "2-3 người ăn",
+    "prepTime": "15 phút",
+    "cookTime": "25 phút",
+    "ingredients": [
+      "6 con cá tráo làm sạch (khoảng 500g)",
+      "50g tóp mỡ giòn",
+      "4 củ hành tím (băm nhỏ và thái lát)",
+      "2-3 nhánh tiêu xanh",
+      "3 trái ớt hiểm",
+      "2 nhánh hành lá cắt khúc",
+      "2 muỗng canh nước mắm",
+      "1 muỗng canh nước màu mật mía",
+      "1 muỗng cà phê bột canh",
+      "1/2 muỗng cà phê bột ngọt",
+      "2 muỗng canh dầu ăn",
+      "50ml nước lọc"
+    ],
+    "steps": [
+      {
+        "title": "Ướp cá thấm gia vị",
+        "description": "Cho 6 con cá tráo đã làm sạch và để ráo vào tô lớn. Thêm bột canh, bột ngọt, nước mắm và nước màu mật mía rồi trộn đều tay cho cá áo đều gia vị."
+      },
+      {
+        "title": "Phi thơm hành tím và xếp cá",
+        "description": "Làm nóng dầu ăn trong chảo, cho hành tím băm vào phi dậy mùi thơm. Xếp từng con cá đã ướp vào chảo rồi rưới hết phần nước ướp còn lại lên trên."
+      },
+      {
+        "title": "Thêm tóp mỡ và rau thơm",
+        "description": "Rải đều hành tím thái lát, ớt trái, tiêu xanh và tóp mỡ giòn lên mặt cá, chế thêm một ít nước lọc để cá không bị cháy đáy."
+      },
+      {
+        "title": "Kho cá lửa nhỏ",
+        "description": "Đậy nắp và kho liu riu ở lửa nhỏ đến khi nước sốt sánh kẹo, cá lên màu nâu óng đẹp, thêm hành lá cắt khúc rồi tắt bếp."
+      }
+    ],
+    "tips": [
+      "Dùng nước màu mật mía giúp cá lên màu nâu cánh gián tự nhiên và có vị ngọt dịu hài hòa.",
+      "Kho cá ở lửa nhỏ và đậy nắp giúp thịt cá chín mềm, thấm gia vị mà không bị nát."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-27"
   }
 ]
