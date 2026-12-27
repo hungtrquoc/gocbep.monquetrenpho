@@ -13743,5 +13743,55 @@
     ],
     "published": true,
     "updatedAt": "2026-12-27"
+  },
+  {
+    "slug": "ca-chien-gion-la-lot-thom-lung",
+    "videoId": "7SZdR78lW8E",
+    "title": "Cá Chiên Giòn Lá Lốt Thơm Lừng",
+    "excerpt": "Cá chiên giòn lá lốt vàng rụm bên ngoài, mềm ngọt bên trong, thoang thoảng hương thì là và lá lốt chiên giòn tan. Món mặn dễ làm cho bữa cơm gia đình thêm bắt vị mà chẳng tốn nhiều thời gian.",
+    "coverImage": "https://i.ytimg.com/vi/7SZdR78lW8E/hqdefault.jpg",
+    "category": "Món chính",
+    "keywords": [
+      "cách làm cá chiên giòn",
+      "cá chiên giòn lá lốt",
+      "cá chiên bột thì là"
+    ],
+    "servings": "2-3 người ăn",
+    "prepTime": "15 phút",
+    "cookTime": "15 phút",
+    "ingredients": [
+      "500g phi lê cá tươi, cắt lát vừa ăn",
+      "1 nắm lá lốt tươi, rửa sạch để ráo",
+      "150g bột chiên giòn tổng hợp",
+      "1 ít lá thì là tươi, băm nhỏ",
+      "1 thìa cà phê hạt nêm",
+      "1/2 thìa cà phê bột ngọt",
+      "Dầu ăn để chiên",
+      "Tương ớt ăn kèm"
+    ],
+    "steps": [
+      {
+        "title": "Sơ chế lá lốt và cá",
+        "description": "Rửa sạch lá lốt, để ráo nước rồi thái thành sợi nhỏ. Cá phi lê làm sạch, cắt thành từng lát xéo vừa ăn."
+      },
+      {
+        "title": "Tẩm bột và chiên lá lốt",
+        "description": "Cho lá lốt vào thau, rắc một lớp bột chiên giòn khô và xóc đều. Đun nóng dầu trong chảo rồi thả lá lốt vào chiên giòn, vớt ra xếp lên đĩa."
+      },
+      {
+        "title": "Pha bột thì là và tẩm cá",
+        "description": "Pha phần bột chiên còn lại với nước cho sánh mịn, thêm hạt nêm, bột ngọt và lá thì là băm nhỏ rồi cho cá vào trộn đều để bột áo kín miếng cá."
+      },
+      {
+        "title": "Chiên cá vàng giòn và trình bày",
+        "description": "Gắp từng miếng cá vào chảo dầu nóng chiên vàng giòn hai mặt, vớt ra giá cho ráo dầu rồi xếp lên lớp lá lốt chiên giòn và thưởng thức cùng tương ớt."
+      }
+    ],
+    "tips": [
+      "Chiên lá lốt với một lớp bột khô trước giúp lá giòn rụm lâu hơn và đỡ bắn dầu khi cho vào chảo.",
+      "Trộn lá thì là băm trực tiếp vào bột ướt vừa giúp át mùi tanh của cá vừa tạo mùi thơm hấp dẫn khi chiên."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-27"
   }
 ]
