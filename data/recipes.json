@@ -16841,5 +16841,54 @@
     ],
     "published": true,
     "updatedAt": "2026-12-27"
+  },
+  {
+    "slug": "canh-suon-ham-nam-bap-ngot-thanh-mat-de-nau",
+    "videoId": "E5w4ALmqsls",
+    "title": "Canh Sườn Hầm Nấm Bắp Ngọt Thanh Mát Dễ Nấu",
+    "excerpt": "Canh sườn hầm nấm bắp ngọt mang đến tô canh nóng hổi với nước dùng vàng ươm, ngọt thanh tự nhiên từ sườn non và nhiều loại nấm bổ dưỡng. Cách nấu đơn giản chỉ trong một chiếc nồi nhưng đủ làm bữa cơm gia đình thêm tròn vị.",
+    "coverImage": "https://i.ytimg.com/vi/E5w4ALmqsls/hqdefault.jpg",
+    "category": "Món nước",
+    "keywords": [
+      "canh sườn hầm nấm",
+      "cách nấu canh sườn bắp ngọt",
+      "canh sườn nấm bổ dưỡng"
+    ],
+    "servings": "3-4 người ăn",
+    "prepTime": "15 phút",
+    "cookTime": "35 phút",
+    "ingredients": [
+      "500g sườn non heo (chặt khúc vừa ăn, chần sơ nước sôi)",
+      "2 trái bắp ngọt (cắt khúc, chẻ miếng vừa ăn)",
+      "100g nấm hỗn hợp khô (đông trùng hạ thảo, nấm hương, nấm hầu thủ, nấm bụng dê, ngâm nở mềm)",
+      "3-4 lát gừng tươi",
+      "1.5 lít nước lọc",
+      "1 nhánh hành lá (cắt nhỏ)",
+      "1 muỗng cà phê hạt nêm hoặc muối (điều chỉnh theo khẩu vị)"
+    ],
+    "steps": [
+      {
+        "title": "Xếp nguyên liệu vào nồi",
+        "description": "Cho phần sườn non đã chần sơ vào đáy nồi, xếp tiếp bắp ngọt cắt khúc, vài lát gừng tươi và toàn bộ nấm hỗn hợp đã ngâm mềm lên trên."
+      },
+      {
+        "title": "Đổ nước và hầm canh",
+        "description": "Đổ nước lọc ngập mặt nguyên liệu rồi đậy kín nắp, đun sôi và hầm ở lửa vừa để sườn, bắp ngọt cùng các loại nấm tiết ra vị ngọt thanh tự nhiên."
+      },
+      {
+        "title": "Nêm gia vị và thêm hành lá",
+        "description": "Khi nồi canh sôi đều và nước dùng ngả màu vàng đẹp, mở nắp nêm gia vị vừa ăn, khuấy nhẹ cho tan rồi rắc hành lá cắt nhỏ lên trên."
+      },
+      {
+        "title": "Múc ra tô thưởng thức",
+        "description": "Múc sườn, bắp và các loại nấm ra tô lớn, chan ngập phần nước dùng nóng hổi lên trên và dùng ngay khi còn ấm nóng."
+      }
+    ],
+    "tips": [
+      "Chần sơ sườn với nước sôi trước khi hầm giúp nước canh trong và không bị hôi.",
+      "Ngâm nấm khô cho nở mềm và rửa sạch nhẹ nhàng để giữ trọn hương thơm khi hầm."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-27"
   }
 ]
