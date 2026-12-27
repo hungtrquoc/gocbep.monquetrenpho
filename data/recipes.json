@@ -14694,5 +14694,55 @@
     ],
     "published": true,
     "updatedAt": "2026-12-27"
+  },
+  {
+    "slug": "thit-luoc-cuon-banh-trang-cham-mam-nem-mat-lanh",
+    "videoId": "kw_c6Myy1ls",
+    "title": "Thịt Luộc Cuốn Bánh Tráng Chấm Mắm Nêm Mát Lành",
+    "excerpt": "Thịt luộc cuốn bánh tráng là món ăn thanh mát, kết hợp hài hòa giữa vị béo của thịt ba chỉ, trứng chiên với độ giòn chua nhẹ từ xoài và dưa leo. Chấm cùng chén mắm nêm thơm băm sánh sệt, món này cực hợp để đổi vị cho bữa cơm cuối tuần.",
+    "coverImage": "https://i.ytimg.com/vi/kw_c6Myy1ls/hqdefault.jpg",
+    "category": "Món chính",
+    "keywords": [
+      "thịt luộc cuốn bánh tráng",
+      "cách làm bánh tráng cuốn thịt luộc",
+      "thịt luộc chấm mắm nêm"
+    ],
+    "servings": "3-4 người ăn",
+    "prepTime": "20 phút",
+    "cookTime": "25 phút",
+    "ingredients": [
+      "500g thịt ba chỉ heo luộc chín, thái lát mỏng",
+      "2 bìa đậu hũ chiên vàng, cắt thanh dài",
+      "3 quả trứng gà chiên chín, cắt thanh dài",
+      "1 xấp bánh tráng cuốn",
+      "1 quả xoài xanh thái thanh dài",
+      "2 quả dưa leo bỏ ruột hoặc giữ nguyên, thái thanh dài",
+      "1 phần rau sống các loại (xà lách, tía tô, rau thơm)",
+      "1 chén mắm nêm pha sẵn có thơm băm"
+    ],
+    "steps": [
+      {
+        "title": "Xếp mẹt đồ cuốn",
+        "description": "Chuẩn bị mẹt tre lót giấy sạch, xếp lần lượt rau sống, đậu hũ chiên, dưa leo, xoài, trứng chiên và thịt ba chỉ luộc theo từng phần gọn gàng."
+      },
+      {
+        "title": "Bày mắm nêm",
+        "description": "Đổ mắm nêm pha sẵn có thơm băm ra chén vừa, khuấy đều cho sánh mịn rồi đặt vào chính giữa mẹt đồ cuốn."
+      },
+      {
+        "title": "Cuốn bánh tráng",
+        "description": "Đặt lá bánh tráng ra đĩa, xếp rau sống lên trước rồi thêm xoài, dưa leo, đậu hũ chiên, trứng chiên và thịt ba chỉ vào giữa, sau đó cuốn tròn thật chắc tay."
+      },
+      {
+        "title": "Thưởng thức",
+        "description": "Chấm ngập cuốn bánh tráng vào chén mắm nêm sánh đặc và thưởng thức ngay."
+      }
+    ],
+    "tips": [
+      "Thái thịt, đậu hũ, trứng, xoài và dưa leo thành thanh dài kích thước tương đồng để dễ cuốn chặt tay và đẹp mắt.",
+      "Dùng mắm nêm pha sẵn có thơm băm giúp tiết kiệm thời gian chuẩn bị mà vị vẫn hài hòa."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-27"
   }
 ]
