@@ -14591,5 +14591,58 @@
     ],
     "published": true,
     "updatedAt": "2026-12-27"
+  },
+  {
+    "slug": "canh-bi-do-thit-bam-thanh-ngot-de-nau",
+    "videoId": "QPixnL8MAMM",
+    "title": "Canh Bí Đỏ Thịt Bằm Thanh Ngọt Dễ Nấu",
+    "excerpt": "Canh bí đỏ thịt băm ngọt thanh, bí chín mềm quyện cùng thịt băm xào tỏi thơm nức. Chỉ với vài nguyên liệu quen thuộc và mấy bước đơn giản là bạn đã có ngay tô canh nóng hổi cho cả nhà.",
+    "coverImage": "https://i.ytimg.com/vi/QPixnL8MAMM/hqdefault.jpg",
+    "category": "Món nước",
+    "keywords": [
+      "cách nấu canh bí đỏ thịt băm",
+      "canh bí đỏ nấu nhanh",
+      "canh bí đỏ thịt bằm"
+    ],
+    "servings": "3-4 người ăn",
+    "prepTime": "10 phút",
+    "cookTime": "15 phút",
+    "ingredients": [
+      "300g bí đỏ, cắt lát mỏng vừa ăn",
+      "150g thịt heo băm",
+      "1 lít nước lọc",
+      "3 tép tỏi băm nhỏ",
+      "2 nhánh hành lá và ít rau thơm cắt nhỏ",
+      "1 muỗng canh dầu ăn",
+      "1 muỗng canh nước mắm",
+      "1/2 muỗng cà phê muối",
+      "1/2 muỗng cà phê đường",
+      "1 muỗng cà phê hạt nêm"
+    ],
+    "steps": [
+      {
+        "title": "Phi tỏi và xào thịt băm",
+        "description": "Làm nóng nồi với một muỗng canh dầu ăn, cho tỏi băm vào phi thơm rồi đổ thịt băm vào đảo đều tay đến khi thịt săn lại."
+      },
+      {
+        "title": "Nấu nước dùng và nêm gia vị",
+        "description": "Đổ nước lọc vào nồi thịt xào và đun sôi, sau đó nêm nước mắm, muối, đường và hạt nêm cho vừa khẩu vị."
+      },
+      {
+        "title": "Nấu bí đỏ và hớt bọt",
+        "description": "Cho bí đỏ cắt lát vào nồi nước đang sôi, nấu đến khi bí chín mềm và nhớ hớt sạch bọt để nước canh được trong."
+      },
+      {
+        "title": "Thêm hành ngò và hoàn thành",
+        "description": "Khi bí đỏ đã mềm, rắc hành lá và rau thơm cắt nhỏ vào nồi, khuấy nhẹ rồi múc ra tô thưởng thức khi còn nóng."
+      }
+    ],
+    "tips": [
+      "Xào săn thịt băm cùng tỏi phi trước khi đổ nước giúp thịt thơm và không bị vón cục.",
+      "Cắt bí đỏ thành lát mỏng giúp bí chín nhanh hơn, rút ngắn thời gian nấu.",
+      "Hớt sạch bọt nổi lên khi nấu bí giúp nước canh trong và thanh vị hơn."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-27"
   }
 ]
