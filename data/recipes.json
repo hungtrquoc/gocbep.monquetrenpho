@@ -13793,5 +13793,57 @@
     ],
     "published": true,
     "updatedAt": "2026-12-27"
+  },
+  {
+    "slug": "canh-suon-ham-rau-cu-ngot-thanh-de-nau-tai-nha",
+    "videoId": "eq8MVLpILOY",
+    "title": "Canh Sườn Hầm Rau Củ Ngọt Thanh Dễ Nấu Tại Nhà",
+    "excerpt": "Canh sườn hầm rau củ có vị ngọt tự nhiên từ xương sườn hòa cùng bắp ngọt, cà rốt, củ cải trắng, bí đỏ và bông cải xanh. Món canh thanh mát, dễ ăn, rất hợp cho bữa cơm gia đình hằng ngày.",
+    "coverImage": "https://i.ytimg.com/vi/eq8MVLpILOY/hqdefault.jpg",
+    "category": "Món nước",
+    "keywords": [
+      "cách nấu canh sườn rau củ",
+      "canh xương hầm rau củ",
+      "canh rau củ thanh mát"
+    ],
+    "servings": "3-4 người ăn",
+    "prepTime": "15 phút",
+    "cookTime": "30 phút",
+    "ingredients": [
+      "400g sườn non hoặc xương heo",
+      "150g bông cải xanh",
+      "1 trái bắp ngọt",
+      "1 củ cà rốt",
+      "1 củ cải trắng nhỏ",
+      "150g bí đỏ",
+      "1 ít hành lá và ngò rí",
+      "1.2 lít nước lọc",
+      "1 muỗng cà phê hạt nêm",
+      "1/2 muỗng cà phê muối"
+    ],
+    "steps": [
+      {
+        "title": "Sơ chế rau củ",
+        "description": "Rửa sạch bông cải xanh, bắp ngọt, cà rốt, củ cải trắng và bí đỏ, sau đó cắt khúc vừa ăn và tách bông cải thành từng nhánh nhỏ."
+      },
+      {
+        "title": "Hầm xương sườn",
+        "description": "Cho sườn heo vào nồi cùng lượng nước vừa đủ, đun sôi và hầm cho nước dùng tiết vị ngọt tự nhiên."
+      },
+      {
+        "title": "Nấu rau củ",
+        "description": "Cho bắp ngọt, cà rốt, củ cải trắng và bí đỏ vào nồi nước dùng nấu trước cho mềm, rồi mới thả bông cải xanh vào sau cùng."
+      },
+      {
+        "title": "Nêm nếm và hoàn thiện",
+        "description": "Nêm thêm hạt nêm và muối cho vừa khẩu vị, rắc hành lá cùng ngò rí thái nhỏ lên trên rồi tắt bếp."
+      }
+    ],
+    "tips": [
+      "Cho các loại củ lâu chín như bắp, cà rốt, củ cải vào nấu trước, bông cải xanh cho vào sau cùng để giữ độ giòn và màu xanh tươi.",
+      "Nêm gia vị nhẹ tay để giữ trọn vị ngọt tự nhiên từ sườn heo và rau củ."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-27"
   }
 ]
