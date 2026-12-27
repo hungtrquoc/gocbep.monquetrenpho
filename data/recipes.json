@@ -12657,5 +12657,53 @@
     ],
     "published": true,
     "updatedAt": "2026-12-27"
+  },
+  {
+    "slug": "gia-xao-long-me-ga-gion-ngot-dua-com",
+    "videoId": "3yqrclkp-Cw",
+    "title": "Giá Xào Lòng Mề Gà Giòn Ngọt Đưa Cơm",
+    "excerpt": "Giá xào lòng mề gà là món xào dân dã với sự kết hợp hài hòa giữa vị ngọt giòn của giá đỗ và độ sần sật của mề gà. Chỉ cần vài bước sơ chế nhanh gọn, bạn đã có ngay đĩa đồ xào thơm nức cho bữa cơm gia đình thêm tròn vị.",
+    "coverImage": "https://i.ytimg.com/vi/3yqrclkp-Cw/hqdefault.jpg",
+    "category": "Món chính",
+    "keywords": [
+      "giá xào lòng mề gà",
+      "cách làm lòng mề xào giá",
+      "món xào ngon dễ làm"
+    ],
+    "servings": "2-3 người ăn",
+    "prepTime": "15 phút",
+    "cookTime": "10 phút",
+    "ingredients": [
+      "300g lòng mề gà (mề gà, gan gà)",
+      "300g giá đỗ tươi",
+      "1 nhánh gừng tươi, thái lát",
+      "3 nhánh hành lá và rau mùi, cắt khúc",
+      "1 thìa cà phê hạt nêm",
+      "1 thìa canh dầu ăn"
+    ],
+    "steps": [
+      {
+        "title": "Chần sơ lòng mề gà",
+        "description": "Cho lòng mề gà vào tô cùng gừng thái lát và vài khúc đầu hành, rót nước sôi vào chần nhanh để khử mùi tanh rồi vớt ra để ráo."
+      },
+      {
+        "title": "Thái và khứa mề gà",
+        "description": "Đặt lòng mề lên thớt, thái miếng vừa ăn và khứa nhẹ các đường chéo lên phần mề gà để khi xào nhanh chín, giòn và đẹp mắt hơn."
+      },
+      {
+        "title": "Xào qua lòng mề gà",
+        "description": "Cho lòng mề vào chảo nóng, nêm hạt nêm vừa ăn rồi đảo đều tay trên lửa lớn cho đến khi lòng mề chín săn lại thì trút ra đĩa."
+      },
+      {
+        "title": "Xào giá và hoàn thành",
+        "description": "Cho giá đỗ vào chảo đảo nhanh trên lửa lớn, tiếp tục trút phần lòng mề đã xào vào trộn đều, rắc hành lá và rau thơm cắt khúc rồi tắt bếp dọn ra đĩa."
+      }
+    ],
+    "tips": [
+      "Chần nhanh lòng mề với nước sôi, gừng lát và đầu hành giúp khử mùi hiệu quả mà vẫn giữ được độ giòn.",
+      "Nên xào riêng giá đỗ nhanh tay trên lửa lớn rồi mới đổ lòng mề vào đảo chung để giá giòn ngọt, không bị ra nhiều nước."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-27"
   }
 ]
