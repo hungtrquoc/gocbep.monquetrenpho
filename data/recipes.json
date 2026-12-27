@@ -15722,5 +15722,59 @@
     ],
     "published": true,
     "updatedAt": "2026-12-27"
+  },
+  {
+    "slug": "canh-chua-tom-bac-ha-thanh-mat-de-nau",
+    "videoId": "-nbI2ciCmWM",
+    "title": "Canh Chua Tôm Bạc Hà Thanh Mát Dễ Nấu",
+    "excerpt": "Canh chua tôm thanh mát với vị chua dịu từ me, ngọt tự nhiên của tôm tươi cùng sắc xanh giòn của bạc hà, đậu bắp và giá đỗ. Chỉ cần vài bước sơ chế nhanh gọn và mẹo xào cà chua cùng thơm trước khi đổ nước, bạn đã có ngay nồi canh tròn vị cho bữa cơm gia đình.",
+    "coverImage": "https://i.ytimg.com/vi/-nbI2ciCmWM/hqdefault.jpg",
+    "category": "Món nước",
+    "keywords": [
+      "cách nấu canh chua tôm",
+      "canh chua tôm bạc hà",
+      "món canh thanh mát"
+    ],
+    "servings": "3-4 người ăn",
+    "prepTime": "15 phút",
+    "cookTime": "15 phút",
+    "ingredients": [
+      "300g tôm tươi, cắt râu rửa sạch",
+      "200g bạc hà (dọc mùng), tước vỏ rửa sạch cắt xéo",
+      "1/4 quả thơm (dứa), cắt miếng vừa ăn",
+      "2 quả cà chua, bổ múi cau",
+      "100g đậu bắp, cắt xéo",
+      "100g giá đỗ, rửa sạch",
+      "2 muỗng canh nước cốt me",
+      "1 củ hành tím băm, 1 ít tỏi phi",
+      "Rau thơm và ớt tươi cắt lát",
+      "1,2 lít nước lọc",
+      "Gia vị: 2 muỗng canh nước mắm, 1,5 muỗng canh đường, 1/2 muỗng cà phê muối, 1 muỗng canh dầu ăn"
+    ],
+    "steps": [
+      {
+        "title": "Sơ chế rau củ",
+        "description": "Rửa kỹ bạc hà dưới vòi nước để loại bỏ hết nhựa gây ngứa rồi cắt xéo vừa ăn. Cắt xéo đậu bắp, bổ múi cau cà chua, cắt nhỏ thơm và để riêng giá đỗ."
+      },
+      {
+        "title": "Xào cà chua và thơm",
+        "description": "Phi thơm hành tím băm với chút dầu ăn trong nồi, cho cà chua và thơm vào đảo đều để ra màu đẹp rồi đổ nước lọc vào đun sôi."
+      },
+      {
+        "title": "Nấu tôm và nêm vị chua",
+        "description": "Khi nước sôi, chế nước cốt me vào cùng gia vị vừa miệng. Tiếp theo thả đậu bắp và tôm vào nấu đến khi tôm chuyển màu đỏ cam."
+      },
+      {
+        "title": "Cho rau và hoàn thiện",
+        "description": "Thêm bạc hà và giá đỗ lên trên, đảo nhẹ tay cho rau chín tới vẫn giữ độ giòn. Rưới thêm nước mắm sau cùng, thêm rau thơm, ớt lát và tỏi phi trước khi thưởng thức."
+      }
+    ],
+    "tips": [
+      "Bóp và rửa kỹ bạc hà dưới vòi nước chảy giúp hết ngứa và giữ được độ giòn khi nấu.",
+      "Xào sơ cà chua cùng thơm trước khi đổ nước giúp nước canh có màu đẹp tự nhiên.",
+      "Rưới nước mắm vào bước sau cùng để nồi canh dậy mùi thơm hơn."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-27"
   }
 ]
