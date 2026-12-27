@@ -17528,5 +17528,50 @@
     ],
     "published": true,
     "updatedAt": "2026-12-27"
+  },
+  {
+    "slug": "banh-mi-nuong-pho-mai-tan-chay-gion-rum",
+    "videoId": "3c-db-qsZBw",
+    "title": "Bánh Mì Nướng Phô Mai Tan Chảy Giòn Rụm",
+    "excerpt": "Bánh mì nướng phô mai với lớp vỏ cán dẹp giòn tan cùng nhân sốt phô mai ngọt béo ngậy tràn ra từng thớ bánh. Chỉ cần chiếc nồi chiên không dầu tại nhà là bạn đã có ngay món ăn vặt nóng hổi chiều lòng cả gia đình.",
+    "coverImage": "https://i.ytimg.com/vi/3c-db-qsZBw/hqdefault.jpg",
+    "category": "Bánh & Ăn vặt",
+    "keywords": [
+      "cách làm bánh mì nướng phô mai",
+      "bánh mì nướng nồi chiên không dầu",
+      "bánh mì sốt phô mai tan chảy"
+    ],
+    "servings": "2-3 người ăn",
+    "prepTime": "10 phút",
+    "cookTime": "10 phút",
+    "ingredients": [
+      "5 ổ bánh mì đặc ruột",
+      "150g sốt phô mai ngọt",
+      "3 muỗng canh sốt bơ ớt"
+    ],
+    "steps": [
+      {
+        "title": "Cán dẹp và phết sốt lên bánh mì",
+        "description": "Dùng cây lăn cán dẹp từng ổ bánh mì trên thớt, sau đó dùng cọ phết đều lớp sốt bơ ớt phủ khắp mặt ngoài bánh."
+      },
+      {
+        "title": "Nướng giòn bánh mì lần đầu",
+        "description": "Xếp bánh mì đã phết sốt vào rổ nồi chiên không dầu và nướng cho tới khi lớp vỏ ngoài chuyển màu vàng ruộm, giòn rụm."
+      },
+      {
+        "title": "Phết sốt phô mai ngọt",
+        "description": "Lấy bánh ra, xẻ đôi theo chiều dọc rồi dùng muỗng phết đầy một lớp sốt phô mai ngọt vàng mịn vào bên trong ruột bánh."
+      },
+      {
+        "title": "Nướng tan chảy và thưởng thức",
+        "description": "Cho bánh vào nồi chiên không dầu nướng sơ thêm một lượt nữa để nhân phô mai nóng chảy sánh mịn, sau đó cắt miếng vừa ăn."
+      }
+    ],
+    "tips": [
+      "Nên chọn bánh mì đặc ruột để khi cán dẹp và xẻ đôi không bị rách vỏ, giữ được nhiều nhân sốt phô mai.",
+      "Lần nướng sau khi trét sốt phô mai chỉ cần chỉnh thời gian ngắn vừa đủ làm nóng chảy nhân, tránh nướng quá lâu khiến vỏ bánh bị cháy."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-27"
   }
 ]
