@@ -17425,5 +17425,55 @@
     ],
     "published": true,
     "updatedAt": "2026-12-27"
+  },
+  {
+    "slug": "hot-vit-lon-nau-nam-rom-ngot-thanh",
+    "videoId": "wat2shY8BCc",
+    "title": "Hột Vịt Lộn Nấu Nấm Rơm Ngọt Thanh",
+    "excerpt": "Hột vịt lộn nấu nấm rơm mang đến trải nghiệm mới lạ với phần nước dùng thịt băm ngọt thanh và nấm mềm giòn. Món ăn nóng hổi chấm kèm muối tiêu ớt vắt tắc chua cay cực kỳ tròn vị.",
+    "coverImage": "https://i.ytimg.com/vi/wat2shY8BCc/hqdefault.jpg",
+    "category": "Món nước",
+    "keywords": [
+      "hột vịt lộn nấu nấm rơm",
+      "cách nấu hột vịt lộn ngon",
+      "canh hột vịt lộn thịt băm"
+    ],
+    "servings": "2-3 người ăn",
+    "prepTime": "15 phút",
+    "cookTime": "20 phút",
+    "ingredients": [
+      "5 quả hột vịt lộn",
+      "200g nấm rơm tươi",
+      "150g thịt heo băm",
+      "2 nhánh hành lá, cắt khúc",
+      "1 quả tắc (quất)",
+      "2-3 quả ớt đỏ và ớt xiêm xanh",
+      "1 muỗng canh muối tiêu",
+      "Gia vị nấu: hạt nêm, đường, tiêu xay"
+    ],
+    "steps": [
+      {
+        "title": "Sơ chế nấm và luộc sơ trứng",
+        "description": "Nấm rơm làm sạch, cắt đôi vừa ăn. Cho hột vịt lộn vào nồi nước luộc sơ cho trứng định hình rồi vớt ra bóc sạch vỏ."
+      },
+      {
+        "title": "Xào thịt băm với nấm rơm",
+        "description": "Cho thịt heo băm vào nồi đảo đều cho săn lại, sau đó cho nấm rơm vào xào chung để nấm ngấm vị ngọt của thịt."
+      },
+      {
+        "title": "Nấu nước dùng và nêm gia vị",
+        "description": "Châm nước ngập phần thịt và nấm rồi đun sôi ở nồi đủ lớn. Nêm thêm gia vị cho vừa miệng và khuấy đều."
+      },
+      {
+        "title": "Pha muối chấm và hoàn thành",
+        "description": "Pha muối tiêu cùng ớt cắt lát, vắt thêm nước cốt tắc rồi khuấy đều. Thả trứng đã bóc vỏ vào nồi nấu chín, rắc hành lá và tiêu xay lên trên là thưởng thức được ngay."
+      }
+    ],
+    "tips": [
+      "Luộc sơ hột vịt lộn trước khi bóc vỏ giúp giữ nguyên phần lòng trứng không bị nát khi cho vào nước sôi.",
+      "Chuẩn bị nồi có dung tích đủ rộng ngay từ bước xào thịt để tránh phải đổi nồi khi châm thêm nước và thả trứng."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-27"
   }
 ]
