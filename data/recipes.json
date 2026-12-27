@@ -14216,5 +14216,59 @@
     ],
     "published": true,
     "updatedAt": "2026-12-27"
+  },
+  {
+    "slug": "dau-ca-hoi-nau-doc-mung-chua-thanh-de-lam",
+    "videoId": "onkjOg9Y2Ik",
+    "title": "Đầu Cá Hồi Nấu Dọc Mùng Chua Thanh Dễ Làm",
+    "excerpt": "Đầu cá hồi nấu dọc mùng mang vị béo bùi của cá hòa quyện cùng nước dùng cà chua thanh nhẹ và dọc mùng giòn mát. Món canh đơn giản, dễ nấu tại nhà cho bữa cơm gia đình thêm tròn vị.",
+    "coverImage": "https://i.ytimg.com/vi/onkjOg9Y2Ik/hqdefault.jpg",
+    "category": "Món nước",
+    "keywords": [
+      "đầu cá hồi nấu dọc mùng",
+      "cách nấu canh đầu cá hồi",
+      "canh chua đầu cá hồi",
+      "món canh ngon dễ làm"
+    ],
+    "servings": "2-3 người ăn",
+    "prepTime": "15 phút",
+    "cookTime": "20 phút",
+    "ingredients": [
+      "400g đầu cá hồi, làm sạch",
+      "200g dọc mùng, tước vỏ và thái vát",
+      "2 quả cà chua, bổ múi cau",
+      "2 nhánh hành lá, thái nhỏ",
+      "3 tép tỏi, băm nhỏ",
+      "800ml nước lọc",
+      "1 muỗng canh nước mắm",
+      "1 muỗng cà phê hạt nêm",
+      "1/2 muỗng cà phê hạt tiêu xay",
+      "1 muỗng canh dầu ăn",
+      "Gia vị nêm nếm (muối hoặc hạt nêm vừa ăn)"
+    ],
+    "steps": [
+      {
+        "title": "Ướp đầu cá hồi",
+        "description": "Cho đầu cá hồi đã làm sạch vào tô lớn, ướp đều với nước mắm, hạt nêm, hạt tiêu xay và một phần tỏi băm để cá ngấm gia vị và khử mùi tanh."
+      },
+      {
+        "title": "Phi tỏi và xào cà chua",
+        "description": "Làm nóng dầu ăn trong nồi, cho phần tỏi băm còn lại vào phi thơm. Tiếp đó cho cà chua bổ múi cau vào đảo đều đến khi cà chua mềm và ra màu đỏ đẹp."
+      },
+      {
+        "title": "Nấu nước dùng và đầu cá",
+        "description": "Chế nước lọc vào nồi cà chua, đun sôi rồi nêm thêm gia vị cho vừa khẩu vị. Khi nước sôi bùng, nhẹ nhàng thả đầu cá hồi đã ướp vào, đậy nắp và nấu cho đến khi cá chín."
+      },
+      {
+        "title": "Cho dọc mùng và hoàn thành",
+        "description": "Mở nắp cho dọc mùng vào nồi, nấu thêm khoảng 5 phút để dọc mùng chín tới mà vẫn giữ độ giòn. Cuối cùng rắc hành lá thái nhỏ lên trên rồi tắt bếp."
+      }
+    ],
+    "tips": [
+      "Nên chờ nước dùng thật sôi mới thả đầu cá hồi vào và đậy nắp nấu chín để tránh làm cá bị tanh.",
+      "Chỉ thả dọc mùng vào 5 phút cuối trước khi tắt bếp để dọc mùng giữ được độ giòn ngon, không bị nhũn."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-27"
   }
 ]
