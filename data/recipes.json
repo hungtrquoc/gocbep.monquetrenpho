@@ -12610,5 +12610,52 @@
     ],
     "published": true,
     "updatedAt": "2026-12-27"
+  },
+  {
+    "slug": "sua-khoai-lang-tim-hat-sen-yen-mach-sanh-min",
+    "videoId": "28QZKiXaxTI",
+    "title": "Sữa Khoai Lang Tím Hạt Sen Yến Mạch Sánh Mịn",
+    "excerpt": "Sữa khoai lang tím hạt sen yến mạch mang sắc tím bắt mắt cùng vị bùi béo tự nhiên từ những nguyên liệu quen thuộc. Chỉ cần cho tất cả vào máy làm sữa hạt là bạn đã có ngay mẻ sữa nóng sánh mịn, thơm ngon cho cả nhà.",
+    "coverImage": "https://i.ytimg.com/vi/28QZKiXaxTI/hqdefault.jpg",
+    "category": "Món chay",
+    "keywords": [
+      "cách làm sữa khoai lang tím",
+      "sữa khoai lang tím hạt sen",
+      "sữa hạt yến mạch khoai tím"
+    ],
+    "servings": "3-4 người ăn",
+    "prepTime": "10 phút",
+    "cookTime": "25 phút",
+    "ingredients": [
+      "200g khoai lang tím, gọt vỏ và cắt khoanh",
+      "50g hạt sen đã bỏ tâm",
+      "30g yến mạch cán dẹt",
+      "1 lít nước lọc"
+    ],
+    "steps": [
+      {
+        "title": "Chuẩn bị nguyên liệu",
+        "description": "Gọt vỏ, rửa sạch khoai lang tím rồi cắt thành từng khoanh vừa phải, bày chung đĩa với hạt sen và yến mạch cán dẹt."
+      },
+      {
+        "title": "Cho nguyên liệu và nấu sữa",
+        "description": "Trút toàn bộ khoai lang tím, hạt sen và yến mạch vào cối máy làm sữa hạt, thêm khoảng 1 lít nước lọc, đậy nắp và bật chế độ nấu sữa hạt."
+      },
+      {
+        "title": "Kiểm tra độ sánh mịn",
+        "description": "Khi máy nấu xong, mở nắp và dùng muôi khuấy đều để kiểm tra độ sánh mịn của sữa."
+      },
+      {
+        "title": "Rót thưởng thức",
+        "description": "Rót sữa khoai lang tím hạt sen ra ly để dùng nóng ngay hoặc đóng vào chai thủy tinh bảo quản lạnh uống dần."
+      }
+    ],
+    "tips": [
+      "Thêm yến mạch giúp sữa sánh mịn tự nhiên mà không cần dùng thêm sữa đặc.",
+      "Nếu dùng hạt sen tươi, nhớ bỏ sạch tâm sen để thành phẩm không bị đắng.",
+      "Đợi sữa nguội bớt rồi mới đậy kín nắp chai thủy tinh và bảo quản trong ngăn mát tủ lạnh."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-27"
   }
 ]
