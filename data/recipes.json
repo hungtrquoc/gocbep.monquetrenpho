@@ -18945,5 +18945,54 @@
     ],
     "published": true,
     "updatedAt": "2026-12-27"
+  },
+  {
+    "slug": "ca-com-lac-rang-muoi-la-chanh",
+    "videoId": "o3YoU3DICso",
+    "title": "Cá Cơm Lạc Rang Muối Lá Chanh",
+    "excerpt": "Cá cơm lạc rang muối mang đến hương vị mới lạ với cá cơm chiên giòn tan quyện cùng lạc bùi béo, vừng thơm và bột rang muối mặn mà vừa miệng. Món ăn làm nhanh gọn nhưng cực kỳ bắt cơm hoặc dùng làm món nhâm nhi cũng rất hợp.",
+    "coverImage": "https://i.ytimg.com/vi/o3YoU3DICso/hqdefault.jpg",
+    "category": "Món chính",
+    "keywords": [
+      "cách làm cá cơm lạc rang muối",
+      "cá cơm rang muối giòn",
+      "món ngon từ cá cơm khô"
+    ],
+    "servings": "3-4 người ăn",
+    "prepTime": "10 phút",
+    "cookTime": "15 phút",
+    "ingredients": [
+      "200g cá cơm khô",
+      "150g lạc nhân (đậu phộng)",
+      "2 muỗng canh bột chiên giòn (hoặc bột bắp)",
+      "2 muỗng canh bột rang muối",
+      "2 muỗng canh vừng trắng rang",
+      "5-7 lá chanh, thái chỉ thật mỏng",
+      "Dầu ăn để chiên"
+    ],
+    "steps": [
+      {
+        "title": "Rửa sạch cá cơm khô",
+        "description": "Cho cá cơm khô vào tô, đổ nước lọc vào rửa nhẹ tay để loại bỏ bụi bẩn rồi vớt ra để thật ráo nước."
+      },
+      {
+        "title": "Chiên giòn lạc",
+        "description": "Đun nóng dầu ăn trong chảo, cho lạc nhân vào đảo đều tay đến khi lạc chín vàng giòn thì vớt ra."
+      },
+      {
+        "title": "Áo bột và chiên cá cơm",
+        "description": "Rắc một lớp bột mỏng lên phần cá cơm đã ráo nước và trộn đều, sau đó thả vào chảo dầu nóng chiên vàng giòn rồi vớt ra qua vợt cho ráo dầu."
+      },
+      {
+        "title": "Trộn bột rang muối và hoàn thiện",
+        "description": "Cho cá cơm chiên giòn và lạc vào tô lớn, rắc thêm vừng rang và bột rang muối rồi trộn đều tay. Cuối cùng rắc lá chanh thái chỉ lên trên và thưởng thức."
+      }
+    ],
+    "tips": [
+      "Vớt cá cơm cho ráo hẳn nước rồi mới áo một lớp bột mỏng, khi chiên cá sẽ giòn tơi và không bị bắn dầu.",
+      "Chờ cá và lạc nguội bớt rồi mới xóc cùng bột rang muối và lá chanh để giữ được độ giòn lâu hơn."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-27"
   }
 ]
