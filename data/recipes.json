@@ -12093,5 +12093,56 @@
     ],
     "published": true,
     "updatedAt": "2026-12-27"
+  },
+  {
+    "slug": "bo-kho-va-sua-ngo-nau-bang-may-lam-sua-hat",
+    "videoId": "7We0vinWmSQ",
+    "title": "Bò Kho Và Sữa Ngô Nấu Bằng Máy Làm Sữa Hạt",
+    "excerpt": "Bò kho mềm rục kết hợp cùng ly sữa ngô sánh mịn đều có thể chế biến gọn gàng chỉ với một chiếc máy làm sữa hạt. Công thức này giúp bạn tiết kiệm thời gian đứng bếp mà vẫn có đủ cả món mặn lẫn thức uống thơm ngon.",
+    "coverImage": "https://i.ytimg.com/vi/7We0vinWmSQ/hqdefault.jpg",
+    "category": "Món chính",
+    "keywords": [
+      "cách làm bò kho",
+      "nấu sữa ngô bằng máy sữa hạt",
+      "bò kho nấu nhanh"
+    ],
+    "servings": "2-3 người ăn",
+    "prepTime": "15 phút",
+    "cookTime": "45 phút",
+    "ingredients": [
+      "300g thịt bò, cắt miếng vừa ăn",
+      "150g hạt bắp ngọt, tách hạt",
+      "1 củ cà rốt, cắt khoanh vừa ăn",
+      "1 củ khoai tây, cắt miếng vừa ăn",
+      "2 cây sả, cắt khúc đập dập",
+      "1 gói gia vị nấu bò kho (khoảng 25g)",
+      "2 nhánh ngò rí, rửa sạch",
+      "1,2 lít nước lọc (chia cho 2 lần nấu)"
+    ],
+    "steps": [
+      {
+        "title": "Nấu sữa ngô",
+        "description": "Cho hạt bắp ngọt vào cối máy làm sữa hạt, thêm khoảng 600ml nước lọc rồi đậy kín nắp và chụp cách âm, chọn chế độ nấu sữa hạt."
+      },
+      {
+        "title": "Rót sữa ngô thành phẩm",
+        "description": "Khi máy báo hoàn tất, mở nắp và rót phần sữa ngô vàng mịn ra bình hoặc ly thủy tinh để dùng nóng hay ướp lạnh."
+      },
+      {
+        "title": "Xếp nguyên liệu bò kho vào cối",
+        "description": "Tráng sạch cối rồi cho thịt bò đã ướp gia vị bò kho và sả vào trước, xếp tiếp cà rốt, khoai tây lên trên và đổ nước lọc ngập vừa nguyên liệu."
+      },
+      {
+        "title": "Hầm bò kho và vệ sinh máy",
+        "description": "Đậy nắp cùng chụp cách âm, chọn chế độ hầm để máy tự nấu đến khi thịt và rau củ chín mềm. Múc bò kho ra tô, thêm ngò rí lên trên rồi bật chế độ tự rửa cối."
+      }
+    ],
+    "tips": [
+      "Nên ướp thịt bò với gia vị bò kho và sả trước khoảng 15 phút để thịt thấm vị hơn khi hầm.",
+      "Chú ý mực nước trong cối không vượt quá vạch mức tối đa dành cho đồ nóng để tránh bị trào.",
+      "Hạt bắp ngọt cho vị thanh tự nhiên, bạn có thể gia giảm thêm chút đường hoặc sữa đặc khi sữa còn nóng nếu thích uống ngọt."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-27"
   }
 ]
