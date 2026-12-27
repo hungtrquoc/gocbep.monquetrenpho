@@ -17274,5 +17274,53 @@
     ],
     "published": true,
     "updatedAt": "2026-12-27"
+  },
+  {
+    "slug": "rau-muong-xao-toi-gion-xanh-thom-lung",
+    "videoId": "_LjhitzLXxM",
+    "title": "Rau Muống Xào Tỏi Giòn Xanh Thơm Lừng",
+    "excerpt": "Rau muống xào tỏi luôn là món rau quen thuộc nhờ cách chế biến nhanh gọn mà ăn cực kỳ bắt miệng. Chỉ cần chần sơ qua nước sôi rồi xào lửa lớn cùng hai lượt tỏi phi và tỏi tươi, cọng rau sẽ giữ được độ giòn xanh mướt và dậy mùi thơm nức.",
+    "coverImage": "https://i.ytimg.com/vi/_LjhitzLXxM/hqdefault.jpg",
+    "category": "Món chính",
+    "keywords": [
+      "cách làm rau muống xào tỏi",
+      "rau muống xào tỏi giòn xanh",
+      "món xào nhanh gọn"
+    ],
+    "servings": "2-3 người ăn",
+    "prepTime": "10 phút",
+    "cookTime": "5 phút",
+    "ingredients": [
+      "1 bó rau muống tươi (khoảng 400g), nhặt khúc vừa ăn",
+      "1 củ tỏi, băm nhỏ (chia làm 2 phần)",
+      "1 quả ớt đỏ, thái lát",
+      "2 thìa canh dầu ăn",
+      "1 thìa cà phê hạt nêm",
+      "1/2 thìa cà phê muối"
+    ],
+    "steps": [
+      {
+        "title": "Chần sơ rau muống",
+        "description": "Đun sôi một nồi nước với chút dầu ăn, thả rau muống vào đảo đều chần nhanh cho vừa chín tới rồi vớt ra để ráo."
+      },
+      {
+        "title": "Phi thơm tỏi",
+        "description": "Làm nóng chảo với dầu ăn, cho một nửa lượng tỏi băm vào phi cho đến khi ngả vàng nhẹ và dậy mùi thơm."
+      },
+      {
+        "title": "Xào rau trên lửa lớn",
+        "description": "Cho ngay phần rau muống vừa chần vào chảo tỏi phi, nêm hạt nêm và muối vừa ăn rồi đảo nhanh tay trên lửa lớn cho rau ngấm đều."
+      },
+      {
+        "title": "Thêm tỏi tươi và ớt",
+        "description": "Khi rau gần được, cho thêm ớt thái lát cùng phần tỏi băm còn lại vào đảo đều vài lượt rồi tắt bếp, gắp ra đĩa."
+      }
+    ],
+    "tips": [
+      "Chần sơ rau muống qua nước sôi trước khi xào giúp rau chín đều nhanh hơn và giữ màu xanh mướt bắt mắt.",
+      "Chia tỏi làm hai lượt, phi một phần ban đầu và rắc thêm tỏi băm lúc gần tắt bếp giúp đĩa rau thơm nồng hơn hẳn."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-27"
   }
 ]
