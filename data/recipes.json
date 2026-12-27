@@ -14424,5 +14424,57 @@
     ],
     "published": true,
     "updatedAt": "2026-12-27"
+  },
+  {
+    "slug": "dau-hu-lac-sa-te-gion-tan-cay-thom",
+    "videoId": "YSQjneCBFwg",
+    "title": "Đậu Hũ Lắc Sa Tế Giòn Tan Cay Thơm",
+    "excerpt": "Đậu Hũ Lắc Sa Tế hấp dẫn với từng miếng đậu chiên vàng giòn rụm bên ngoài, mềm béo bên trong, quyện cùng sốt sa tế cay nhẹ và mùi rau răm thơm nức. Chỉ vài bước đơn giản ngay tại nhà là có ngay món ăn vặt cực cuốn.",
+    "coverImage": "https://i.ytimg.com/vi/YSQjneCBFwg/hqdefault.jpg",
+    "category": "Bánh & Ăn vặt",
+    "keywords": [
+      "cách làm đậu hũ lắc sa tế",
+      "đậu hũ lắc sa tế giòn",
+      "đậu hũ chiên sốt sa tế",
+      "món ăn vặt từ đậu hũ"
+    ],
+    "servings": "2-3 người ăn",
+    "prepTime": "10 phút",
+    "cookTime": "15 phút",
+    "ingredients": [
+      "3 miếng đậu hũ trắng (khoảng 300g), cắt miếng vuông vừa ăn",
+      "1 mớ nhỏ rau răm, rửa sạch thái nhỏ",
+      "1 ít ngò rí để trang trí",
+      "1 củ tỏi băm và 1-2 trái ớt băm",
+      "1 muỗng canh sa tế",
+      "1 muỗng canh đường",
+      "1 muỗng canh nước mắm",
+      "2 muỗng canh nước lọc",
+      "Dầu ăn để chiên"
+    ],
+    "steps": [
+      {
+        "title": "Sơ chế và chiên đậu hũ",
+        "description": "Cắt đậu hũ trắng thành các miếng vuông nhỏ vừa ăn. Làm nóng dầu trên chảo, cho đậu hũ vào chiên và trở đều các mặt đến khi vàng giòn thì vớt ra."
+      },
+      {
+        "title": "Phi tỏi ớt và nấu sốt sa tế",
+        "description": "Cho ít dầu ăn vào chảo, phi thơm tỏi ớt băm. Tiếp đó cho 1 muỗng sa tế, 1 muỗng đường, 1 muỗng nước mắm và chút nước lọc vào, khuấy đều trên lửa vừa đến khi hỗn hợp sôi sánh sệt."
+      },
+      {
+        "title": "Trộn đậu hũ với sốt và rau răm",
+        "description": "Cho đậu hũ đã chiên vào tô lớn, rưới đều phần sốt sa tế vừa nấu lên trên, thêm rau răm thái nhỏ vào và trộn nhẹ tay cho từng miếng đậu thấm đều gia vị."
+      },
+      {
+        "title": "Hoàn thiện ra dĩa",
+        "description": "Gắp đậu hũ lắc sa tế ra dĩa, xếp thêm ít ngò rí tươi lên trên để tăng hương thơm và thưởng thức khi còn giòn nóng."
+      }
+    ],
+    "tips": [
+      "Cắt đậu hũ miếng vuông nhỏ vừa ăn giúp đậu nhanh giòn đều các mặt mà bên trong vẫn giữ độ mềm béo.",
+      "Trộn đậu hũ khi vừa chiên xong với sốt sa tế còn nóng để gia vị bám đều và vỏ đậu không bị mềm ỉu."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-27"
   }
 ]
