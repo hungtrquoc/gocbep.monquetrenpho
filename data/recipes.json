@@ -18206,5 +18206,50 @@
     ],
     "published": true,
     "updatedAt": "2026-12-27"
+  },
+  {
+    "slug": "tep-dong-rang-la-chanh-vang-gion-dua-com",
+    "videoId": "1LAU68Ui3Rg",
+    "title": "Tép Đồng Rang Lá Chanh Vàng Giòn Đưa Cơm",
+    "excerpt": "Tép đồng rang lá chanh theo mẹo cho dầu ăn vào sau giúp từng con tép săn chắc, lên màu vàng óng bắt mắt. Chỉ vài bước nhanh gọn trên bếp là bạn đã có ngay đĩa món mặn thơm lừng cho bữa cơm nhà.",
+    "coverImage": "https://i.ytimg.com/vi/1LAU68Ui3Rg/hqdefault.jpg",
+    "category": "Món chính",
+    "keywords": [
+      "cách làm tép đồng rang lá chanh",
+      "tép đồng rang giòn",
+      "tép rang lá chanh"
+    ],
+    "servings": "2-3 người ăn",
+    "prepTime": "10 phút",
+    "cookTime": "15 phút",
+    "ingredients": [
+      "300g tép đồng tươi, rửa sạch và để ráo nước",
+      "5-6 lá chanh tươi, thái sợi mảnh",
+      "1 thìa cà phê hạt nêm",
+      "1 thìa canh nước mắm",
+      "1 thìa canh dầu ăn",
+      "1/2 thìa cà phê đường",
+      "1/2 thìa cà phê tiêu xay"
+    ],
+    "steps": [
+      {
+        "title": "Rang săn tép với gia vị",
+        "description": "Cho tép đồng vào chảo khô nóng, nêm hạt nêm và nước mắm rồi đảo đều trên lửa vừa đến khi tép chuyển màu hồng cam và ráo bớt nước."
+      },
+      {
+        "title": "Cho dầu ăn và đường tạo màu",
+        "description": "Khi tép đã săn ráo, rưới dầu ăn vào đảo đều cho tép bóng đẹp, tiếp theo thêm chút đường và tiếp tục đảo đến khi tép ngả màu vàng óng."
+      },
+      {
+        "title": "Thêm tiêu và lá chanh",
+        "description": "Rắc tiêu xay cùng lá chanh thái sợi vào chảo, đảo nhẹ vài lượt cho dậy mùi thơm rồi tắt bếp, trút ra đĩa."
+      }
+    ],
+    "tips": [
+      "Cho tép vào chảo khô rang với mắm và hạt nêm cho ráo nước trước rồi mới thêm dầu ăn để tép săn giòn và không bị ngấm nhiều dầu.",
+      "Chỉ rắc lá chanh thái sợi ở bước cuối và đảo nhanh tay để giữ hương thơm tươi mà lá không bị đắng."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-27"
   }
 ]
