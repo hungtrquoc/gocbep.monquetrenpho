@@ -12926,5 +12926,59 @@
     ],
     "published": true,
     "updatedAt": "2026-12-27"
+  },
+  {
+    "slug": "ca-chim-nau-ngot-ngon-ngot-thanh-mat",
+    "videoId": "0J2friz5nNA",
+    "title": "Cá Chim Nấu Ngót Ngon Ngọt Thanh Mát",
+    "excerpt": "Cá chim nấu ngót là món canh thanh mát với vị ngọt tự nhiên từ thịt cá hòa quyện cùng chút chua dịu của dứa và cà chua. Cách nấu cực kỳ nhanh gọn, giữ trọn độ trắng chắc của cá mà nước dùng vẫn trong veo, thơm dịu mùi hành cần tây. Món này ăn kèm chén nước mắm ớt xanh đỏ cay nồng thì tròn vị lắm.",
+    "coverImage": "https://i.ytimg.com/vi/0J2friz5nNA/hqdefault.jpg",
+    "category": "Món nước",
+    "keywords": [
+      "cách làm cá chim nấu ngót",
+      "cá chim nấu ngót",
+      "canh cá chim thanh mát"
+    ],
+    "servings": "2-3 người ăn",
+    "prepTime": "10 phút",
+    "cookTime": "15 phút",
+    "ingredients": [
+      "4 con cá chim biển nhỏ (khoảng 500g, đã làm sạch)",
+      "2 quả cà chua chín",
+      "1/4 quả dứa (thơm)",
+      "1 nắm hành lá và cần tây",
+      "2 củ hành tím, 2 quả ớt đỏ",
+      "1 lít nước lọc",
+      "1 thìa canh nước mắm",
+      "1 thìa cà phê hạt nêm",
+      "1 thìa cà phê bột canh",
+      "1/2 thìa cà phê bột ngọt",
+      "Nước mắm ớt xanh đỏ (ăn kèm)"
+    ],
+    "steps": [
+      {
+        "title": "Sơ chế rau củ và cá",
+        "description": "Cà chua rửa sạch bổ múi cau, dứa gọt vỏ thái miếng mỏng, hành lá và cần tây rửa sạch cắt khúc vừa ăn. Cá chim rửa sạch lại, để ráo rồi rắc chút hành tím lát, hành lá và ớt cắt khoanh lên trên."
+      },
+      {
+        "title": "Nấu nước dùng chua ngọt",
+        "description": "Đun nóng khoảng 1 lít nước trong nồi, cho đầu hành và ớt giã nát vào rồi nêm hạt nêm, bột ngọt, bột canh và nước mắm cho vừa khẩu vị. Thêm dứa và cà chua vào nồi, đậy nắp đun sôi để ra vị chua ngọt dịu."
+      },
+      {
+        "title": "Nấu cá chim chín tới",
+        "description": "Khi nồi nước dùng đã sôi bùng, nhẹ nhàng thả cá chim vào nấu khoảng 5 phút cho thịt cá vừa chín tới và giữ được độ trắng chắc. Cho hành lá và cần tây cắt khúc vào đảo nhẹ rồi tắt bếp."
+      },
+      {
+        "title": "Trình bày và thưởng thức",
+        "description": "Múc cá chim cùng nước dùng và rau củ ra tô lớn, dọn kèm một chén nước mắm dầm ớt xanh đỏ để chấm thịt cá khi ăn."
+      }
+    ],
+    "tips": [
+      "Chỉ thả cá vào khi nước dùng đã sôi già và nấu khoảng 5 phút để thịt cá không bị tanh hay bở nát.",
+      "Giã nát đầu hành và ớt cho vào nước dùng ngay từ đầu giúp nồi canh thơm và dậy vị hơn mà không cần dùng dầu mỡ.",
+      "Chuẩn bị thêm chén nước mắm ớt xanh đỏ giã nhuyễn để chấm thịt cá sẽ tăng thêm độ hấp dẫn."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-27"
   }
 ]
