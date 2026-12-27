@@ -12560,5 +12560,55 @@
     ],
     "published": true,
     "updatedAt": "2026-12-27"
+  },
+  {
+    "slug": "banh-xeo-muc-gion-rum-cuon-rau-song",
+    "videoId": "UJMUZ76deLo",
+    "title": "Bánh Xèo Mực Giòn Rụm Cuốn Rau Sống",
+    "excerpt": "Bánh xèo mực hấp dẫn với lớp vỏ mỏng vàng giòn ôm trọn những con mực ống tươi ngọt. Cuốn thêm xà lách, lá tía tô và chấm đẫm chén nước mắm chua ngọt đồ chua là tròn vị.",
+    "coverImage": "https://i.ytimg.com/vi/UJMUZ76deLo/hqdefault.jpg",
+    "category": "Bánh & Ăn vặt",
+    "keywords": [
+      "cách làm bánh xèo mực",
+      "bánh xèo mực giòn",
+      "bánh xèo hải sản"
+    ],
+    "servings": "2-3 người ăn",
+    "prepTime": "15 phút",
+    "cookTime": "15 phút",
+    "ingredients": [
+      "250g bột bánh xèo",
+      "450ml nước đá lạnh",
+      "300g mực ống nhỏ, làm sạch",
+      "150g giá đỗ",
+      "50g hành lá, cắt nhỏ và cắt khúc",
+      "1 rổ rau sống ăn kèm (xà lách, lá tía tô, dưa leo)",
+      "1 chén nước mắm chua ngọt kèm cà rốt, đu đủ bào sợi",
+      "2 muỗng canh dầu ăn"
+    ],
+    "steps": [
+      {
+        "title": "Pha bột bánh xèo",
+        "description": "Cho bột bánh xèo cùng nhiều hành lá cắt nhỏ vào tô, rót nước đá lạnh vào khuấy đều cho bột tan mịn."
+      },
+      {
+        "title": "Tráng bột trên chảo nóng",
+        "description": "Làm nóng chảo chống dính với một lớp dầu mỏng, múc vá bột láng đều tay thành lớp vỏ mỏng trên mặt chảo."
+      },
+      {
+        "title": "Thêm mực và giá đỗ",
+        "description": "Xếp ba con mực ống lên mặt bánh, rắc thêm giá đỗ và hành lá cắt khúc rồi chiên đến khi vỏ bánh vàng giòn rụm."
+      },
+      {
+        "title": "Cuốn rau và thưởng thức",
+        "description": "Gắp bánh xèo mực ra đĩa, cuốn gọn cùng xà lách, lá tía tô rồi chấm đẫm vào chén nước mắm chua ngọt đồ chua."
+      }
+    ],
+    "tips": [
+      "Dùng nước đá lạnh để pha bột giúp vỏ bánh xèo khi chiên giòn rụm và giữ độ giòn lâu hơn.",
+      "Tráng bột thành lớp thật mỏng trên chảo nóng để viền bánh giòn đều và không bị ngấy."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-27"
   }
 ]
