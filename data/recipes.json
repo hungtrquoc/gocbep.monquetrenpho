@@ -12705,5 +12705,55 @@
     ],
     "published": true,
     "updatedAt": "2026-12-27"
+  },
+  {
+    "slug": "mam-com-ca-ro-chien-gion-va-rau-luoc",
+    "videoId": "ZheGHLsDJYg",
+    "title": "Mâm Cơm Cá Rô Chiên Giòn Và Rau Luộc",
+    "excerpt": "Mâm cơm cá rô chiên giòn kết hợp rau muống bầu luộc, nước rau vắt chanh và trứng lòng đào dầm mắm cực kỳ bắt cơm. Bữa ăn thanh mát, gọn nhẹ rất hợp cho những ngày trời oi bức.",
+    "coverImage": "https://i.ytimg.com/vi/ZheGHLsDJYg/hqdefault.jpg",
+    "category": "Món chính",
+    "keywords": [
+      "cách làm cá rô chiên giòn",
+      "mâm cơm gia đình đơn giản",
+      "trứng lòng đào dầm mắm",
+      "rau muống bầu luộc"
+    ],
+    "servings": "2-3 người ăn",
+    "prepTime": "15 phút",
+    "cookTime": "25 phút",
+    "ingredients": [
+      "3 con cá rô đồng (khoảng 500g), làm sạch, khứa thân",
+      "4 quả trứng gà",
+      "1 bó rau muống, nhặt sạch",
+      "1 trái bầu non (khoảng 300g), gọt vỏ",
+      "1 quả chanh tươi",
+      "Tỏi băm, ớt băm, nước mắm, đường, dầu ăn"
+    ],
+    "steps": [
+      {
+        "title": "Luộc trứng lòng đào và sơ chế bầu",
+        "description": "Luộc 4 quả trứng trong nồi nước sôi vừa đủ thời gian để giữ phần lòng đào dẻo sánh, sau đó vớt ra bóc vỏ. Bầu non gọt vỏ, rửa sạch rồi cắt khoanh tròn vừa ăn."
+      },
+      {
+        "title": "Chiên cá rô vàng giòn",
+        "description": "Làm nóng dầu ăn trong chảo, cho cá rô vào chiên ở lửa vừa đến khi vàng giòn đều hai mặt rồi gắp ra đĩa cho ráo dầu."
+      },
+      {
+        "title": "Luộc bầu và rau muống",
+        "description": "Đun sôi nồi nước, cho bầu vào luộc trước khoảng vài phút rồi thả rau muống vào đảo đều trên lửa lớn để rau giữ màu xanh mướt, vớt ra xếp lên đĩa."
+      },
+      {
+        "title": "Pha nước canh và trứng dầm mắm",
+        "description": "Vắt nước cốt chanh tươi vào tô nước luộc rau để tạo vị chua thanh nhẹ. Xếp trứng luộc vào tô nước mắm tỏi ớt đã pha sẵn, dùng muỗng cắt đôi cho phần lòng đào hòa quyện."
+      }
+    ],
+    "tips": [
+      "Chiên cá ở lửa vừa và đợi mặt dưới vàng cứng hẳn mới lật để da cá giòn rụm, không bị nát.",
+      "Luộc rau muống trên lửa lớn giúp rau chín nhanh và giữ được màu xanh tươi bắt mắt.",
+      "Vắt chanh vào tô nước rau khi nước bớt nóng sẽ giúp giữ trọn vị chua thanh, không bị đắng."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-27"
   }
 ]
