@@ -16741,5 +16741,56 @@
     ],
     "published": true,
     "updatedAt": "2026-12-27"
+  },
+  {
+    "slug": "chao-yen-mach-tom-rau-cu-sanh-min-du-chat",
+    "videoId": "SAr_kzyRjm8",
+    "title": "Cháo Yến Mạch Tôm Rau Củ Sánh Mịn Đủ Chất",
+    "excerpt": "Cháo yến mạch tôm rau củ là lựa chọn đổi vị nhẹ bụng mà vẫn đủ chất cho bữa sáng bận rộn. Chỉ khoảng 10 phút đứng bếp, bạn đã có ngay tô cháo sánh mịn, ngọt vị tôm bắp và béo bùi trứng gà.",
+    "coverImage": "https://i.ytimg.com/vi/SAr_kzyRjm8/hqdefault.jpg",
+    "category": "Món nước",
+    "keywords": [
+      "cách nấu cháo yến mạch tôm",
+      "cháo yến mạch rau củ",
+      "cháo yến mạch ăn sáng"
+    ],
+    "servings": "1-2 người ăn",
+    "prepTime": "10 phút",
+    "cookTime": "10 phút",
+    "ingredients": [
+      "40g yến mạch cán dẹt",
+      "2 con tôm tươi, bóc vỏ và thái nhỏ",
+      "1 quả trứng gà",
+      "30g cà rốt, thái hạt lựu",
+      "30g hạt bắp ngọt",
+      "400ml nước lọc",
+      "1 nhánh hành lá, thái nhỏ",
+      "1/2 muỗng cà phê hạt nêm",
+      "1/4 muỗng cà phê tiêu xay"
+    ],
+    "steps": [
+      {
+        "title": "Sơ chế nguyên liệu",
+        "description": "Cà rốt gọt vỏ thái hạt lựu, tách hạt bắp ngọt, hành lá rửa sạch thái nhỏ và tôm tươi bóc vỏ cắt miếng vừa ăn."
+      },
+      {
+        "title": "Nấu cháo yến mạch",
+        "description": "Cho 40g yến mạch vào nồi cùng nước lọc, bật bếp đun sôi khoảng 5-7 phút cho hạt yến mạch nở mềm."
+      },
+      {
+        "title": "Nấu cùng rau củ và tôm",
+        "description": "Thả cà rốt, hạt bắp ngọt và tôm vào nồi, hạ lửa vừa và khuấy đều cho đến khi cháo sánh đặc lại."
+      },
+      {
+        "title": "Nêm gia vị và hoàn thiện",
+        "description": "Nêm hạt nêm và rắc tiêu xay cho thơm, đập trứng gà vào khuấy đều rồi thêm hành lá thái nhỏ trước khi múc ra tô."
+      }
+    ],
+    "tips": [
+      "Sau khi thả rau củ và tôm vào, giữ lửa vừa và khuấy nhẹ để cháo sánh mịn đều mà không bị bén đáy nồi.",
+      "Đập trứng gà lúc cháo còn nóng sôi rồi khuấy đều ngay để tạo độ béo mượt tự nhiên."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-27"
   }
 ]
