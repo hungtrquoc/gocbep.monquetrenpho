@@ -15449,5 +15449,59 @@
     ],
     "published": true,
     "updatedAt": "2026-12-27"
+  },
+  {
+    "slug": "com-rang-thit-ga-rau-cu-hat-toi-thom-lung",
+    "videoId": "hbJdbtHu6OE",
+    "title": "Cơm Rang Thịt Gà Rau Củ Hạt Tơi Thơm Lừng",
+    "excerpt": "Cơm rang thịt gà kết hợp cùng trứng và các loại rau củ giòn ngọt tạo nên món ăn vừa đẹp mắt vừa đủ chất. Hạt cơm săn tơi hòa quyện với thịt gà ướp vừa miệng, cực kỳ hợp cho bữa sáng nhanh gọn hoặc bữa cơm gia đình.",
+    "coverImage": "https://i.ytimg.com/vi/hbJdbtHu6OE/hqdefault.jpg",
+    "category": "Món chính",
+    "keywords": [
+      "cách làm cơm rang thịt gà",
+      "cơm rang thập cẩm",
+      "cơm chiên thịt gà rau củ"
+    ],
+    "servings": "2-3 người ăn",
+    "prepTime": "15 phút",
+    "cookTime": "15 phút",
+    "ingredients": [
+      "200g thịt ức gà (hoặc đùi gà lọc xương), thái hạt lựu",
+      "2 chén cơm nguội",
+      "1 quả trứng gà",
+      "50g cà rốt, thái hạt lựu",
+      "50g ngô ngọt tách hạt",
+      "50g đậu cô ve, thái nhỏ",
+      "2 nhánh hành lá, thái nhỏ",
+      "1 củ hành tím, băm nhỏ",
+      "1 thìa cà phê nước tương",
+      "1/2 thìa cà phê hạt nêm",
+      "1 thìa cà phê nước mắm",
+      "2 thìa canh dầu ăn"
+    ],
+    "steps": [
+      {
+        "title": "Ướp thịt gà",
+        "description": "Cho thịt gà thái hạt lựu vào tô, ướp cùng nước tương, hạt nêm, nước mắm và một phần hành tím băm, trộn đều cho thịt thấm gia vị."
+      },
+      {
+        "title": "Xào chín thịt gà",
+        "description": "Làm nóng chút dầu ăn trên chảo, phi thơm phần hành tím băm còn lại rồi cho thịt gà đã ướp vào đảo nhanh tay đến khi thịt săn vàng thì trút ra đĩa riêng."
+      },
+      {
+        "title": "Chiên trứng và xào rau củ",
+        "description": "Thêm dầu mới vào chảo, đập trứng gà vào đảo cho tơi rồi cho cà rốt, ngô ngọt và đậu cô ve thái nhỏ vào xào chung cho chín tới."
+      },
+      {
+        "title": "Rang cơm và hoàn thiện",
+        "description": "Cho cơm nguội vào chảo, dầm nhẹ cho hạt cơm tơi ra rồi đảo đều với trứng và rau củ ở lửa vừa. Trút thịt gà đã xào vào trộn quyện, rắc hành lá đảo nhanh rồi tắt bếp."
+      }
+    ],
+    "tips": [
+      "Nên dùng cơm nguội để qua đêm hoặc cơm nấu hơi khô một chút để hạt cơm khi rang được săn tơi và không bị dính.",
+      "Xào thịt gà riêng trước rồi mới trộn vào cơm ở bước cuối giúp thịt giữ được độ mềm ngọt tự nhiên."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-27"
   }
 ]
