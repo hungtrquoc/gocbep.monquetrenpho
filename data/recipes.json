@@ -12195,5 +12195,51 @@
     ],
     "published": true,
     "updatedAt": "2026-12-27"
+  },
+  {
+    "slug": "mi-cay-kim-chi-xuc-xich-trung-op-la",
+    "videoId": "8zB4k2xTQO0",
+    "title": "Mì Cay Kim Chi Xúc Xích Trứng Ốp La",
+    "excerpt": "Mì cay kim chi xúc xích là món ăn nóng hổi, tiện lợi cho những ngày bận rộn hoặc khi thèm một tô mì chua cay đủ chất. Chỉ cần nấu chung trong một chiếc nồi nhỏ, bạn đã có ngay phần mì thơm ngon với trứng ốp la béo ngậy.",
+    "coverImage": "https://i.ytimg.com/vi/8zB4k2xTQO0/hqdefault.jpg",
+    "category": "Món nước",
+    "keywords": [
+      "cách nấu mì cay kim chi",
+      "mì kim chi xúc xích",
+      "mì cay nấu tại nhà"
+    ],
+    "servings": "1-2 người ăn",
+    "prepTime": "5 phút",
+    "cookTime": "10 phút",
+    "ingredients": [
+      "1 gói mì ăn liền sợi to",
+      "2 cây xúc xích nhỏ, khứa nhẹ",
+      "1 quả trứng gà ốp la",
+      "50g kim chi cải thảo",
+      "50g bắp cải thái nhỏ",
+      "2 muỗng canh sốt nấu mì cay",
+      "1 nhánh hành lá và 1 trái ớt đỏ cắt nhỏ",
+      "500ml nước lọc"
+    ],
+    "steps": [
+      {
+        "title": "Đun sôi nước và pha sốt",
+        "description": "Đổ nước lọc vào nồi, đậy nắp đun sôi rồi cho phần sốt cay vào khuấy đều cho tan."
+      },
+      {
+        "title": "Nấu mì với xúc xích và rau",
+        "description": "Cho vắt mì, xúc xích đã khứa và bắp cải thái nhỏ vào nồi nước dùng, thêm hành lá cùng ớt cắt nhỏ lên trên."
+      },
+      {
+        "title": "Thêm trứng ốp la và kim chi",
+        "description": "Đặt trứng ốp la vào nồi rồi cho kim chi lên trên, đun sôi nhẹ cho các nguyên liệu quyện đều và thưởng thức."
+      }
+    ],
+    "tips": [
+      "Chọn loại mì sợi dày để khi nấu chung với nước dùng cay và kim chi vẫn giữ được độ dai ngon.",
+      "Dùng đũa đánh nhẹ lòng đỏ trứng ốp la tan vào nước dùng giúp món mì thêm béo và sánh."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-27"
   }
 ]
