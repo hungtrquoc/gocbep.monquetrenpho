@@ -17475,5 +17475,58 @@
     ],
     "published": true,
     "updatedAt": "2026-12-27"
+  },
+  {
+    "slug": "banh-canh-tom-nuoc-dung-ngot-thanh-tu-dau-tom",
+    "videoId": "wmbc5U1EPQg",
+    "title": "Bánh Canh Tôm Nước Dùng Ngọt Thanh Từ Đầu Tôm",
+    "excerpt": "Bánh canh tôm nấu nhanh gọn trong một nồi với bí quyết xào đầu tôm tạo màu cam đẹp mắt và vị ngọt tự nhiên. Thêm nấm rơm, trứng cút cùng tôm tươi chắc thịt tạo nên tô bánh canh nóng hổi khó cưỡng.",
+    "coverImage": "https://i.ytimg.com/vi/wmbc5U1EPQg/hqdefault.jpg",
+    "category": "Món nước",
+    "keywords": [
+      "cách nấu bánh canh tôm",
+      "bánh canh tôm nấm rơm",
+      "bánh canh một nồi"
+    ],
+    "servings": "2-3 người ăn",
+    "prepTime": "15 phút",
+    "cookTime": "15 phút",
+    "ingredients": [
+      "300g tôm tươi, bóc vỏ chừa đuôi và giữ lại phần đầu tôm",
+      "300g sợi bánh canh bột gạo",
+      "150g nấm rơm, rửa sạch cắt đôi",
+      "10 quả trứng cút, luộc chín bóc vỏ",
+      "1/2 củ cà rốt, cắt lát mỏng",
+      "1 củ hành tím, thái lát",
+      "Hành lá, ngò rí cắt nhỏ và hành phi giòn",
+      "1.2 lít nước lọc",
+      "1.5 muỗng canh nước mắm",
+      "1.5 muỗng cà phê hạt nêm",
+      "Gia vị thông dụng: dầu ăn, đường, muối, tiêu xay"
+    ],
+    "steps": [
+      {
+        "title": "Xào đầu tôm lấy nước dùng",
+        "description": "Cho dầu ăn vào nồi, phi thơm hành tím rồi thả phần đầu tôm vào đảo đều cho đến khi ra gạch màu cam. Đổ nước lọc vào đun sôi để lấy vị ngọt tự nhiên, sau đó dùng vợt vớt bỏ xác đầu tôm."
+      },
+      {
+        "title": "Nấu nấm, trứng cút và nêm gia vị",
+        "description": "Cho nấm rơm cắt đôi, vài lát cà rốt cùng trứng cút đã bóc vỏ vào nồi nước dùng. Nêm hạt nêm, gia vị và nước mắm cho vừa miệng."
+      },
+      {
+        "title": "Nấu tôm tươi và sợi bánh canh",
+        "description": "Khi nồi nước sôi trở lại, thả thịt tôm tươi và sợi bánh canh vào nấu đều đến khi tôm chuyển màu đỏ cam, sợi bánh canh chín mềm và nước dùng sánh nhẹ."
+      },
+      {
+        "title": "Hoàn thiện và thưởng thức",
+        "description": "Rắc hành ngò cắt nhỏ và tiêu xay lên mặt nồi rồi đảo nhẹ. Múc bánh canh ra tô, thêm hành phi giòn lên trên và dùng nóng."
+      }
+    ],
+    "tips": [
+      "Xào kỹ đầu tôm trước khi đổ nước giúp nước dùng lên màu cam đẹp tự nhiên mà không cần dùng thêm dầu điều.",
+      "Vớt sạch xác đầu tôm trước khi thả bánh canh để nước dùng trong, ngọt thanh và không bị lợn cợn khi ăn."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-27"
   }
 ]
