@@ -16050,5 +16050,58 @@
     ],
     "published": true,
     "updatedAt": "2026-12-27"
+  },
+  {
+    "slug": "mam-com-3-mon-canh-bi-do-tom-xao-cai-trung-chien-ca-chua",
+    "videoId": "eUtbIm2xL9A",
+    "title": "Mâm Cơm 3 Món Canh Bí Đỏ, Tôm Xào Cải, Trứng Chiên Cà Chua",
+    "excerpt": "Mâm cơm 3 món quen thuộc gồm canh bí đỏ hầm sườn, tôm xào cải ngọt và trứng chiên cà chua cân bằng đủ rau, đạm cho bữa ăn gia đình. Cách sơ chế nối tiếp gọn gàng giúp bạn hoàn thành cả ba món nhanh chóng ngay trên bếp điện.",
+    "coverImage": "https://i.ytimg.com/vi/eUtbIm2xL9A/hqdefault.jpg",
+    "category": "Món chính",
+    "keywords": [
+      "mâm cơm 3 món",
+      "canh bí đỏ hầm sườn",
+      "tôm xào cải ngọt",
+      "trứng chiên cà chua"
+    ],
+    "servings": "2-3 người ăn",
+    "prepTime": "15 phút",
+    "cookTime": "25 phút",
+    "ingredients": [
+      "300g sườn non, chặt miếng vừa ăn và chần sơ",
+      "300g bí đỏ, gọt vỏ cắt miếng vừa ăn",
+      "200g tôm tươi, bóc vỏ chừa đuôi và rút chỉ lưng",
+      "300g rau cải ngọt, rửa sạch cắt khúc",
+      "4 quả trứng gà",
+      "2 quả cà chua, thái lát mỏng",
+      "Hành lá, ngò rí thái nhỏ và 2 củ hành tím băm",
+      "2 thìa canh hạt nêm nấm shiitake và tảo kombu",
+      "1 thìa canh dầu hào",
+      "Gia vị thông dụng: muối, tiêu xay, dầu ăn"
+    ],
+    "steps": [
+      {
+        "title": "Sơ chế nguyên liệu",
+        "description": "Gọt vỏ bí đỏ rồi dùng dao lượn sóng cắt thành từng miếng vừa ăn. Sườn non trụng sơ rửa sạch, tôm bóc vỏ chừa đuôi, cải ngọt cắt khúc, cà chua thái lát và hành ngò thái nhỏ."
+      },
+      {
+        "title": "Nấu canh bí đỏ hầm sườn",
+        "description": "Đun sôi nồi nước cùng phần sườn non đã sơ chế, sau đó cho bí đỏ vào nấu đến khi chín mềm. Nêm hạt nêm nấm, chút muối và tiêu cho vừa miệng rồi rắc hành ngò vào trước khi tắt bếp."
+      },
+      {
+        "title": "Xào tôm với cải ngọt",
+        "description": "Làm nóng chảo và đảo nhanh phần tôm tươi cho săn lại, tiếp theo cho rau cải ngọt vào xào trên lửa lớn. Nêm hạt nêm nấm, dầu hào cùng chút tiêu xay, đảo đều tay đến khi rau chín xanh giòn thì trút ra đĩa."
+      },
+      {
+        "title": "Chiên trứng cà chua",
+        "description": "Đánh tan trứng gà cùng cà chua thái lát, hành lá, hạt nêm và muối tiêu. Phi thơm hành tím trong chảo, đổ hỗn hợp trứng vào chiên chín vàng đều và rắc thêm tiêu xay lên bề mặt."
+      }
+    ],
+    "tips": [
+      "Thái bí đỏ bằng dao lượn sóng giúp miếng bí đẹp mắt, nhanh mềm và dễ thấm vị ngọt từ sườn hơn.",
+      "Xào cải ngọt với tôm trên lửa lớn và đảo nhanh tay để rau giữ được độ giòn và màu xanh tươi."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-27"
   }
 ]
