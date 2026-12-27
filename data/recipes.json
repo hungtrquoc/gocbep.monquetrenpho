@@ -18618,5 +18618,58 @@
     ],
     "published": true,
     "updatedAt": "2026-12-27"
+  },
+  {
+    "slug": "canh-chua-tom-thanh-mat-giai-nhiet-ngay-he",
+    "videoId": "UaRv--2NtmQ",
+    "title": "Canh Chua Tôm Thanh Mát Giải Nhiệt Ngày Hè",
+    "excerpt": "Canh chua tôm là món canh quen thuộc mang vị chua thanh của me hòa cùng vị ngọt tự nhiên từ tôm tươi và rau củ. Từng miếng thơm, đậu bắp, bạc hà giòn mát giúp bữa cơm ngày nóng trở nên nhẹ nhàng và dễ ăn hơn hẳn.",
+    "coverImage": "https://i.ytimg.com/vi/UaRv--2NtmQ/hqdefault.jpg",
+    "category": "Món nước",
+    "keywords": [
+      "cách nấu canh chua tôm",
+      "canh chua tôm miền Tây",
+      "món canh giải nhiệt ngày hè"
+    ],
+    "servings": "3-4 người ăn",
+    "prepTime": "15 phút",
+    "cookTime": "20 phút",
+    "ingredients": [
+      "300g tôm tươi, làm sạch",
+      "1/4 trái thơm (dứa), cắt lát vừa ăn",
+      "2 quả cà chua, bổ múi cau",
+      "6-7 trái đậu bắp, cắt xéo",
+      "2 nhánh bạc hà (dọc mùng), tước vỏ cắt vát",
+      "100g giá đỗ",
+      "1 lít nước lọc",
+      "2 muỗng canh nước cốt me",
+      "2 củ hành tím băm, 1 ít tỏi phi",
+      "Rau ngò om, ngò gai và 1 trái ớt đỏ",
+      "Gia vị: nước mắm, đường, muối, dầu ăn"
+    ],
+    "steps": [
+      {
+        "title": "Sơ chế nguyên liệu",
+        "description": "Rửa sạch tôm và các loại rau củ. Đậu bắp cắt xéo, cà chua bổ múi cau, bạc hà cắt vát và thơm cắt lát vừa ăn."
+      },
+      {
+        "title": "Xào cà chua, thơm và nấu nước dùng",
+        "description": "Phi thơm hành tím băm với ít dầu ăn, trút cà chua và thơm vào xào sơ cho dậy mùi rồi chế nước vào đun sôi."
+      },
+      {
+        "title": "Tạo vị chua và nêm nếm",
+        "description": "Khi nước sôi, cho nước cốt me vào để lấy vị chua thanh, sau đó nêm thêm đường và gia vị cho vừa khẩu vị."
+      },
+      {
+        "title": "Cho tôm, rau củ và hoàn thành",
+        "description": "Thả đậu bắp và tôm vào nấu cho ngọt nước, rồi cho bạc hà và giá đỗ vào đảo nhẹ, rưới thêm nước mắm cùng rau thơm, ớt và tỏi phi lên trên."
+      }
+    ],
+    "tips": [
+      "Xào sơ cà chua và thơm trước khi chế nước giúp nước canh có màu đẹp và mùi thơm hơn.",
+      "Cho bạc hà và giá đỗ vào sau cùng rồi tắt bếp sớm để rau giữ được độ giòn, không bị nhũn."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-27"
   }
 ]
