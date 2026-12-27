@@ -18096,5 +18096,63 @@
     ],
     "published": true,
     "updatedAt": "2026-12-27"
+  },
+  {
+    "slug": "ca-phao-muoi-xoi-gion-ngon-kem-thit-luoc",
+    "videoId": "gwjGLrreCr0",
+    "title": "Cà Pháo Muối Xổi Giòn Ngon Kèm Thịt Luộc",
+    "excerpt": "Cà pháo muối xổi là món ăn kèm giòn rụm, chua ngọt hài hòa và thơm nồng mùi tỏi ớt riềng. Chỉ mất ít phút sơ chế và trộn sốt là có ngay đĩa cà ăn cùng thịt ba chỉ luộc siêu bắt cơm.",
+    "coverImage": "https://i.ytimg.com/vi/gwjGLrreCr0/hqdefault.jpg",
+    "category": "Món chính",
+    "keywords": [
+      "cà pháo muối xổi",
+      "cách làm cà muối xổi giòn",
+      "cà muối xổi thịt luộc"
+    ],
+    "servings": "3-4 người ăn",
+    "prepTime": "15 phút",
+    "cookTime": "20 phút",
+    "ingredients": [
+      "500g cà pháo xanh tươi",
+      "400g thịt ba chỉ",
+      "1 củ tỏi bóc vỏ",
+      "3-4 quả ớt tươi",
+      "1 nhánh riềng tươi xay nhỏ",
+      "1 nhánh gừng thái lát",
+      "3-4 lá chanh thái sợi nhỏ",
+      "1 chén nhỏ đường vàng (khoảng 4-5 muỗng canh)",
+      "1 chén nhỏ nước mắm ngon",
+      "1 chén nhỏ giấm ăn (kèm thêm ít giấm và 1 muỗng canh muối để ngâm cà)",
+      "1/2 chén nhỏ tương ớt",
+      "2 chén nhỏ nước lọc"
+    ],
+    "steps": [
+      {
+        "title": "Luộc thịt ba chỉ",
+        "description": "Cho miếng thịt ba chỉ vào nồi nước cùng vài lát gừng tươi, đậy nắp và luộc chín đều rồi vớt ra để nguội bớt."
+      },
+      {
+        "title": "Thái và ngâm cà pháo",
+        "description": "Cà pháo rửa sạch, thái lát mỏng vừa ăn rồi thả ngay vào thau nước pha muối và giấm để cà trắng đẹp, ra bớt nhựa và giữ độ giòn."
+      },
+      {
+        "title": "Xay tỏi, ớt và riềng",
+        "description": "Cho tỏi tép, ớt cắt khúc và riềng tươi vào máy xay nhỏ thành hỗn hợp thơm dậy mùi."
+      },
+      {
+        "title": "Pha sốt và trộn cà",
+        "description": "Pha 1 phần đường, 1 phần nước mắm, 1 phần giấm và 2 phần nước lọc vào tô, thêm hỗn hợp tỏi ớt riềng xay cùng tương ớt rồi khuấy đều. Vớt cà để thật ráo, trút vào tô sốt trộn đều cho ngấm."
+      },
+      {
+        "title": "Thái thịt và trình bày",
+        "description": "Thái thịt ba chỉ luộc thành từng lát vừa ăn, múc cà muối xổi ra đĩa rồi rắc lá chanh thái sợi lên trên để thưởng thức cùng nhau."
+      }
+    ],
+    "tips": [
+      "Ngâm cà ngay vào nước muối giấm khi vừa thái giúp cà không bị thâm đen và giữ được độ giòn sần sật.",
+      "Vớt cà ra rổ để thật ráo nước trước khi cho vào tô sốt để gia vị bám đều và không bị loãng."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-27"
   }
 ]
