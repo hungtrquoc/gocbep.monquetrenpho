@@ -13845,5 +13845,55 @@
     ],
     "published": true,
     "updatedAt": "2026-12-27"
+  },
+  {
+    "slug": "chan-ga-rut-xuong-sot-thai-chua-cay-gion-san-sat",
+    "videoId": "W7efWDaLgkU",
+    "title": "Chân Gà Rút Xương Sốt Thái Chua Cay Giòn Sần Sật",
+    "excerpt": "Chân gà rút xương sốt Thái giòn sần sật hòa quyện cùng xoài xanh, cóc non chua thanh cực kỳ bắt miệng. Cách làm gọn nhẹ nhờ sốt Thái pha sẵn giúp bạn dễ dàng hoàn thành món ăn vặt hấp dẫn ngay tại nhà.",
+    "coverImage": "https://i.ytimg.com/vi/W7efWDaLgkU/hqdefault.jpg",
+    "category": "Bánh & Ăn vặt",
+    "keywords": [
+      "chân gà sốt Thái",
+      "chân gà rút xương sốt Thái",
+      "cách làm chân gà sốt Thái"
+    ],
+    "servings": "3-4 người ăn",
+    "prepTime": "15 phút",
+    "cookTime": "10 phút",
+    "ingredients": [
+      "500g chân gà rút xương",
+      "1 trái xoài xanh",
+      "200g cóc non",
+      "1 chai sốt Thái tôm khô pha sẵn (khoảng 200ml)",
+      "1 nhánh gừng tươi, đập dập",
+      "2 củ hành tím, cắt lát",
+      "5-7 lá chanh tươi, thái sợi",
+      "1 tô nước đá lạnh"
+    ],
+    "steps": [
+      {
+        "title": "Luộc và ngâm đá chân gà",
+        "description": "Đun nước cùng gừng đập dập và hành tím cắt lát, cho chân gà rút xương vào luộc chín tới rồi vớt ngay ra ngâm vào tô nước đá lạnh để chân gà săn giòn."
+      },
+      {
+        "title": "Sơ chế xoài xanh và cóc non",
+        "description": "Gọt vỏ xoài xanh rồi cắt thành từng miếng vuông vừa ăn. Cóc non rửa sạch, bổ đôi để khi trộn dễ thấm sốt."
+      },
+      {
+        "title": "Trộn chân gà sốt Thái",
+        "description": "Vớt chân gà để thật ráo nước rồi cho vào tô lớn cùng xoài xanh và cóc non. Rưới phần sốt Thái pha sẵn lên trên, đeo bao tay trộn đều cho sốt bám khắp nguyên liệu."
+      },
+      {
+        "title": "Trình bày và thưởng thức",
+        "description": "Gắp chân gà sốt Thái ra đĩa, rắc thêm lá chanh thái sợi lên trên cho dậy mùi thơm rồi thưởng thức."
+      }
+    ],
+    "tips": [
+      "Ngâm chân gà ngay vào thau nước đá lạnh sau khi luộc giúp giữ độ giòn sần sật tự nhiên.",
+      "Để chân gà thật ráo nước trước khi trộn để nước sốt bám đều và giữ trọn hương vị chua cay."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-27"
   }
 ]
