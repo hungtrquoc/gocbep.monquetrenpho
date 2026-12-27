@@ -14270,5 +14270,54 @@
     ],
     "published": true,
     "updatedAt": "2026-12-27"
+  },
+  {
+    "slug": "cach-luoc-bun-kho-soi-trang-dai-toi-nhu-bun-tuoi",
+    "videoId": "yTjfs75ZE6U",
+    "title": "Cách Luộc Bún Khô Sợi Trắng Dai Tơi Như Bún Tươi",
+    "excerpt": "Cách luộc bún khô đúng chuẩn giúp từng sợi bún trắng mịn, dai ngon mà không bị dính cục hay nát vụn. Thành phẩm ăn kèm đậu hũ chiên, chả giò, tôm luộc và nước mắm tỏi ớt cực kỳ bắt vị cho bữa ăn gia đình.",
+    "coverImage": "https://i.ytimg.com/vi/yTjfs75ZE6U/hqdefault.jpg",
+    "category": "Món nước",
+    "keywords": [
+      "cách luộc bún khô",
+      "luộc bún khô không bị nát",
+      "mẹo luộc bún khô như bún tươi"
+    ],
+    "servings": "3-4 người ăn",
+    "prepTime": "15 phút",
+    "cookTime": "10 phút",
+    "ingredients": [
+      "300g bún khô",
+      "150g đậu hũ chiên vàng, cắt miếng vừa ăn",
+      "6-8 cuốn chả giò chiên giòn",
+      "200g tôm tươi luộc chín, bóc vỏ",
+      "200g rau sống ăn kèm (xà lách, rau thơm, dưa leo)",
+      "1 xấp bánh tráng mỏng để cuốn (tùy thích)",
+      "1 chén nước mắm tỏi ớt pha chua ngọt"
+    ],
+    "steps": [
+      {
+        "title": "Ngâm bún khô",
+        "description": "Cho bún khô vào thau nước lạnh ngâm vài phút cho sợi bún dịu mềm đều rồi dùng tay vớt lên để bớt nước."
+      },
+      {
+        "title": "Luộc chín bún",
+        "description": "Đun một nồi nước thật sôi, thả bún đã ngâm vào rồi dùng đũa đảo nhẹ tay cho bún chín mềm vừa tới mà không bị gãy nát."
+      },
+      {
+        "title": "Xả nước lạnh và để ráo",
+        "description": "Vớt bún ngay sang thau nước lạnh để làm săn sợi, sau đó đổ ra rổ và xới nhẹ bằng đũa cho bún ráo nước, tơi đều."
+      },
+      {
+        "title": "Bày mâm và thưởng thức",
+        "description": "Xếp bún lên mâm cùng đậu hũ chiên, chả giò, tôm luộc, rau sống và nước mắm tỏi ớt; có thể cuốn bánh tráng chấm hoặc chan nước mắm trộn ăn trực tiếp."
+      }
+    ],
+    "tips": [
+      "Ngâm bún khô với nước lạnh trước khi luộc giúp sợi chín đều từ trong ra ngoài và không bị sượng lõi.",
+      "Xả bún qua nước lạnh ngay sau khi vớt rồi xới tơi trong rổ giúp sợi bún trắng bóng, dai ngon và không bết dính."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-27"
   }
 ]
