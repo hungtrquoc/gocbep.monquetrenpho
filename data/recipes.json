@@ -16206,5 +16206,54 @@
     ],
     "published": true,
     "updatedAt": "2026-12-27"
+  },
+  {
+    "slug": "canh-chua-bach-tuoc-chua-thanh-nau-nhanh-tai-nha",
+    "videoId": "lb09zO-CwrE",
+    "title": "Canh Chua Bạch Tuộc Chua Thanh Nấu Nhanh Tại Nhà",
+    "excerpt": "Canh chua bạch tuộc mang vị chua thanh nhẹ nhàng kết hợp cùng độ giòn ngọt tự nhiên của bạch tuộc nhỏ. Chỉ với vài nguyên liệu quen thuộc và cách nấu gọn trong một chiếc chảo, bạn đã có ngay tô canh nóng hổi cho bữa cơm hằng ngày.",
+    "coverImage": "https://i.ytimg.com/vi/lb09zO-CwrE/hqdefault.jpg",
+    "category": "Món nước",
+    "keywords": [
+      "cách nấu canh chua bạch tuộc",
+      "canh chua bạch tuộc",
+      "canh bạch tuộc nấu thơm cà"
+    ],
+    "servings": "2-3 người ăn",
+    "prepTime": "10 phút",
+    "cookTime": "15 phút",
+    "ingredients": [
+      "300g bạch tuộc nhỏ, làm sạch",
+      "2 quả cà chua, cắt múi cau",
+      "1/4 quả thơm, cắt lát vừa ăn",
+      "2 cây sả, đập dập cắt khúc",
+      "1 lít nước lọc",
+      "2 muỗng canh gia vị nấu canh chua (cốt me hoặc sốt chua cay)",
+      "1 ít rau thơm (ngò om, ngò gai), cắt khúc"
+    ],
+    "steps": [
+      {
+        "title": "Sơ chế nguyên liệu",
+        "description": "Rửa sạch cà chua rồi cắt múi cau, thơm cắt lát vừa ăn và sả đập dập cắt khúc."
+      },
+      {
+        "title": "Xào nguyên liệu và nấu nước dùng",
+        "description": "Cho cà chua, thơm và sả vào chảo đảo sơ cho dậy mùi thơm, sau đó châm nước vào đun sôi."
+      },
+      {
+        "title": "Nêm gia vị và nấu bạch tuộc",
+        "description": "Khi nước sôi, nêm gia vị tạo vị chua cay vừa miệng rồi thả bạch tuộc vào nấu nhanh cho vừa chín tới."
+      },
+      {
+        "title": "Thêm rau thơm và hoàn thành",
+        "description": "Rắc rau thơm lên trên cho dậy mùi, đảo nhẹ rồi múc canh ra tô dùng nóng."
+      }
+    ],
+    "tips": [
+      "Chỉ cho bạch tuộc vào khi nước đang sôi mạnh và nấu nhanh tay để giữ độ giòn ngọt, tránh nấu lâu làm bạch tuộc bị dai.",
+      "Đảo sơ cà chua, thơm và sả trước khi đổ nước giúp nước canh lên màu đẹp và thơm hơn."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-27"
   }
 ]
