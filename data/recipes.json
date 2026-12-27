@@ -14744,5 +14744,54 @@
     ],
     "published": true,
     "updatedAt": "2026-12-27"
+  },
+  {
+    "slug": "ca-trung-rang-muoi-chien-gion-cung-la-lot",
+    "videoId": "DfCtxIg6k2M",
+    "title": "Cá Trứng Rang Muối Chiên Giòn Cùng Lá Lốt",
+    "excerpt": "Cá trứng rang muối chiên giòn cùng lá lốt mang lại cảm giác giòn rụm từ miếng cá béo bùi đến từng sợi lá thơm bùi. Món chiên đơn giản, dễ làm tại nhà nhưng lại cực kỳ bắt cơm và hợp làm món nhâm nhi cuối tuần.",
+    "coverImage": "https://i.ytimg.com/vi/DfCtxIg6k2M/hqdefault.jpg",
+    "category": "Món chính",
+    "keywords": [
+      "cá trứng rang muối",
+      "cá trứng chiên giòn",
+      "cá trứng chiên lá lốt"
+    ],
+    "servings": "2-3 người ăn",
+    "prepTime": "15 phút",
+    "cookTime": "15 phút",
+    "ingredients": [
+      "300g cá trứng tươi",
+      "1 bó lá lốt tươi (khoảng 15-20 lá)",
+      "100g bột chiên giòn",
+      "2 muỗng canh bột rang muối",
+      "Dầu ăn (để chiên ngập dầu)",
+      "Tương ớt (ăn kèm)"
+    ],
+    "steps": [
+      {
+        "title": "Áo bột cá trứng",
+        "description": "Rửa sạch cá trứng, để thật ráo nước rồi cho vào tô. Rắc bột chiên giòn lên trên và dùng tay trộn nhẹ để bột bám đều quanh từng con cá."
+      },
+      {
+        "title": "Sơ chế và chiên giòn lá lốt",
+        "description": "Rửa sạch lá lốt, cắt thành sợi vừa ăn rồi cho vào tô trộn đều với một ít bột chiên giòn. Thả lá lốt vào chảo dầu nóng chiên nhanh đến khi giòn rụm thì vớt ra."
+      },
+      {
+        "title": "Chiên vàng giòn cá trứng",
+        "description": "Thả từng con cá trứng đã áo bột vào chảo dầu nóng, chiên lửa vừa và trở đều tay cho đến khi cá chín vàng giòn cả hai mặt rồi vớt ra tô."
+      },
+      {
+        "title": "Xóc bột rang muối và trình bày",
+        "description": "Khi cá vừa vớt ra còn nóng, rắc bột rang muối vào và xóc đều để bột bám chặt bên ngoài. Lót lớp lá lốt chiên giòn ra đĩa, xếp cá trứng lên trên và chấm cùng tương ớt."
+      }
+    ],
+    "tips": [
+      "Để cá trứng thật ráo nước trước khi áo bột giúp khi chiên không bị bắn dầu và lớp vỏ giữ độ giòn lâu.",
+      "Chiên lá lốt trước rồi mới chiên cá giúp lá giữ được màu xanh đẹp và không bị ám mùi tanh.",
+      "Xóc bột rang muối ngay lúc cá còn nóng để hạt muối bám đều và dậy mùi thơm hơn."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-27"
   }
 ]
