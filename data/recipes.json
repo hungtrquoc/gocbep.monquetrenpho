@@ -18308,5 +18308,56 @@
     ],
     "published": true,
     "updatedAt": "2026-12-27"
+  },
+  {
+    "slug": "muc-nau-me-la-lot-chua-thanh-thom-lung",
+    "videoId": "YxKYNEUA4YU",
+    "title": "Mực Nấu Mẻ Lá Lốt Chua Thanh Thơm Lừng",
+    "excerpt": "Mực nấu mẻ lá lốt kết hợp vị chua dịu của cơm mẻ, hương sả gừng thơm nồng cùng lá lốt xanh mướt. Món ăn nấu cực nhanh chỉ trong một nồi, thưởng thức kiểu cuốn chấm muối ớt xanh hay chan ăn với bún đều hấp dẫn.",
+    "coverImage": "https://i.ytimg.com/vi/YxKYNEUA4YU/hqdefault.jpg",
+    "category": "Món nước",
+    "keywords": [
+      "cách làm mực nấu mẻ lá lốt",
+      "mực nấu mẻ",
+      "mực nấu lá lốt ăn bún"
+    ],
+    "servings": "3-4 người ăn",
+    "prepTime": "15 phút",
+    "cookTime": "15 phút",
+    "ingredients": [
+      "500g mực ống tươi, làm sạch",
+      "1 nắm lá lốt tươi, thái to",
+      "2-3 cây sả, thái lát mỏng",
+      "100ml cơm mẻ chua",
+      "1 lít nước lọc hoặc nước dừa tươi",
+      "1 nhánh gừng và 2 quả ớt tươi, băm nhỏ",
+      "1 thìa hạt nêm",
+      "Dầu ăn, muối ớt xanh và bún tươi ăn kèm"
+    ],
+    "steps": [
+      {
+        "title": "Phi thơm gừng ớt",
+        "description": "Làm nóng ít dầu ăn trong nồi, cho gừng và ớt tươi băm nhỏ vào đảo đều cho đến khi dậy mùi thơm."
+      },
+      {
+        "title": "Nấu nước dùng mẻ",
+        "description": "Đổ nước lọc hoặc nước dừa tươi vào nồi cùng sả thái lát, cơm mẻ chua và 1 thìa hạt nêm, đậy nắp đun sôi."
+      },
+      {
+        "title": "Nấu mực với lá lốt",
+        "description": "Khi nước dùng sôi bùng lên, mở nắp cho nhiều lá lốt vào rồi đổ mực ống tươi vào nấu đến khi mực vừa chín tới."
+      },
+      {
+        "title": "Thưởng thức",
+        "description": "Vớt mực ra để giữ độ giòn, cuốn cùng lá lốt chấm muối ớt xanh hoặc chan nước dùng ăn kèm với bún tươi."
+      }
+    ],
+    "tips": [
+      "Đợi nước mẻ thật sôi mới thả mực vào và vớt ra ngay khi mực vừa chín căng để thịt mực giòn ngọt, không bị dai.",
+      "Dùng nước dừa tươi thay nước lọc giúp nước dùng dịu chua và có vị ngọt thanh tự nhiên hơn.",
+      "Nước dùng mẻ ăn kèm bún tươi rất hợp, hoặc có thể cuốn mực với lá lốt chấm muối ớt xanh đều ngon."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-27"
   }
 ]
