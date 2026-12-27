@@ -18154,5 +18154,57 @@
     ],
     "published": true,
     "updatedAt": "2026-12-27"
+  },
+  {
+    "slug": "banh-trang-cuon-thit-heo-hap-la-dua",
+    "videoId": "zMZO__aOBvg",
+    "title": "Bánh Tráng Cuốn Thịt Heo Hấp Lá Dứa",
+    "excerpt": "Bánh tráng cuốn thịt heo hấp lá dứa mang đến hương thơm dịu nhẹ, từng lát thịt mềm ngọt cuốn cùng rau củ giòn mát và bún tươi. Chỉ với vài bước sơ chế đơn giản cùng mắm nêm pha sẵn, bạn đã có ngay mẹt cuốn hấp dẫn cho cả nhà.",
+    "coverImage": "https://i.ytimg.com/vi/zMZO__aOBvg/hqdefault.jpg",
+    "category": "Món chính",
+    "keywords": [
+      "bánh tráng cuốn thịt heo",
+      "thịt heo hấp lá dứa",
+      "cách làm bánh tráng cuốn mắm nêm"
+    ],
+    "servings": "2-3 người ăn",
+    "prepTime": "15 phút",
+    "cookTime": "20 phút",
+    "ingredients": [
+      "400g thịt heo (thịt chân giò hoặc nạc vai có da)",
+      "1 bó lá dứa tươi",
+      "200g bún tươi",
+      "1 xấp bánh tráng cuốn",
+      "1 cây xà lách",
+      "1 quả dưa leo",
+      "1 củ cà rốt",
+      "1/4 quả thơm (dứa)",
+      "1/2 chai mắm nêm pha sẵn",
+      "1-2 quả ớt tươi, băm nhỏ"
+    ],
+    "steps": [
+      {
+        "title": "Hấp thịt với lá dứa",
+        "description": "Rửa sạch lá dứa rồi lót kín đáy xửng tre, đặt miếng thịt heo lên trên, đậy nắp hấp chín mềm rồi gắp ra để nguội bớt."
+      },
+      {
+        "title": "Rửa và sơ chế rau củ",
+        "description": "Rửa sạch xà lách, dưa leo và cà rốt rồi để ráo nước. Cắt dưa leo thành từng thanh dài vừa cuốn, bào sợi cà rốt và chuẩn bị thêm thơm cắt lát mỏng."
+      },
+      {
+        "title": "Thái thịt mỏng",
+        "description": "Đặt miếng thịt heo đã hấp chín lên thớt, dùng dao bén thái thành từng lát mỏng đều tay để dễ cuốn cùng bánh tráng."
+      },
+      {
+        "title": "Pha mắm nêm và thưởng thức",
+        "description": "Rót mắm nêm pha sẵn ra chén, cho thêm ớt băm vào khuấy đều. Bày thịt thái lát, bún tươi, rau củ và bánh tráng ra mẹt, cuốn gọn rồi chấm mắm nêm thưởng thức."
+      }
+    ],
+    "tips": [
+      "Lót lá dứa dưới đáy xửng khi hấp giúp thịt dậy mùi thơm dịu nhẹ và giữ được độ mềm ẩm.",
+      "Dùng mắm nêm pha sẵn kết hợp thêm ớt băm tươi giúp tiết kiệm thời gian pha chế mà vẫn rất bắt miệng."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-27"
   }
 ]
