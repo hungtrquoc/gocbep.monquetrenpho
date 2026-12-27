@@ -18418,5 +18418,55 @@
     ],
     "published": true,
     "updatedAt": "2026-12-27"
+  },
+  {
+    "slug": "ga-ham-ngai-cuu-thuoc-bac-thom-ngot-bo-duong",
+    "videoId": "GcwVqj8yTB8",
+    "title": "Gà Hầm Ngải Cứu Thuốc Bắc Thơm Ngọt Bổ Dưỡng",
+    "excerpt": "Gà hầm ngải cứu thuốc bắc kết hợp cùng hạt sen và bắp ngọt cho phần nước dùng thanh mát, thịt gà mềm thơm không bị ngán. Món hầm nóng hổi này rất thích hợp để bồi bổ cho cả gia đình vào dịp cuối tuần hay những ngày thời tiết chuyển mùa.",
+    "coverImage": "https://i.ytimg.com/vi/GcwVqj8yTB8/hqdefault.jpg",
+    "category": "Món chính",
+    "keywords": [
+      "cách làm gà hầm ngải cứu",
+      "gà hầm thuốc bắc",
+      "gà hầm hạt sen táo đỏ"
+    ],
+    "servings": "2-3 người ăn",
+    "prepTime": "15 phút",
+    "cookTime": "35 phút",
+    "ingredients": [
+      "1/2 con gà ta, làm sạch",
+      "1 bó rau ngải cứu tươi, nhặt và rửa sạch",
+      "1 trái bắp ngọt, cắt khoanh vừa ăn",
+      "50g hạt sen tươi",
+      "5-6 quả táo đỏ, 1 muỗng canh kỷ tử, vài lát hoài sơn",
+      "1 lít nước lọc",
+      "1 muỗng cà phê hạt nêm",
+      "Muối ớt xanh (ăn kèm)"
+    ],
+    "steps": [
+      {
+        "title": "Lót ngải cứu và xếp gà",
+        "description": "Trải đều một lớp rau ngải cứu tươi xuống dưới đáy nồi, sau đó đặt nửa con gà lên trên để khi hầm gà thấm mùi thơm và hạn chế bị cháy đáy."
+      },
+      {
+        "title": "Thêm thuốc bắc và bắp ngọt",
+        "description": "Rắc táo đỏ, kỷ tử, hoài sơn, hạt sen và chút hạt nêm lên mình gà. Xếp thêm các khoanh bắp ngọt xung quanh nồi để nước hầm có vị ngọt tự nhiên."
+      },
+      {
+        "title": "Hầm gà chín mềm",
+        "description": "Chế nước lọc vào xâm xấp mặt gà rồi đun sôi, hạ nhỏ lửa hầm cho đến khi thịt gà chín mềm và nước dùng chuyển sang màu vàng óng."
+      },
+      {
+        "title": "Múc ra tô và thưởng thức",
+        "description": "Múc gà cùng rau ngải cứu, bắp ngọt, hạt sen và nước hầm ra tô lớn. Thưởng thức ngay khi còn nóng, chấm thịt gà với muối ớt xanh."
+      }
+    ],
+    "tips": [
+      "Lót rau ngải cứu dưới đáy nồi giúp thịt gà thơm dịu và không bị bén đáy khi đun lâu.",
+      "Thêm bắp ngọt và hạt sen giúp cân bằng vị nhẫn nhẹ của ngải cứu, làm nước dùng thanh ngọt hơn."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-27"
   }
 ]
