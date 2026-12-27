@@ -13037,5 +13037,60 @@
     ],
     "published": true,
     "updatedAt": "2026-12-27"
+  },
+  {
+    "slug": "ca-chim-kho-rieng-chuoi-xanh-sot-mat-mia",
+    "videoId": "wwGYoRLUsmY",
+    "title": "Cá Chim Kho Riềng Chuối Xanh Sốt Mật Mía",
+    "excerpt": "Cá chim kho riềng chuối xanh có thịt cá béo mềm, chuối xanh bùi bùi quyện cùng nước sốt mật mía sánh bóng đẹp mắt. Cách ướp và lót nồi đơn giản giúp món cá giữ trọn hương thơm mà không hề bị tanh.",
+    "coverImage": "https://i.ytimg.com/vi/wwGYoRLUsmY/hqdefault.jpg",
+    "category": "Món chính",
+    "keywords": [
+      "cá chim kho chuối xanh",
+      "cách làm cá kho riềng",
+      "cá kho nước màu mật mía"
+    ],
+    "servings": "3-4 người ăn",
+    "prepTime": "15 phút",
+    "cookTime": "30 phút",
+    "ingredients": [
+      "1 con cá chim tươi (khoảng 700g-800g), làm sạch và cắt khúc",
+      "3-4 quả chuối xanh, cắt khúc vừa ăn",
+      "1 củ riềng nhỏ, thái lát mỏng",
+      "1 nắm lá gừng hoặc lá nghệ tươi, cắt khúc",
+      "3-4 trái ớt tươi",
+      "2 muỗng canh nước màu mật mía",
+      "2 muỗng canh nước mắm",
+      "1 muỗng canh hạt nêm",
+      "1 muỗng canh đường"
+    ],
+    "steps": [
+      {
+        "title": "Sơ chế cá chim",
+        "description": "Cá chim làm sạch, rửa kỹ với nước rồi dùng dao cắt thành từng khúc dày vừa ăn để khi kho thịt cá giữ được độ ngọt và không bị nát."
+      },
+      {
+        "title": "Ướp cá với nước màu mật mía",
+        "description": "Cho cá vào tô lớn, ướp cùng hạt nêm, đường, nước mắm và nước màu mật mía rồi để cá nghỉ cho thấm đều gia vị và lên màu nâu óng."
+      },
+      {
+        "title": "Chuẩn bị riềng, chuối xanh và lót nồi",
+        "description": "Riềng thái lát mỏng, chuối xanh cắt khúc vừa ăn. Lót lần lượt riềng, chuối xanh và lá thơm xuống đáy nồi rồi xếp các khúc cá đã ướp lên trên."
+      },
+      {
+        "title": "Kho cá cùng chuối xanh",
+        "description": "Rải thêm lá thơm, phần chuối xanh còn lại và vài trái ớt lên mặt cá, chan hết phần nước ướp vào nồi rồi đậy nắp kho nhỏ lửa đến khi nước sốt cạn sánh lại."
+      },
+      {
+        "title": "Hoàn thành và thưởng thức",
+        "description": "Gắp cá và chuối xanh ra dĩa, rưới đều nước sốt kho sánh bóng lên trên rồi dọn kèm cơm trắng, dưa cải chua hoặc đậu bắp luộc."
+      }
+    ],
+    "tips": [
+      "Nên cắt khúc cá hơi dày một chút để thịt cá chín mềm bên trong mà không bị vỡ khi kho.",
+      "Lót riềng và chuối xanh dưới đáy nồi vừa tạo mùi thơm vừa chống dính đáy nồi hiệu quả."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-27"
   }
 ]
