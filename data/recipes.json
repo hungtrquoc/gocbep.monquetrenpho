@@ -15119,5 +15119,61 @@
     ],
     "published": true,
     "updatedAt": "2026-12-27"
+  },
+  {
+    "slug": "banh-xu-xe-la-dua-nhan-dau-xanh-deo-trong",
+    "videoId": "X8dOA089YNM",
+    "title": "Bánh Xu Xê Lá Dứa Nhân Đậu Xanh Dẻo Trong",
+    "excerpt": "Bánh xu xê lá dứa có lớp vỏ trong veo dẻo dai, ôm trọn phần nhân đậu xanh sên nước cốt dừa béo bùi. Từng chiếc bánh thơm nhẹ hương lá dứa quyện mè rang bùi ngậy, làm tại nhà vừa gọn vừa đẹp mắt.",
+    "coverImage": "https://i.ytimg.com/vi/X8dOA089YNM/hqdefault.jpg",
+    "category": "Bánh & Ăn vặt",
+    "keywords": [
+      "cách làm bánh xu xê lá dứa",
+      "bánh xu xê nhân đậu xanh",
+      "bánh phu thê lá dứa"
+    ],
+    "servings": "4-5 người ăn",
+    "prepTime": "40 phút",
+    "cookTime": "65 phút",
+    "ingredients": [
+      "150g bột năng",
+      "100g đậu xanh không vỏ",
+      "150ml nước cốt lá dứa",
+      "100ml nước cốt dừa",
+      "70g đường cát trắng (50g sên nhân, 20g pha bột)",
+      "1 ống vani",
+      "1 muỗng canh dầu ăn (kèm ít dầu phết khuôn)",
+      "1/2 muỗng cà phê muối",
+      "2 muỗng canh mè trắng rang"
+    ],
+    "steps": [
+      {
+        "title": "Nấu chín đậu xanh",
+        "description": "Ngâm mềm 100g đậu xanh không vỏ, cho vào nồi nấu với nước và chút muối khoảng 30 phút. Trong lúc nấu nhớ hớt sạch bọt để nước trong và đậu chín bùi."
+      },
+      {
+        "title": "Sên nhân đậu xanh nước cốt dừa",
+        "description": "Trộn đậu đã chín mềm với 100ml nước cốt dừa và 50g đường, sên trên lửa vừa đến khi hỗn hợp dẻo mịn. Thêm 1 muỗng dầu ăn để nhân bóng mượt và không bị khô, để nguội rồi vo thành từng viên nhỏ."
+      },
+      {
+        "title": "Pha bột lá dứa",
+        "description": "Cho 150g bột năng vào tô cùng 150ml nước cốt lá dứa, thêm ống vani, phần đường còn lại và chút muối. Khuấy đều cho hỗn hợp mịn mượt rồi để bột nghỉ khoảng 30 phút giúp bột dẻo hơn."
+      },
+      {
+        "title": "Đổ khuôn và hấp bánh",
+        "description": "Phết dầu mỏng vào khuôn, đổ một lớp bột mỏng xuống đáy, đặt viên nhân đậu vào giữa rồi phủ thêm lớp bột lên trên. Xếp bánh vào xửng hấp khoảng 35 phút đến khi vỏ chín trong veo, xăm thử không dính là đạt."
+      },
+      {
+        "title": "Hoàn thiện và rắc mè",
+        "description": "Lấy bánh ra khỏi khuôn, bọc màng bọc thực phẩm để giữ độ mềm dẻo rồi rắc mè trắng rang thơm lên bề mặt trước khi thưởng thức."
+      }
+    ],
+    "tips": [
+      "Khuấy bột xong nên để nghỉ 30 phút trước khi hấp để vỏ bánh đạt độ dẻo dai và trong mượt.",
+      "Thêm một muỗng dầu ăn ở bước cuối khi sên giúp nhân đậu xanh bóng đẹp, không bị khô cứng lúc nguội.",
+      "Phết lớp dầu mỏng vào khuôn trước khi đổ bột và bọc bánh bằng màng bọc thực phẩm để bánh không bị dính tay."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-27"
   }
 ]
