@@ -17936,5 +17936,58 @@
     ],
     "published": true,
     "updatedAt": "2026-12-27"
+  },
+  {
+    "slug": "canh-ngao-nau-chua-dua-sau-thanh-mat-giai-nhiet",
+    "videoId": "J5r38ZtqftQ",
+    "title": "Canh Ngao Nấu Chua Dứa Sấu Thanh Mát Giải Nhiệt",
+    "excerpt": "Canh ngao nấu chua mang đến hương vị giải nhiệt tuyệt vời với phần nước dùng trong vắt, ngọt thanh tự nhiên hòa quyện cùng vị chua dịu từ sấu và dứa. Chỉ với vài bước sơ chế nhanh gọn, bạn đã có ngay tô canh thơm mùi hành răm cực kỳ bắt cơm.",
+    "coverImage": "https://i.ytimg.com/vi/J5r38ZtqftQ/hqdefault.jpg",
+    "category": "Món nước",
+    "keywords": [
+      "cách làm canh ngao nấu chua",
+      "canh ngao nấu sấu dứa",
+      "món canh giải nhiệt"
+    ],
+    "servings": "3-4 người ăn",
+    "prepTime": "15 phút",
+    "cookTime": "15 phút",
+    "ingredients": [
+      "1kg ngao tươi",
+      "2 quả cà chua, bổ múi cau",
+      "1/4 quả dứa chín, thái miếng vừa ăn",
+      "2 quả sấu xanh",
+      "2 củ hành tím, thái lát",
+      "1 quả ớt tươi, thái lát (để ngâm ngao)",
+      "Hành lá và rau răm, thái nhỏ",
+      "1 muỗng canh dầu ăn",
+      "1 muỗng cà phê hạt nêm (hoặc bột canh)",
+      "1 lít nước lọc"
+    ],
+    "steps": [
+      {
+        "title": "Ngâm và sơ chế nguyên liệu",
+        "description": "Ngâm ngao trong tô nước có thả vài lát ớt tươi để ngao nhả sạch cát, sau đó rửa lại nhiều lần với nước sạch. Thái nhỏ rau răm, hành lá, hành tím, cắt dứa thành miếng vừa ăn và bổ cà chua múi cau."
+      },
+      {
+        "title": "Luộc ngao và chắt lấy nước",
+        "description": "Cho ngao vào nồi cùng nước lọc rồi đun sôi đến khi ngao mở hết miệng. Chắt riêng phần nước luộc ra tô để lắng cặn và gỡ lấy phần thịt ngao để riêng."
+      },
+      {
+        "title": "Xào cà chua và thịt ngao",
+        "description": "Phi thơm hành tím với dầu ăn rồi cho cà chua vào xào cho mềm. Trút thịt ngao vào đảo chung và nêm thêm gia vị cho ngấm."
+      },
+      {
+        "title": "Nấu canh và hoàn thành",
+        "description": "Đổ phần nước luộc ngao đã lắng cặn vào nồi, thả thêm sấu xanh và dứa vào đun sôi. Khi canh sôi đều, rắc hành lá cùng rau răm thái nhỏ vào rồi tắt bếp."
+      }
+    ],
+    "tips": [
+      "Ngâm ngao với nước có vài lát ớt cay giúp ngao nhả bùn cát nhanh và sạch hơn.",
+      "Chắt nước luộc ngao ra tô để lắng cặn trước khi đổ vào nồi giúp nước canh trong veo, không bị sạn.",
+      "Chỉ rắc hành lá và rau răm vào lúc cuối cùng trước khi tắt bếp để giữ trọn mùi thơm."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-27"
   }
 ]
