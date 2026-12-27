@@ -16157,5 +16157,54 @@
     ],
     "published": true,
     "updatedAt": "2026-12-27"
+  },
+  {
+    "slug": "thach-rau-cau-tra-sua-tra-thai-hai-tang-mat-lanh",
+    "videoId": "o4cL4jrJTzI",
+    "title": "Thạch Rau Câu Trà Sữa Trà Thái Hai Tầng Mát Lạnh",
+    "excerpt": "Thạch rau câu trà sữa kết hợp lớp nền mềm béo thơm mùi trà Thái cùng những viên thạch trà xanh giòn dai bắt mắt. Cách làm đơn giản tại nhà nhưng thành phẩm lại núng nính, mát rượi cho những ngày nắng nóng.",
+    "coverImage": "https://i.ytimg.com/vi/o4cL4jrJTzI/hqdefault.jpg",
+    "category": "Tráng miệng",
+    "keywords": [
+      "cách làm thạch rau câu trà sữa",
+      "thạch rau câu trà thái",
+      "món tráng miệng mát lạnh"
+    ],
+    "servings": "3-4 người ăn",
+    "prepTime": "10 phút",
+    "cookTime": "20 phút",
+    "ingredients": [
+      "10g trà Thái xanh khô",
+      "100ml nước sôi (để ủ trà)",
+      "10g bột rau câu (chia làm 4g và 6g)",
+      "50g sữa đặc",
+      "6 muỗng canh đường (chia làm 2 phần)",
+      "400ml nước nóng (nấu thạch hạt lựu)",
+      "700ml nước lọc (nấu lớp trà sữa)"
+    ],
+    "steps": [
+      {
+        "title": "Ủ và lọc nước cốt trà",
+        "description": "Cho 10g trà Thái xanh vào 100ml nước sôi, đậy kín ủ khoảng 2 phút rồi lọc qua rây lót vải để lấy phần nước cốt trà."
+      },
+      {
+        "title": "Nấu thạch trà xanh hạt lựu",
+        "description": "Cho 400ml nước nóng và 40ml nước cốt trà vào nồi. Trộn đều 3 muỗng canh đường với 4g bột rau câu để tránh vón cục, đổ vào nồi khuấy nhẹ trên lửa nhỏ khoảng 7 phút đến khi hỗn hợp hơi sánh bóng thì đổ ra khuôn, chờ đông rồi cắt hạt lựu nhỏ."
+      },
+      {
+        "title": "Nấu lớp rau câu trà sữa",
+        "description": "Cho 700ml nước lọc, 60ml nước cốt trà còn lại và 50g sữa đặc vào nồi khuấy đều. Trộn 3 muỗng canh đường với 6g bột rau câu, đổ từ từ vào nồi và khuấy liên tục trên lửa nhỏ khoảng 5-7 phút đến khi hỗn hợp đặc hơn."
+      },
+      {
+        "title": "Tạo hình và thưởng thức",
+        "description": "Đổ hỗn hợp rau câu trà sữa còn nóng ra khuôn, nhanh tay rắc phần thạch trà xanh cắt hạt lựu lên trên và dàn đều. Để nguội cho thạch đông hoàn toàn rồi cắt miếng vừa ăn."
+      }
+    ],
+    "tips": [
+      "Trộn đều bột rau câu với đường trước khi cho vào nước giúp bột tan mịn, không bị vón cục.",
+      "Rắc thạch hạt lựu ngay lúc lớp rau câu trà sữa còn nóng để hai phần kết dính chặt với nhau, không bị tách lớp khi cắt."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-27"
   }
 ]
