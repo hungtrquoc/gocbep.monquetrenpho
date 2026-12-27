@@ -17730,5 +17730,59 @@
     ],
     "published": true,
     "updatedAt": "2026-12-27"
+  },
+  {
+    "slug": "canh-khoai-tay-nau-rau-cai-cuc-thit-bam-ngot-thanh",
+    "videoId": "enLbqMKlqhY",
+    "title": "Canh Khoai Tây Nấu Rau Cải Cúc Thịt Băm Ngọt Thanh",
+    "excerpt": "Canh khoai tây nấu rau cải cúc là sự kết hợp lạ miệng giữa khoai tây bùi mềm tan cùng cải cúc tươi xanh giòn ngọt. Thịt băm xào thơm quyện trong nước dùng thanh mát giúp bữa cơm gia đình thêm tròn vị và nhẹ bụng.",
+    "coverImage": "https://i.ytimg.com/vi/enLbqMKlqhY/hqdefault.jpg",
+    "category": "Món nước",
+    "keywords": [
+      "canh khoai tây nấu rau cải cúc",
+      "cách nấu canh khoai tây cải cúc",
+      "canh cải cúc thịt băm"
+    ],
+    "servings": "3-4 người ăn",
+    "prepTime": "10 phút",
+    "cookTime": "15 phút",
+    "ingredients": [
+      "300g khoai tây",
+      "1 bó rau cải cúc",
+      "150g thịt nạc băm",
+      "2 củ hành tím",
+      "1 lít nước lọc",
+      "1 muỗng canh dầu ăn",
+      "1 muỗng canh nước mắm",
+      "1 muỗng cà phê hạt nêm"
+    ],
+    "steps": [
+      {
+        "title": "Sơ chế nguyên liệu",
+        "description": "Rau cải cúc nhặt sạch, rửa kỹ với nước rồi cắt khúc vừa ăn. Khoai tây gọt vỏ, rửa sạch và thái lát mỏng. Hành tím bóc vỏ, băm nhỏ."
+      },
+      {
+        "title": "Phi hành và xào thịt băm",
+        "description": "Làm nóng dầu ăn trong nồi, cho hành tím băm vào phi thơm. Cho thịt băm vào đảo đều, nêm thêm nước mắm rồi xào đến khi thịt săn lại."
+      },
+      {
+        "title": "Xào khoai tây thấm vị",
+        "description": "Trút khoai tây thái lát vào nồi thịt băm, nêm thêm hạt nêm vừa ăn rồi đảo đều khoảng 1-2 phút cho khoai ngấm gia vị."
+      },
+      {
+        "title": "Ninh mềm khoai tây",
+        "description": "Đổ nước lọc ngập mặt khoai, đậy nắp đun sôi. Khi nước sôi bùng, mở nắp đảo nhẹ rồi tiếp tục đậy nắp ninh nhỏ lửa đến khi khoai chín mềm bùi."
+      },
+      {
+        "title": "Cho rau cải cúc và hoàn thành",
+        "description": "Khi khoai đã chín mềm, cho rau cải cúc vào nồi đảo nhanh tay khoảng 1 phút cho rau vừa chín tới giữ màu xanh mướt rồi tắt bếp, múc ra tô."
+      }
+    ],
+    "tips": [
+      "Thái khoai tây lát mỏng vừa phải giúp khoai nhanh chín mềm và tiết ra độ bùi tự nhiên cho nước canh.",
+      "Chỉ cho rau cải cúc vào sau cùng khi khoai đã chín hẳn và đảo nhanh tay để rau giữ được màu xanh đẹp mắt, không bị nhũn."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-27"
   }
 ]
