@@ -17889,5 +17889,52 @@
     ],
     "published": true,
     "updatedAt": "2026-12-27"
+  },
+  {
+    "slug": "banh-mi-nuong-bo-duong-bang-noi-chien-khong-dau",
+    "videoId": "CdrIirDurUg",
+    "title": "Bánh Mì Nướng Bơ Đường Bằng Nồi Chiên Không Dầu",
+    "excerpt": "Bánh mì nướng bơ đường vàng ươm, giòn rụm bên ngoài mà vẫn mềm xốp bên trong, làm bằng nồi chiên không dầu cực kỳ nhanh gọn. Chỉ với 4 nguyên liệu quen thuộc sẵn có trong bếp, bạn đã có ngay đĩa bánh thơm béo cho cả nhà nhâm nhi.",
+    "coverImage": "https://i.ytimg.com/vi/CdrIirDurUg/hqdefault.jpg",
+    "category": "Bánh & Ăn vặt",
+    "keywords": [
+      "bánh mì nướng bơ đường",
+      "bánh mì bơ sữa nồi chiên không dầu",
+      "món ăn vặt dễ làm"
+    ],
+    "servings": "2-3 người ăn",
+    "prepTime": "5 phút",
+    "cookTime": "6 phút",
+    "ingredients": [
+      "1 ổ bánh mì lớn (cắt lát xéo vừa ăn)",
+      "2 muỗng canh bơ thực vật (hoặc bơ lạt)",
+      "2 muỗng canh sữa đặc",
+      "2 muỗng cà phê đường cát trắng"
+    ],
+    "steps": [
+      {
+        "title": "Cắt bánh mì",
+        "description": "Dùng kéo hoặc dao cắt ổ bánh mì theo đường xéo thành các lát dày vừa phải để dễ phết bơ và nhanh giòn khi nướng."
+      },
+      {
+        "title": "Trộn hỗn hợp bơ sữa",
+        "description": "Cho bơ và sữa đặc ra đĩa, dùng muỗng tán và khuấy đều tay cho đến khi hai nguyên liệu hòa quyện thành hỗn hợp sánh mịn."
+      },
+      {
+        "title": "Phết bơ sữa và rắc đường",
+        "description": "Phết đều hỗn hợp bơ sữa phủ kín mặt từng lát bánh mì, sau đó rắc nhẹ một lớp đường trắng lên trên bề mặt."
+      },
+      {
+        "title": "Nướng bằng nồi chiên không dầu",
+        "description": "Xếp các lát bánh mì thành một lớp vào khay nồi chiên không dầu, nướng ở nhiệt độ 200 độ C trong 6 phút đến khi bánh chuyển màu vàng giòn."
+      }
+    ],
+    "tips": [
+      "Nên cắt bánh bằng kéo bếp để đường cắt gọn, ít làm xẹp ruột bánh.",
+      "Xếp bánh dàn đều một lớp trong nồi chiên không dầu, tránh chồng lên nhau để bánh giòn đều và không bị cháy cạnh.",
+      "Sau khi nướng xong nên để bánh nguội bớt 1-2 phút cho lớp đường cô lại sẽ giòn rụm hơn."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-27"
   }
 ]
