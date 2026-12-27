@@ -17003,5 +17003,60 @@
     ],
     "published": true,
     "updatedAt": "2026-12-27"
+  },
+  {
+    "slug": "mi-xao-hai-san-tom-muc-soi-toi-dai-khong-bet-dinh",
+    "videoId": "rNZQ8tY2B3M",
+    "title": "Mì Xào Hải Sản Tôm Mực Sợi Tơi Dai Không Bết Dính",
+    "excerpt": "Mì xào hải sản là món ăn nhanh gọn nhưng đầy đủ dinh dưỡng với tôm mực tươi ngọt và rau cải xanh giòn. Nhờ bí quyết trụng sơ nguyên liệu và trộn mì với dầu tỏi phi trước khi xào, từng sợi mì sẽ tơi bóng và thấm vị cực kỳ hấp dẫn.",
+    "coverImage": "https://i.ytimg.com/vi/rNZQ8tY2B3M/hqdefault.jpg",
+    "category": "Món chính",
+    "keywords": [
+      "cách làm mì xào hải sản",
+      "mì xào tôm mực",
+      "mì xào tơi giòn"
+    ],
+    "servings": "2-3 người ăn",
+    "prepTime": "15 phút",
+    "cookTime": "15 phút",
+    "ingredients": [
+      "2 vắt mì khô",
+      "200g tôm tươi",
+      "200g mực ống tươi",
+      "150g cải thìa, cắt khúc",
+      "150g cải thảo, cắt miếng vừa ăn",
+      "2 nhánh hành lá, cắt khúc",
+      "1 ít ngò rí và ớt tươi",
+      "1 muỗng canh tỏi băm và tỏi phi",
+      "Gia vị: dầu ăn, hạt nêm, đường, tiêu xay, nước tương"
+    ],
+    "steps": [
+      {
+        "title": "Sơ chế và trụng rau cải",
+        "description": "Đun sôi nồi nước, cho cải thảo và cải thìa vào trụng sơ khoảng 30 giây rồi vớt nhanh ra rổ để rau giữ được màu xanh và độ giòn."
+      },
+      {
+        "title": "Làm sạch và trụng hải sản",
+        "description": "Mực làm sạch, khứa nhẹ rồi cắt miếng vừa ăn. Cho tôm và mực vào nước sôi trụng vừa chín tới thì vớt ra ngay, sau đó bóc sạch vỏ tôm."
+      },
+      {
+        "title": "Trụng mì và trộn dầu tỏi",
+        "description": "Cho hai vắt mì vào nồi nước sôi trụng vừa mềm tới rồi vớt ra rây để thật ráo nước, sau đó trộn đều với chút dầu tỏi phi cho sợi mì tơi."
+      },
+      {
+        "title": "Xào rau cùng tôm mực",
+        "description": "Phi thơm tỏi băm trong chảo dầu nóng, trút rau cải vào đảo nhanh tay rồi cho tôm mực vào, nêm hạt nêm, đường và tiêu cho vừa miệng."
+      },
+      {
+        "title": "Xào mì và hoàn thành",
+        "description": "Đổ phần mì đã trộn vào chảo, đảo đều tay cho sợi mì quyện hết nước sốt rồi thêm hành lá cắt khúc, dọn ra mẹt kèm chén nước tương ớt."
+      }
+    ],
+    "tips": [
+      "Trụng mì vừa mềm tới rồi trộn ngay với ít dầu tỏi phi giúp sợi mì tơi bóng và không bị dính chảo khi xào.",
+      "Trụng sơ rau cải và hải sản trước khi xào giúp hạn chế ra nước trong chảo, giữ nguyên độ giòn ngọt."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-27"
   }
 ]
