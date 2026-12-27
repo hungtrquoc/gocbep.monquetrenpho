@@ -15557,5 +15557,63 @@
     ],
     "published": true,
     "updatedAt": "2026-12-27"
+  },
+  {
+    "slug": "thit-nac-dam-ap-chao-tron-chua-cay-kieu-moi",
+    "videoId": "nb85yi7BTKU",
+    "title": "Thịt Nạc Dăm Áp Chảo Trộn Chua Cay Kiểu Mới",
+    "excerpt": "Thịt nạc dăm áp chảo trộn chua cay có lớp ngoài xém vàng, bên trong mềm mọng nước quyện cùng sốt quất cay thơm. Món này chế biến cực nhanh, ít bước nhưng lại rất đưa cơm.",
+    "coverImage": "https://i.ytimg.com/vi/nb85yi7BTKU/hqdefault.jpg",
+    "category": "Món chính",
+    "keywords": [
+      "thịt nạc dăm trộn chua cay",
+      "thịt áp chảo trộn chua cay",
+      "cách làm thịt nạc dăm áp chảo"
+    ],
+    "servings": "3-4 người ăn",
+    "prepTime": "10 phút",
+    "cookTime": "15 phút",
+    "ingredients": [
+      "500g thịt nạc dăm",
+      "3 nhánh mùi tàu (ngò gai)",
+      "3 củ hành tím",
+      "1 trái ớt sừng",
+      "1 trái dưa leo ăn kèm",
+      "2 muỗng đường",
+      "2,5 muỗng nước cốt quất (tắc)",
+      "2,5 muỗng nước mắm",
+      "1 muỗng tỏi ớt băm",
+      "1 muỗng tương ớt",
+      "1 muỗng cà phê ớt bột",
+      "1 muỗng cà phê tiêu xay"
+    ],
+    "steps": [
+      {
+        "title": "Áp chảo thịt nạc dăm",
+        "description": "Làm nóng chảo rồi cho từng miếng thịt nạc dăm vào áp chảo với lửa vừa đến khi vàng xém đều cả hai mặt, sau đó gắp ra đĩa."
+      },
+      {
+        "title": "Thái thịt miếng vừa ăn",
+        "description": "Chờ thịt bớt nóng rồi thái thành từng lát mỏng vừa ăn để thịt dễ thấm gia vị mà bên trong vẫn giữ được độ mọng nước."
+      },
+      {
+        "title": "Pha sốt trộn chua cay",
+        "description": "Cho đường, nước cốt quất, nước mắm, tỏi ớt băm, ớt bột, tiêu xay và tương ớt vào tô lớn, khuấy đều cho tan gia vị."
+      },
+      {
+        "title": "Trộn thịt với rau thơm",
+        "description": "Cho toàn bộ phần thịt đã thái vào tô sốt trộn đều tay, sau đó thêm mùi tàu cắt nhỏ, hành tím thái lát và ớt sừng vào đảo đều lần nữa."
+      },
+      {
+        "title": "Bày đĩa và thưởng thức",
+        "description": "Xếp thịt trộn ra đĩa, dùng nóng cùng cơm trắng và dưa leo thái lát để tăng vị thanh mát."
+      }
+    ],
+    "tips": [
+      "Nên chọn thịt nạc dăm có vân mỡ xen kẽ để khi áp chảo không bị khô cứng.",
+      "Chờ thịt nguội bớt khoảng vài phút trước khi thái giúp nước ngọt trong thịt không bị chảy ra ngoài."
+    ],
+    "published": true,
+    "updatedAt": "2026-12-27"
   }
 ]
